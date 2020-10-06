@@ -1,4 +1,4 @@
-[![Cosmos Logo](https://drive.google.com/uc?id=1YOfEPctYHyftN2h-1sC3THllvKjnhFSy "Cosmos Logo")](https://drive.google.com/uc?id=1kP4vH14g5keFmPDNXKDQg_ZIMrgoOBmW "Cosmos Logo")
+<p style="align-text:center">[![Cosmos Logo](https://drive.google.com/uc?id=1YOfEPctYHyftN2h-1sC3THllvKjnhFSy "Cosmos Logo")](https://drive.google.com/uc?id=1kP4vH14g5keFmPDNXKDQg_ZIMrgoOBmW "Cosmos Logo")</p>
 
 ___
 
