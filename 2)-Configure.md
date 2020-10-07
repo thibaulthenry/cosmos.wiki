@@ -4,7 +4,7 @@ To configure Cosmos, open the config folder of your Sponge server and edit the `
 
 [![Cosmos configuration file](https://drive.google.com/uc?id=1MLosdLxDeLl5uIw03y72rIVi9fajytll "Cosmos Logo")](https://drive.google.com/uc?id=1MLosdLxDeLl5uIw03y72rIVi9fajytll "Cosmos configuration file")
 
-
+___
 
 ### Per world
 
@@ -51,6 +51,8 @@ By setting this field to `true`, you will have access to a different scoreboard 
 #### Tab lists 
 
 By setting this field to `true`, players will only see a tab list with players currently on the same world.
+
+___
 
 ### Time
 
