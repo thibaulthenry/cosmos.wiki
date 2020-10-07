@@ -19,6 +19,32 @@ cosmos.commands.border.warningdistance
 
 cosmos.commands.border.warningtime
 
+cosmos.commands.help.help
+
+cosmos.commands.management.delete
+
+cosmos.commands.management.disable
+
+cosmos.commands.management.duplicate
+
+cosmos.commands.management.enable
+
+cosmos.commands.management.import
+
+cosmos.commands.management.list
+
+cosmos.commands.management.load
+
+cosmos.commands.management.new
+
+cosmos.commands.management.rename
+
+cosmos.commands.management.unload
+
+cosmos.commands.management.viewdistance
+
+cosmos.commands.perworld.perworld
+
 cosmos.commands.properties.allowcommandblocks
 
 cosmos.commands.properties.difficulty
@@ -37,15 +63,23 @@ cosmos.commands.properties.loadonstartup
 
 cosmos.commands.properties.pvp
 
+cosmos.commands.properties.rules
+
 cosmos.commands.properties.spawnposition
+
+cosmos.commands.restoration.backup
+
+cosmos.commands.restoration.reset
+
+cosmos.commands.restoration.restore
 
 cosmos.commands.scoreboard.objectives.add
 
 cosmos.commands.scoreboard.objectives.list
 
-cosmos.commands.scoreboard.objectives.remove
-
 cosmos.commands.scoreboard.objectives.modify
+
+cosmos.commands.scoreboard.objectives.remove
 
 cosmos.commands.scoreboard.objectives.setdisplay
 
@@ -99,6 +133,12 @@ cosmos.commands.time.set
 
 cosmos.commands.time.tomorrow
 
+cosmos.commands.transportation.move
+
+cosmos.commands.transportation.moveto
+
+cosmos.commands.transportation.position
+
 cosmos.commands.weather.forecast
 
 cosmos.commands.weather.rain
@@ -106,43 +146,3 @@ cosmos.commands.weather.rain
 cosmos.commands.weather.sun
 
 cosmos.commands.weather.thunder
-
-cosmos.commands.restoration.backup
-
-cosmos.commands.management.delete
-
-cosmos.commands.management.disable
-
-cosmos.commands.management.duplicate
-
-cosmos.commands.management.enable
-
-cosmos.commands.help.help
-
-cosmos.commands.management.import
-
-cosmos.commands.management.list
-
-cosmos.commands.management.load
-
-cosmos.commands.transportation.move
-
-cosmos.commands.transportation.moveto
-
-cosmos.commands.management.new
-
-cosmos.commands.perworld.perworld
-
-cosmos.commands.transportation.position
-
-cosmos.commands.management.rename
-
-cosmos.commands.restoration.reset
-
-cosmos.commands.restoration.restore
-
-cosmos.commands.properties.rules
-
-cosmos.commands.management.unload
-
-cosmos.commands.management.viewdistance
