@@ -6,9 +6,9 @@ To configure Cosmos, open the config folder of your Sponge server and edit the `
 
 
 
-#### Per world
+### Per world
 
-##### Advancements 
+#### Advancements 
 
 By setting this field to `true`, 
 
@@ -16,61 +16,61 @@ Known issues:
 * Advancement partial completion isn't saved [#2517](https://github.com/SpongePowered/SpongeCommon/issues/2517)
 * As there is no way to disable Minecraft advancement completion popup, you will get spammed on every world teleportation
 
-##### Chats 
+#### Chats 
 
 By setting this field to `true`, players will only see messages from players on the same world
 
-##### Command blocks 
+#### Command blocks 
 
 By setting this field to `true`, you will be able to enable or disable command blocks on each world.
 
-##### Experiences
+#### Experiences
 
 By setting this field to `true`, players experience bars will be different on each world.
 
-##### Game modes 
+#### Game modes 
 
 By setting this field to `true`, you will be able to set a specific game mode on each world.
 
-##### Healths
+#### Healths
 
 By setting this field to `true`, players health bars will be different on each world.
 
-##### Hungers 
+#### Hungers 
 
 By setting this field to `true`, players hunger bars will be different on each world.
 
-##### Inventories 
+#### Inventories 
 
 By setting this field to `true`, players inventories will be different on each world.
 
-##### Scoreboards 
+#### Scoreboards 
 
 By setting this field to `true`, you will have access to a different scoreboard on each world.
 
-##### Tab lists 
+#### Tab lists 
 
 By setting this field to `true`, players will only see a tab list with players currently on the same world.
 
-#### Time
+### Time
 
-##### Real time 
+#### Real time 
 
 By setting this field to `true`, you will be able to set real time management on selected worlds.
 
-##### Real time smooth update 
+#### Real time smooth update 
 
 By setting this field to `true`, sky position will be updated 24000 times a day (24 hours) on real time worlds. Otherwise, sky position is updated every minute (1440 times a day).
 
-##### Real time worlds
+#### Real time worlds
 
 List of the real time worlds saved in config, which means real time will stay enabled on server restarts. 
 
-##### Ignore players sleeping
+#### Ignore players sleeping
 
 By setting this field to `true`, you will be able to ignore players sleeping on selected worlds
 
-##### Ignore players sleeping worlds
+#### Ignore players sleeping worlds
 
 List of the worlds saved in config and ignoring players sleeping. It means that players sleeping will remain ignored on server restarts. 
 
