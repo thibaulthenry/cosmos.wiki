@@ -56,7 +56,9 @@ Please refer to the Sponge documentation for this part
 
 Once you have created a launch script corresponding to your operating system, double-click on it to run your Minecraft server.
 
-After few seconds, you'll be able to connect on it. Type localhost in server address field if you are running your server locally.
+After few seconds, you'll be able to connect on it. 
+
+In Minecraft, type localhost in server address field if you are running your server locally.
 
 
 You can now freely use the Cosmos plugin to manage worlds and use its per-world features. 
