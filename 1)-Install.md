@@ -42,7 +42,7 @@ Here we are, Cosmos. Download the plugin **right down below**.
 
 Be careful to select compatible version with your Sponge server.
 
-File name pattern : `cosmos_<minecraft-version>_<sponge-version>_<cosmos-version>.jar`.
+File name pattern : `cosmos-<minecraft-version>-<sponge-version>-<cosmos-version>.jar`.
 
 Put Cosmos jar file into the **mods** directory which has been generated earlier.
 
