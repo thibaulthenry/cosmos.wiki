@@ -1,1 +1,1 @@
-asap
+This section will be updated and filled with videos showing how to use Cosmos on Sponge server
