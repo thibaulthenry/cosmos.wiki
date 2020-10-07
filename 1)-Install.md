@@ -6,7 +6,7 @@ I highly recommend you to check you the [**Sponge's documentation**](https://doc
 
 Go to the [**Sponge's downloads page**](https://www.spongepowered.org/downloads/) and choose between Vanilla and Forge. 
 
-With Sponge Forge, you also have to download Forge installer on **compatible version** _(click on the red button "Forge XXXX")_
+With Sponge Forge, you also have to download the Forge installer on **compatible version** _(click on the red button "Forge XXXX")_
 
 ## Step 2 - Start Sponge Server for the first time : 
 
