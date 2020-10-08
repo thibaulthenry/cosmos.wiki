@@ -1,4 +1,4 @@
-The table contains all the permissions available in Cosmos
+The following table contains all the permissions available in Cosmos
 
 |     Module     |                    Permission                    | Suggested role |                           Description                           |
 |:--------------:|:------------------------------------------------:|:--------------:|:---------------------------------------------------------------:|
