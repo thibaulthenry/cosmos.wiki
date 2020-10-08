@@ -1,3 +1,5 @@
+The table contains all the permissions available in Cosmos
+
 
 cosmos.commands.border.center
 
