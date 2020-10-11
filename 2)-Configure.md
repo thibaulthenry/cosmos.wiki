@@ -10,11 +10,7 @@ ___
 
 #### Advancements 
 
-By setting this field to `true`, 
-
-Known issues: 
-* Advancement partial completion isn't saved [#2517](https://github.com/SpongePowered/SpongeCommon/issues/2517)
-* As there is no way to disable Minecraft advancement completion popup, you will get spammed on every world teleportation
+By setting this field to `true`, players advancements will be different on each world.
 
 #### Chats 
 
