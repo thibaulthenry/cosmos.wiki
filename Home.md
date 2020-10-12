@@ -1,4 +1,4 @@
-[![Cosmos Logo](https://i.ibb.co/wKXk3rc/63b246f7-2571-4188-8684-78229ce6badd-2.png "Cosmos Logo")](https://i.ibb.co/wKXk3rc/63b246f7-2571-4188-8684-78229ce6badd-2.png "Cosmos Logo")
+[![Cosmos Logo](https://i.ibb.co/WtJ1C9s/cosmos-logo.png "Cosmos Logo")](https://i.ibb.co/WtJ1C9s/cosmos-logo.png "Cosmos Logo")
 
 ___
 
