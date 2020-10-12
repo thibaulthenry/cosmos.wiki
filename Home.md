@@ -1,4 +1,4 @@
-[![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/aade7a0a013b39ddc764613830d1d5cb/raw/18e20b588b0e5f430073f6a288eb63f60a0bb1c0/cosmos_logo.svg "Cosmos Logo")](https://gist.githubusercontent.com/thibaulthenry/aade7a0a013b39ddc764613830d1d5cb/raw/18e20b588b0e5f430073f6a288eb63f60a0bb1c0/cosmos_logo.svg "Cosmos Logo")
+[![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/ddf43008f5c94a526f373371d9253f65/raw/8cdd070b1ec649a6642ad8c7a039d81b24b9f522/cosmos_banner.svg "Cosmos Logo")](https://gist.githubusercontent.com/thibaulthenry/ddf43008f5c94a526f373371d9253f65/raw/8cdd070b1ec649a6642ad8c7a039d81b24b9f522/cosmos_banner.svg "Cosmos Logo")
 
 ___
 
