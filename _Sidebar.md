@@ -1,8 +1,6 @@
-# Contents
+## Contents
 
-***
-
-## Setup
+### Setup
 
 
-## Features
+### Features
