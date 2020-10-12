@@ -1,4 +1,4 @@
-[![Cosmos Logo](https://i.ibb.co/WtJ1C9s/cosmos-logo.png "Cosmos Logo")](https://i.ibb.co/WtJ1C9s/cosmos-logo.png "Cosmos Logo")
+[![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/aade7a0a013b39ddc764613830d1d5cb/raw/18e20b588b0e5f430073f6a288eb63f60a0bb1c0/cosmos_logo.svg "Cosmos Logo")](https://gist.githubusercontent.com/thibaulthenry/aade7a0a013b39ddc764613830d1d5cb/raw/18e20b588b0e5f430073f6a288eb63f60a0bb1c0/cosmos_logo.svg "Cosmos Logo")
 
 ___
 
