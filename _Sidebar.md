@@ -20,3 +20,4 @@
 * **[Tutorial videos](https://github.com/thibaulthenry/cosmos/wiki/Tutorial-videos)**
 * **[Bugs](https://github.com/thibaulthenry/cosmos/wiki/Bugs)**
 * **[Community](https://github.com/thibaulthenry/cosmos/wiki/Community)**
+* **[Community](https://github.com/thibaulthenry/cosmos/wiki/About)**
