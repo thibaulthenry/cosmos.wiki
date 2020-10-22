@@ -10,3 +10,6 @@ It takes full advantage of the capabilities of the Sponge API for an enhanced us
 
 Something wrong? Feel free to use the help command that will provides you a bunch of examples for your needs.
 
+
+Let's check out why you should use [Cosmos](https://github.com/thibaulthenry/cosmos/wiki/Why-Cosmos-%3F) for world management on your Minecraft server
+
