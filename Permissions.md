@@ -8,6 +8,7 @@
 
 ![Cosmos Permissions Graph](https://gist.githubusercontent.com/thibaulthenry/88f1939129a858d496411bf3e1b4eee2/raw/c2dcf6e0370a2d49639536b4f8b485d3c89f7dca/CosmosPermissions.svg "Cosmos Permissions Graph")
 
+## Permissions list
 
 The following table contains all the permissions available in Cosmos
 
