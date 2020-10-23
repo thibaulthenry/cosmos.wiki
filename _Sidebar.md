@@ -9,6 +9,11 @@
 * **[Installation](https://github.com/thibaulthenry/cosmos/wiki/Installation)**
 * **[Configuration](https://github.com/thibaulthenry/cosmos/wiki/Configuration)**
 * **[Permissions](https://github.com/thibaulthenry/cosmos/wiki/Permissions)**
+    - [What are permissions ?](https://github.com/thibaulthenry/cosmos/wiki/Permissions#what-are-permissions-)
+    - [Recommanded plugin](https://github.com/thibaulthenry/cosmos/wiki/Permissions#recommanded-permissions-plugin)
+    - [Sponge behavior](https://github.com/thibaulthenry/cosmos/wiki/Permissions#sponge-permissions-behavior)
+    - [Cosmos structure](https://github.com/thibaulthenry/cosmos/wiki/Permissions#cosmos-permissions-structure)
+    - [Permissions list](https://github.com/thibaulthenry/cosmos/wiki/Permissions#permissions-list)
 
 ### Features
 
