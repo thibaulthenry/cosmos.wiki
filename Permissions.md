@@ -1,3 +1,5 @@
+[![Cosmos Permissions Graph](https://gist.github.com/thibaulthenry/88f1939129a858d496411bf3e1b4eee2 "Cosmos Permissions Graph")]
+
 The following table contains all the permissions available in Cosmos
 
 |     Module     |                    Permission                    | Suggested role |                           Description                           |
