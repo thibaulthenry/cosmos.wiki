@@ -1,12 +1,31 @@
 ## What are permissions ?
 
+Permissions are used to determine whether a player can or cannot do a specific action on your server. A permission is structured as case-insensitive string key which is separated in parts using the dot character : 
+
+`<PluginID>.<MainGroup>.<Subgroup1>...`
+
+Sponge provides a complete permission structure for Minecraft that you can use to allow player to use **[vanilla commands](https://docs.spongepowered.org/stable/en/server/spongineer/commands.html)**.
+
 ## Recommanded permissions plugin
+
+Cosmos permission system has been fully tested and approved with **[Luckperms plugin](https://ore.spongepowered.org/Luck/LuckPerms])** which is the most used Sponge permission plugin.
+
+However, Cosmos should be working fine with any permission plugins designed for Sponge.
 
 ## Sponge permissions behavior
 
+Sponge has a quite different behavior for permissions than have Spigot, Paper... Indeed it provides implicit inheritance between differents parts that compose a single permission. 
+
+For example, as `cosmos` permission contains every sub permissions in Cosmos structure (see [next section](https://github.com/thibaulthenry/cosmos/wiki/Permissions#cosmos-permissions-structure)), like `cosmos.commands` or `cosmos.modules`, giving this permission to a player will grant him full access to Cosmos plugin without having to use a wildcard like `cosmos.*`.
+
+With Minecraft example, giving `minecraft.command` permission will allow player to use every vanilla commands because they all have this root part in permission.
+
 ## Cosmos permissions structure
 
-![Cosmos Permissions Graph](https://gist.githubusercontent.com/thibaulthenry/88f1939129a858d496411bf3e1b4eee2/raw/c2dcf6e0370a2d49639536b4f8b485d3c89f7dca/CosmosPermissions.svg "Cosmos Permissions Graph")
+_Click onto to extend_
+
+<a href="https://gist.githubusercontent.com/thibaulthenry/88f1939129a858d496411bf3e1b4eee2/raw/c2dcf6e0370a2d49639536b4f8b485d3c89f7dca/CosmosPermissions.svg" target="_blank" title="Cosmos Permissions Graph">![Cosmos Permissions Graph](https://gist.githubusercontent.com/thibaulthenry/88f1939129a858d496411bf3e1b4eee2/raw/c2dcf6e0370a2d49639536b4f8b485d3c89f7dca/CosmosPermissions.svg "Cosmos Permissions Graph")</a>
+
 
 ## Permissions list
 
