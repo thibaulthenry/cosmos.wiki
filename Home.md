@@ -1,4 +1,4 @@
-![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/2ebd84ed3a513ed4b1830177955d49a2/raw/2afd51f998247c81e9239bfd17ef5b026eb9af7f/cosmos_banner_2.svg "Cosmos Logo")
+![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/f3c1a4c2b89f4540677a9cf43b0e357f/raw/c7666f1ddf44f69b184adbf13889c9115d06778d/cosmos_banner_3.svg "Cosmos Logo")
 
 ## Cosmos - Multi-world and per-world management
 
