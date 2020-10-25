@@ -1,6 +1,4 @@
-[![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/ddf43008f5c94a526f373371d9253f65/raw/8cdd070b1ec649a6642ad8c7a039d81b24b9f522/cosmos_banner.svg "Cosmos Logo")](https://gist.githubusercontent.com/thibaulthenry/ddf43008f5c94a526f373371d9253f65/raw/8cdd070b1ec649a6642ad8c7a039d81b24b9f522/cosmos_banner.svg "Cosmos Logo")
-
-___
+![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/2ebd84ed3a513ed4b1830177955d49a2/raw/2afd51f998247c81e9239bfd17ef5b026eb9af7f/cosmos_banner_2.svg "Cosmos Logo")
 
 ## Cosmos - Multi-world and per-world management
 
