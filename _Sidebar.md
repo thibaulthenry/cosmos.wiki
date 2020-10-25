@@ -1,11 +1,8 @@
 ## Contents
-
 * **[Home](https://github.com/thibaulthenry/cosmos/wiki)**
 * **[Why Cosmos ?](https://github.com/thibaulthenry/cosmos/wiki/Why-Cosmos-%3F)**
 * **[Credits](https://github.com/thibaulthenry/cosmos/wiki/Credits)**
-
 ### Setup
-
 * **[Installation](https://github.com/thibaulthenry/cosmos/wiki/Installation)**
     - [Download Sponge](https://github.com/thibaulthenry/cosmos/wiki/Installation#step-1---download-sponge-)
     - [Init server](https://github.com/thibaulthenry/cosmos/wiki/Installation#step-2---start-sponge-server-for-the-first-time-)
@@ -13,7 +10,6 @@
     - [Download Cosmos](https://github.com/thibaulthenry/cosmos/wiki/Installation#step-4---download--install-cosmos)
     - [Launch script](https://github.com/thibaulthenry/cosmos/wiki/Installation#step-5---create-a-launch-script)
     - [Start server](https://github.com/thibaulthenry/cosmos/wiki/Installation#step-6---finally-start-the-server)
-
 * **[Configuration](https://github.com/thibaulthenry/cosmos/wiki/Configuration)**
 * **[Permissions](https://github.com/thibaulthenry/cosmos/wiki/Permissions)**
     - [What are permissions ?](https://github.com/thibaulthenry/cosmos/wiki/Permissions#what-are-permissions-)
@@ -21,14 +17,10 @@
     - [Sponge behavior](https://github.com/thibaulthenry/cosmos/wiki/Permissions#sponge-permissions-behavior)
     - [Cosmos structure](https://github.com/thibaulthenry/cosmos/wiki/Permissions#cosmos-permissions-structure)
     - [Permissions list](https://github.com/thibaulthenry/cosmos/wiki/Permissions#permissions-list)
-
 ### Features
-
 * **[Commands](https://github.com/thibaulthenry/cosmos/wiki/Commands)**
 * **[Release notes](https://github.com/thibaulthenry/cosmos/wiki/Release-notes)**
-
 ### Other
-
 * **[Tutorial videos](https://github.com/thibaulthenry/cosmos/wiki/Tutorial-videos)**
 * **[Bugs](https://github.com/thibaulthenry/cosmos/wiki/Bugs)**
 * **[Community](https://github.com/thibaulthenry/cosmos/wiki/Community)**
