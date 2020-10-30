@@ -16,16 +16,81 @@ However, Cosmos should be working fine with any permission plugins designed for 
 
 Sponge has a quite different behavior for permissions than have Spigot, Paper... Indeed it provides implicit inheritance between differents parts that compose a single permission. 
 
-For example, as `cosmos` permission contains every sub permissions in Cosmos structure (see [next section](https://github.com/thibaulthenry/cosmos/wiki/Permissions#cosmos-permissions-structure)), like `cosmos.commands` or `cosmos.modules`. It means that giving this permission to a player will grant him full access to Cosmos plugin without having to use a wildcard like `cosmos.*`.
+For example, as `cosmos` permission contains every sub permissions in Cosmos structure (see **[next section](https://github.com/thibaulthenry/cosmos/wiki/Permissions#cosmos-permissions-structure)**), like `cosmos.commands` or `cosmos.modules`. It means that giving this permission to a player will grant him full access to Cosmos plugin without having to use a wildcard like `cosmos.*`.
 
 With Minecraft example, giving `minecraft.command` permission will allow player to use every vanilla commands because they all have this root part in permission.
 
+Sponge also gives the ability to negate a permission, by setting it to `false`.
+
 ## Cosmos permissions structure
+
+To comprehend Cosmos permissions structure, you can visualize it as a directory explorer where folders represent Cosmos modules and files represents Cosmos commands.
+
+Thus, to grant player access to a specific command, you have to give him access to the corresponding file and to all the upper folder where the file is nested into including the equivalent-level root folder to work.
+
+If you did not get how the magic works, be aware that required permissions for any command are listed in the **[command section](https://github.com/thibaulthenry/cosmos/wiki/Commands)**.
 
 _Click onto to extend_
 
-<a href="https://gist.githubusercontent.com/thibaulthenry/88f1939129a858d496411bf3e1b4eee2/raw/c2dcf6e0370a2d49639536b4f8b485d3c89f7dca/CosmosPermissions.svg" target="_blank" title="Cosmos Permissions Graph">![Cosmos Permissions Graph](https://gist.githubusercontent.com/thibaulthenry/88f1939129a858d496411bf3e1b4eee2/raw/c2dcf6e0370a2d49639536b4f8b485d3c89f7dca/CosmosPermissions.svg "Cosmos Permissions Graph")</a>
+<a href="https://gist.githubusercontent.com/thibaulthenry/e96be37ab59b2e387d660337a1d87aff/raw/d5e249d6b3f31a9eab43ebfedf6bfe5cfed5bb47/CosmosPermissions.svg" target="_blank" title="Cosmos Permissions Graph">![Cosmos Permissions Graph ](https://gist.githubusercontent.com/thibaulthenry/e96be37ab59b2e387d660337a1d87aff/raw/d5e249d6b3f31a9eab43ebfedf6bfe5cfed5bb47/CosmosPermissions.svg "Cosmos Permissions Graph - Click onto to extend")</a>
 
+**Examples :** 
+
+* Help command
+
+As the command is stored inside the root module, you do not need an extra access to the equivalent-level root module, because it is the desired module itself. Therefore, to give access to the help command, grant these two permissions: 
+
+`cosmos.modules.root`
+
+`cosmos.commands.root.help`
+
+* Border information command
+
+Here, the command is stored inside the border module. You need extra access to the equivalent-level root module. Therefore, to give access to the border information command, grant these three permissions: 
+
+`cosmos.modules.root`
+
+`cosmos.modules.border`
+
+`cosmos.commands.border.information`
+
+* Scoreboard players list command
+
+Here, the command is stored inside the player module, which is nested into the scoreboard module. You need extra access to the  equivalent-level root modules of both player and scoreboard modules. Therefore, to give access to the scoreboard players list command, grant these five permissions: 
+
+`cosmos.modules.root`
+
+`cosmos.modules.scoreboard`
+
+`cosmos.modules.scoreboard.root`
+
+`cosmos.modules.scoreboard.players`
+
+`cosmos.commands.scoreboard.players.list`
+
+* All commands of time module
+
+Here, the commands are stored inside the time module. You need extra access to the equivalent-level root module. Therefore, to give access to the all commands of the time module, grant these three permissions: 
+
+`cosmos.modules.root`
+
+`cosmos.modules.time`
+
+`cosmos.commands.time` (no `*` wildcard, see **[Sponge permissions inheritance](https://github.com/thibaulthenry/cosmos/wiki/Permissions#sponge-permissions-behavior)**)
+
+* All commands of time module without forecast command
+
+As Sponge gives us the possibility to negate a permission, you can deny access to only one _(or more)_ commands. It can be useful to allow almost all commands of a huge module.
+
+Here, the commands are stored inside the time module. You need extra access to the equivalent-level root module. Therefore, to give access to the all commands of the time module without forecast command, grant/revoke these four permissions: 
+
+`cosmos.modules.root` → `true`
+
+`cosmos.modules.time` → `true`
+
+`cosmos.commands.time` → `true`
+
+`cosmos.commands.time.forecast` → `false`
 
 ## Permissions list
 
