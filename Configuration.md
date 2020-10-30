@@ -1,3 +1,5 @@
+![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/f3c1a4c2b89f4540677a9cf43b0e357f/raw/c7666f1ddf44f69b184adbf13889c9115d06778d/cosmos_banner_3.svg "Cosmos Logo")
+
 Cosmos is a lightweight plugin as its configuration, made up of a single file.
  
 To configure Cosmos, open the config folder of your Sponge server and edit the `cosmos.conf` file inside.
