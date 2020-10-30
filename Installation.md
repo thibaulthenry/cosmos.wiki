@@ -1,3 +1,5 @@
+![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/f3c1a4c2b89f4540677a9cf43b0e357f/raw/c7666f1ddf44f69b184adbf13889c9115d06778d/cosmos_banner_3.svg "Cosmos Logo")
+
 As Cosmos is a Sponge plugin, you will have to install a Minecraft server running on Sponge Vanilla or Sponge Forge, depending on your needs.
 
 I highly recommend you to check you the [**Sponge's documentation**](https://docs.spongepowered.org/stable/en/server/index.html) for further information.
