@@ -19,6 +19,14 @@
     - [Permissions list](https://github.com/thibaulthenry/cosmos/wiki/Permissions#permissions-list)
 ### Features
 * **[Commands](https://github.com/thibaulthenry/cosmos/wiki/Commands)**
+    - [Border](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)
+    - [Properties](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)
+    - [Root](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)
+    - [Scoreboard objectives](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)
+    - [Scoreboard players](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)
+    - [Scoreboard teams](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)
+    - [Time](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)
+    - [Weather](https://github.com/thibaulthenry/cosmos/wiki/Commands#weather-module)
 * **[Release notes](https://github.com/thibaulthenry/cosmos/wiki/Release-notes)**
 ### Other
 * **[Tutorial videos](https://github.com/thibaulthenry/cosmos/wiki/Tutorial-videos)**
