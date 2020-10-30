@@ -16,7 +16,7 @@ However, Cosmos should be working fine with any permission plugins designed for 
 
 Sponge has a quite different behavior for permissions than have Spigot, Paper... Indeed it provides implicit inheritance between differents parts that compose a single permission. 
 
-For example, as `cosmos` permission contains every sub permissions in Cosmos structure (see [next section](https://github.com/thibaulthenry/cosmos/wiki/Permissions#cosmos-permissions-structure)), like `cosmos.commands` or `cosmos.modules`, giving this permission to a player will grant him full access to Cosmos plugin without having to use a wildcard like `cosmos.*`.
+For example, as `cosmos` permission contains every sub permissions in Cosmos structure (see [next section](https://github.com/thibaulthenry/cosmos/wiki/Permissions#cosmos-permissions-structure)), like `cosmos.commands` or `cosmos.modules`. It means that giving this permission to a player will grant him full access to Cosmos plugin without having to use a wildcard like `cosmos.*`.
 
 With Minecraft example, giving `minecraft.command` permission will allow player to use every vanilla commands because they all have this root part in permission.
 
