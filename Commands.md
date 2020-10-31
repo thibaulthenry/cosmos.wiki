@@ -303,6 +303,46 @@
 ## Scoreboard objectives module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** >
 
+|                      | Add                                                                                                                                                                               |
+|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                                   |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.add` |
+| Usage                |                                                                                                                                                                                   |
+| Arguments            |                                                                                                                                                                                   |
+| Examples             |                                                                                                                                                                                   |
+
+|                      | List                                                                                                                                                                               |
+|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                                    |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.list` |
+| Usage                |                                                                                                                                                                                    |
+| Arguments            |                                                                                                                                                                                    |
+| Examples             |                                                                                                                                                                                    |
+
+|                      | Modify                                                                                                                                                                               |
+|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                                      |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.modify` |
+| Usage                |                                                                                                                                                                                      |
+| Arguments            |                                                                                                                                                                                      |
+| Examples             |                                                                                                                                                                                      |
+
+|                      | Remove                                                                                                                                                                               |
+|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                                      |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.remove` |
+| Usage                |                                                                                                                                                                                      |
+| Arguments            |                                                                                                                                                                                      |
+| Examples             |                                                                                                                                                                                      |
+
+|                      | Set Display                                                                                                                                                                              |
+|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                                          |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.setdisplay` |
+| Usage                |                                                                                                                                                                                          |
+| Arguments            |                                                                                                                                                                                          |
+| Examples             |                                                                                                                                                                                          |
+
 ## Scoreboard players module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)** >
 
