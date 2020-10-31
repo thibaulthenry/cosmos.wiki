@@ -1,7 +1,7 @@
 ![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/f3c1a4c2b89f4540677a9cf43b0e357f/raw/c7666f1ddf44f69b184adbf13889c9115d06778d/cosmos_banner_3.svg "Cosmos Logo")
 
 ## Border module
-< Back | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** >
+< Back | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** >
 
 |                      | Center                                                                              |
 |----------------------|-------------------------------------------------------------------------------------|
@@ -74,7 +74,7 @@
 | Examples             |                                                                                          |
 
 ## Properties module
-< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** >
+< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** >
 
 |                      | Allow Commands Blocks                                                                                   |
 |----------------------|---------------------------------------------------------------------------------------------------------|
@@ -154,7 +154,7 @@
 | Examples             |                                                                                                    |
 
 ## Root module 
-< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** >
+< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** >
 
 ## Scoreboard objectives module
 
