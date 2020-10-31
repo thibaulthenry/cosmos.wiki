@@ -301,13 +301,16 @@
 | Examples             |                                                              |
 
 ## Scoreboard objectives module
-
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** >
 
 ## Scoreboard players module
+< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)** >
 
 ## Scoreboard teams module
+< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** >
 
 ## Time module
+< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#weather-module)** >
 
 ## Weather module
+< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | Next >
