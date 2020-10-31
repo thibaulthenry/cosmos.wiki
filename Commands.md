@@ -156,7 +156,153 @@
 ## Root module 
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** >
 
+|                      | Backup                                                 |
+|----------------------|--------------------------------------------------------|
+| Description          |                                                        |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.backup` |
+| Usage                |                                                        |
+| Arguments            |                                                        |
+| Examples             |                                                        |
+
+|                      | Delete                                                 |
+|----------------------|--------------------------------------------------------|
+| Description          |                                                        |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.delete` |
+| Usage                |                                                        |
+| Arguments            |                                                        |
+| Examples             |                                                        |
+
+|                      | Disable                                                 |
+|----------------------|---------------------------------------------------------|
+| Description          |                                                         |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.disable` |
+| Usage                |                                                         |
+| Arguments            |                                                         |
+| Examples             |                                                         |
+
+|                      | Duplicate                                                 |
+|----------------------|-----------------------------------------------------------|
+| Description          |                                                           |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.duplicate` |
+| Usage                |                                                           |
+| Arguments            |                                                           |
+| Examples             |                                                           |
+
+|                      | Enable                                                 |
+|----------------------|--------------------------------------------------------|
+| Description          |                                                        |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.enable` |
+| Usage                |                                                        |
+| Arguments            |                                                        |
+| Examples             |                                                        |
+
+|                      | Help                                                 |
+|----------------------|------------------------------------------------------|
+| Description          |                                                      |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.help` |
+| Usage                |                                                      |
+| Arguments            |                                                      |
+| Examples             |                                                      |
+
+|                      | Import                                                 |
+|----------------------|--------------------------------------------------------|
+| Description          |                                                        |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.import` |
+| Usage                |                                                        |
+| Arguments            |                                                        |
+| Examples             |                                                        |
+
+|                      | List                                                 |
+|----------------------|------------------------------------------------------|
+| Description          |                                                      |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.list` |
+| Usage                |                                                      |
+| Arguments            |                                                      |
+| Examples             |                                                      |
+
+|                      | Move                                                 |
+|----------------------|------------------------------------------------------|
+| Description          |                                                      |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.move` |
+| Usage                |                                                      |
+| Arguments            |                                                      |
+| Examples             |                                                      |
+
+|                      | Move To                                                |
+|----------------------|--------------------------------------------------------|
+| Description          |                                                        |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.moveto` |
+| Usage                |                                                        |
+| Arguments            |                                                        |
+| Examples             |                                                        |
+
+|                      | New                                                 |
+|----------------------|-----------------------------------------------------|
+| Description          |                                                     |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.new` |
+| Usage                |                                                     |
+| Arguments            |                                                     |
+| Examples             |                                                     |
+
+|                      | Per World                                                |
+|----------------------|----------------------------------------------------------|
+| Description          |                                                          |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.perworld` |
+| Usage                |                                                          |
+| Arguments            |                                                          |
+| Examples             |                                                          |
+
+|                      | Position                                                 |
+|----------------------|----------------------------------------------------------|
+| Description          |                                                          |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.position` |
+| Usage                |                                                          |
+| Arguments            |                                                          |
+| Examples             |                                                          |
+
+|                      | Rename                                                 |
+|----------------------|--------------------------------------------------------|
+| Description          |                                                        |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.rename` |
+| Usage                |                                                        |
+| Arguments            |                                                        |
+| Examples             |                                                        |
+
+|                      | Reset                                                 |
+|----------------------|-------------------------------------------------------|
+| Description          |                                                       |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.reset` |
+| Usage                |                                                       |
+| Arguments            |                                                       |
+| Examples             |                                                       |
+
+|                      | Restore                                                 |
+|----------------------|---------------------------------------------------------|
+| Description          |                                                         |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.restore` |
+| Usage                |                                                         |
+| Arguments            |                                                         |
+| Examples             |                                                         |
+
+|                      | Unload                                                 |
+|----------------------|--------------------------------------------------------|
+| Description          |                                                        |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.unload` |
+| Usage                |                                                        |
+| Arguments            |                                                        |
+| Examples             |                                                        |
+
+|                      | View Distance                                                |
+|----------------------|--------------------------------------------------------------|
+| Description          |                                                              |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.viewdistance` |
+| Usage                |                                                              |
+| Arguments            |                                                              |
+| Examples             |                                                              |
+
 ## Scoreboard objectives module
+
+< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** >
 
 ## Scoreboard players module
 
