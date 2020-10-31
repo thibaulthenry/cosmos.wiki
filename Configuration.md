@@ -4,7 +4,28 @@ Cosmos is a lightweight plugin as its configuration, made up of a single file.
  
 To configure Cosmos, open the config folder of your Sponge server and edit the `cosmos.conf` file inside.
 
-[![Cosmos configuration file](https://drive.google.com/uc?id=1MLosdLxDeLl5uIw03y72rIVi9fajytll "Cosmos Logo")](https://drive.google.com/uc?id=1MLosdLxDeLl5uIw03y72rIVi9fajytll "Cosmos configuration file")
+```java
+perworld {
+    advancements=false
+    chats=false
+    commandblocks=false
+    experiences=false
+    gamemodes=false
+    healths=false
+    hungers=false
+    inventories=false
+    scoreboards=false
+    tablists=false
+}
+
+time {
+    realtime=true
+    realtimesmoothupdate=true
+    realtimeworlds=[]
+    ignoreplayerssleeping=true
+    ignoreplayerssleepingworlds=[]
+}
+```
 
 ___
 
