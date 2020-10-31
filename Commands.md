@@ -480,5 +480,77 @@
 ## Time module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#weather-module)** >
 
+|                      | Calendar                                                                          |
+|----------------------|-----------------------------------------------------------------------------------|
+| Description          |                                                                                   |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.calendar` |
+| Usage                |                                                                                   |
+| Arguments            |                                                                                   |
+| Examples             |                                                                                   |
+
+|                      | Day                                                                          |
+|----------------------|------------------------------------------------------------------------------|
+| Description          |                                                                              |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.day` |
+| Usage                |                                                                              |
+| Arguments            |                                                                              |
+| Examples             |                                                                              |
+
+|                      | Ignore Players Sleeping                                                                        |
+|----------------------|------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.ignoreplayerssleeping` |
+| Usage                |                                                                                                |
+| Arguments            |                                                                                                |
+| Examples             |                                                                                                |
+
+|                      | Midday                                                                          |
+|----------------------|---------------------------------------------------------------------------------|
+| Description          |                                                                                 |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.midday` |
+| Usage                |                                                                                 |
+| Arguments            |                                                                                 |
+| Examples             |                                                                                 |
+
+|                      | Midnight                                                                          |
+|----------------------|-----------------------------------------------------------------------------------|
+| Description          |                                                                                   |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.midnight` |
+| Usage                |                                                                                   |
+| Arguments            |                                                                                   |
+| Examples             |                                                                                   |
+
+|                      | Night                                                                          |
+|----------------------|--------------------------------------------------------------------------------|
+| Description          |                                                                                |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.night` |
+| Usage                |                                                                                |
+| Arguments            |                                                                                |
+| Examples             |                                                                                |
+
+|                      | Real Time                                                                         |
+|----------------------|-----------------------------------------------------------------------------------|
+| Description          |                                                                                   |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.realtime` |
+| Usage                |                                                                                   |
+| Arguments            |                                                                                   |
+| Examples             |                                                                                   |
+
+|                      | Set                                                                          |
+|----------------------|------------------------------------------------------------------------------|
+| Description          |                                                                              |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.set` |
+| Usage                |                                                                              |
+| Arguments            |                                                                              |
+| Examples             |                                                                              |
+
+|                      | Tomorrow                                                                          |
+|----------------------|-----------------------------------------------------------------------------------|
+| Description          |                                                                                   |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.tomorrow` |
+| Usage                |                                                                                   |
+| Arguments            |                                                                                   |
+| Examples             |                                                                                   |
+
 ## Weather module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | Next >
