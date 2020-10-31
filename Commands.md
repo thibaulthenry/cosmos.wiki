@@ -421,6 +421,62 @@
 ## Scoreboard teams module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** >
 
+|                      | Add                                                                                                                                                                     |
+|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                         |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.add` |
+| Usage                |                                                                                                                                                                         |
+| Arguments            |                                                                                                                                                                         |
+| Examples             |                                                                                                                                                                         |
+
+|                      | Empty                                                                                                                                                                     |
+|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                           |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.empty` |
+| Usage                |                                                                                                                                                                           |
+| Arguments            |                                                                                                                                                                           |
+| Examples             |                                                                                                                                                                           |
+
+|                      | Join                                                                                                                                                                     |
+|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                          |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.join` |
+| Usage                |                                                                                                                                                                          |
+| Arguments            |                                                                                                                                                                          |
+| Examples             |                                                                                                                                                                          |
+
+|                      | Leave                                                                                                                                                                     |
+|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                           |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.leave` |
+| Usage                |                                                                                                                                                                           |
+| Arguments            |                                                                                                                                                                           |
+| Examples             |                                                                                                                                                                           |
+
+|                      | List                                                                                                                                                                     |
+|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                          |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.list` |
+| Usage                |                                                                                                                                                                          |
+| Arguments            |                                                                                                                                                                          |
+| Examples             |                                                                                                                                                                          |
+
+|                      | Option                                                                                                                                                                     |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                            |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.option` |
+| Usage                |                                                                                                                                                                            |
+| Arguments            |                                                                                                                                                                            |
+| Examples             |                                                                                                                                                                            |
+
+|                      | Remove                                                                                                                                                                     |
+|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                            |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.remove` |
+| Usage                |                                                                                                                                                                            |
+| Arguments            |                                                                                                                                                                            |
+| Examples             |                                                                                                                                                                            |
+
 ## Time module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#weather-module)** >
 
