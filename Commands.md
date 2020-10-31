@@ -554,3 +554,35 @@
 
 ## Weather module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | Next >
+
+|                      | Forecast                                                                                |
+|----------------------|-----------------------------------------------------------------------------------------|
+| Description          |                                                                                         |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.forecast` |
+| Usage                |                                                                                         |
+| Arguments            |                                                                                         |
+| Examples             |                                                                                         |
+
+|                      | Rain                                                                                |
+|----------------------|-------------------------------------------------------------------------------------|
+| Description          |                                                                                     |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.rain` |
+| Usage                |                                                                                     |
+| Arguments            |                                                                                     |
+| Examples             |                                                                                     |
+
+|                      | Sun                                                                                |
+|----------------------|------------------------------------------------------------------------------------|
+| Description          |                                                                                    |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.sun` |
+| Usage                |                                                                                    |
+| Arguments            |                                                                                    |
+| Examples             |                                                                                    |
+
+|                      | Thunder                                                                                |
+|----------------------|----------------------------------------------------------------------------------------|
+| Description          |                                                                                        |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.thunder` |
+| Usage                |                                                                                        |
+| Arguments            |                                                                                        |
+| Examples             |                                                                                        |
