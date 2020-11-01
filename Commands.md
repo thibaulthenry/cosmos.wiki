@@ -27,12 +27,13 @@
 | Arguments            | **Loaded-world** _(Optional)_: The targeted world where the border damage threshold will be changed, which must be loaded. <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Distance** _(Optional)_: The distance in blocks before players take damage.<br>When missing the command will show the current border damage threshold in the targeted world. |
 | Examples             | `cm border MyWorld damagethreshold 5` will set the border damage threshold of MyWorld to 5<br>`cm border damagethreshold 3.5` will set the command-source's world border damage threshold to 3.5<br>`cm border MyWorld damagethreshold` will show the current border damage threshold of MyWorld<br>`cm border damagethreshold` will show the current border damage threshold of command-source's world                                                                      |
 
-|                      | Information                                                                              |
-|----------------------|------------------------------------------------------------------------------------------|
-| Description          |                                                                                          |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.information` |
-| Usage                |                                                                                          |
-| Examples             |                                                                                          |
+|                      | Information                                                                                                                                                                                                                                                           |
+|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          | Show information about the world border                                                                                                                                                                                                                               |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.information`                                                                                                                                                                              |
+| Usage                | `cm border [<loaded-world>] information`                                                                                                                                                                                                                              |
+| Arguments            | **Loaded-world** _(Optional)_: The targeted world to show border information about, which must be loaded. <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
+| Examples             | `cm border MyWorld information` will show information about MyWorld's border<br>`cm border info` will show information about command-source's world border                                                                                                            |
 
 |                      | Operate                                                                              |
 |----------------------|--------------------------------------------------------------------------------------|
