@@ -275,13 +275,13 @@
 
 <br>  
    
-|                      | Import                                                 |
-|----------------------|--------------------------------------------------------|
-| Description          |                                                        |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.import` |
-| Usage                |                                                        |
-| Arguments            |                                                        |
-| Examples             |                                                        |
+|                      | Import                                                                                                                      |
+|----------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| Description          | Imports an existing world folder that can be loaded afterwards.<br>Non-imported worlds are named exported worlds in Cosmos. |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.import`                                                                      |
+| Usage                | `cm import <exported-world>`                                                                                                |
+| Arguments            | **Exported World**: The targeted world that will be imported, which must be exported.                                       |
+| Examples             | `cm import MyWorld` will import MyWorld on the server.                                                                      |
 
 <br>  
    
