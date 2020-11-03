@@ -265,13 +265,13 @@
 
 <br>  
    
-|                      | Help                                                 |
-|----------------------|------------------------------------------------------|
-| Description          |                                                      |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.help` |
-| Usage                |                                                      |
-| Arguments            |                                                      |
-| Examples             |                                                      |
+|                      | Help                                                                                                                                     |
+|----------------------|------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          | Shows the pagination of all command helps or only one.                                                                                   |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.help`                                                                                     |
+| Usage                | `cm help [<command>]`                                                                                                                    |
+| Arguments            | **Command** _(Optional)_: The command that will be detailed.<br>When missing, the command will show the pagination of all command helps. |
+| Examples             | `cm help` will show the pagination of all command helps.<br>`cm help move` will show the help for the command `move`.                    |
 
 <br>  
    
