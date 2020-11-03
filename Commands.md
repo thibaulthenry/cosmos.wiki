@@ -245,23 +245,23 @@
 
 <br>  
    
-|                      | Duplicate                                                 |
-|----------------------|-----------------------------------------------------------|
-| Description          |                                                           |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.duplicate` |
-| Usage                |                                                           |
-| Arguments            |                                                           |
-| Examples             |                                                           |
+|                      | Duplicate                                                                                               |
+|----------------------|---------------------------------------------------------------------------------------------------------|
+| Description          | Duplicates a world with a new name.                                                                     |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.duplicate`                                               |
+| Usage                | `cm duplicate <world> <new-name>`                                                                       |
+| Arguments            | **World**: The targeted world that will be duplicated.<br><br>**New Name**: The name of the world copy. |
+| Examples             | `cm duplicate MyWorld AnotherWorld` will generate an exact copy of MyWorld with AnotherWorld as name.   |
 
 <br>  
    
-|                      | Enable                                                 |
-|----------------------|--------------------------------------------------------|
-| Description          |                                                        |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.enable` |
-| Usage                |                                                        |
-| Arguments            |                                                        |
-| Examples             |                                                        |
+|                      | Enable                                                                                                                 |
+|----------------------|------------------------------------------------------------------------------------------------------------------------|
+| Description          | Sets a world as enabled. <br>A world which is enabled but unloaded may be loaded automatically during entity transfer. |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.enable`                                                                 |
+| Usage                | `cm enable <disabled-world>`                                                                                           |
+| Arguments            | **Disabled World**: The targeted world that will be enabled, which must be disabled.                                   |
+| Examples             | `cm enable MyWorld` will enable MyWorld on the server.                                                                 |
 
 <br>  
    
