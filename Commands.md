@@ -220,17 +220,21 @@
 | Description          | Saves a copy of a world that can be restored afterwards.<br>Only one backup can be saved at once. Using this command will override existing backup.   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.backup`                                                                                                |
 | Usage                | `cm backup <unloaded-world \| disabled-world \| exported-world>`                                                                                      |
-| Arguments            | **Unloaded World, Disabled World or Exported World**: The targeted world that will be saved as backup, which can be unloaded, disabled or exported.   |
+| Arguments            | **Unloaded World, Disabled World or Exported World**: The targeted world that will be saved as backup, which must either be unloaded, disabled or exported. |
 | Examples             | `cm backup MyWorld` will save a backup of MyWorld.                                                                                                    |
 
-|                      | Delete                                                 |
-|----------------------|--------------------------------------------------------|
-| Description          |                                                        |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.delete` |
-| Usage                |                                                        |
-| Arguments            |                                                        |
-| Examples             |                                                        |
+<br>  
+   
+|                      | Delete                                                                                                                                                 |
+|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          | Deletes a world from the server, including world folder and Cosmos per world files.                                                                    |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.delete`                                                                                                 |
+| Usage                | `cm delete <unloaded-world \| disabled-world \| exported-world>`                                                                                       |
+| Arguments            | **Unloaded World, Disabled World or Exported World**: The targeted world that will be deleted, which must either be unloaded, disabled or exported. |
+| Examples             | `cm delete MyWorld` will delete any track of MyWorld from the server.                                                                                  |
 
+<br>  
+   
 |                      | Disable                                                 |
 |----------------------|---------------------------------------------------------|
 | Description          |                                                         |
@@ -239,6 +243,8 @@
 | Arguments            |                                                         |
 | Examples             |                                                         |
 
+<br>  
+   
 |                      | Duplicate                                                 |
 |----------------------|-----------------------------------------------------------|
 | Description          |                                                           |
@@ -247,6 +253,8 @@
 | Arguments            |                                                           |
 | Examples             |                                                           |
 
+<br>  
+   
 |                      | Enable                                                 |
 |----------------------|--------------------------------------------------------|
 | Description          |                                                        |
@@ -255,6 +263,8 @@
 | Arguments            |                                                        |
 | Examples             |                                                        |
 
+<br>  
+   
 |                      | Help                                                 |
 |----------------------|------------------------------------------------------|
 | Description          |                                                      |
@@ -263,6 +273,8 @@
 | Arguments            |                                                      |
 | Examples             |                                                      |
 
+<br>  
+   
 |                      | Import                                                 |
 |----------------------|--------------------------------------------------------|
 | Description          |                                                        |
@@ -271,6 +283,8 @@
 | Arguments            |                                                        |
 | Examples             |                                                        |
 
+<br>  
+   
 |                      | List                                                 |
 |----------------------|------------------------------------------------------|
 | Description          |                                                      |
@@ -279,6 +293,8 @@
 | Arguments            |                                                      |
 | Examples             |                                                      |
 
+<br>  
+   
 |                      | Move                                                 |
 |----------------------|------------------------------------------------------|
 | Description          |                                                      |
@@ -287,6 +303,8 @@
 | Arguments            |                                                      |
 | Examples             |                                                      |
 
+<br>  
+   
 |                      | Move To                                                |
 |----------------------|--------------------------------------------------------|
 | Description          |                                                        |
@@ -295,6 +313,8 @@
 | Arguments            |                                                        |
 | Examples             |                                                        |
 
+<br>  
+   
 |                      | New                                                 |
 |----------------------|-----------------------------------------------------|
 | Description          |                                                     |
@@ -303,6 +323,8 @@
 | Arguments            |                                                     |
 | Examples             |                                                     |
 
+<br>  
+   
 |                      | Per World                                                |
 |----------------------|----------------------------------------------------------|
 | Description          |                                                          |
@@ -311,6 +333,8 @@
 | Arguments            |                                                          |
 | Examples             |                                                          |
 
+<br>  
+   
 |                      | Position                                                 |
 |----------------------|----------------------------------------------------------|
 | Description          |                                                          |
@@ -319,6 +343,8 @@
 | Arguments            |                                                          |
 | Examples             |                                                          |
 
+<br>  
+   
 |                      | Rename                                                 |
 |----------------------|--------------------------------------------------------|
 | Description          |                                                        |
@@ -327,6 +353,8 @@
 | Arguments            |                                                        |
 | Examples             |                                                        |
 
+<br>  
+   
 |                      | Reset                                                 |
 |----------------------|-------------------------------------------------------|
 | Description          |                                                       |
@@ -335,6 +363,8 @@
 | Arguments            |                                                       |
 | Examples             |                                                       |
 
+<br>  
+   
 |                      | Restore                                                 |
 |----------------------|---------------------------------------------------------|
 | Description          |                                                         |
@@ -343,6 +373,8 @@
 | Arguments            |                                                         |
 | Examples             |                                                         |
 
+<br>  
+   
 |                      | Unload                                                 |
 |----------------------|--------------------------------------------------------|
 | Description          |                                                        |
@@ -351,6 +383,8 @@
 | Arguments            |                                                        |
 | Examples             |                                                        |
 
+<br>  
+   
 |                      | View Distance                                                |
 |----------------------|--------------------------------------------------------------|
 | Description          |                                                              |
