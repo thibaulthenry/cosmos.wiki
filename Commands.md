@@ -215,13 +215,13 @@
 ## Root module 
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** >
 
-|                      | Backup                                                 |
-|----------------------|--------------------------------------------------------|
-| Description          |                                                        |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.backup` |
-| Usage                |                                                        |
-| Arguments            |                                                        |
-| Examples             |                                                        |
+|                      | Backup                                                                                                                                                |
+|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          | Saves a copy of a world that can be restored afterwards.<br>Only one backup can be saved at once. Using this command will override existing backup.   |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.backup`                                                                                                |
+| Usage                | `cm backup <unloaded-world \| disabled-world \| exported-world>`                                                                                      |
+| Arguments            | **Unloaded World, Disabled World or Exported World**: The targeted world that will be saved as backup, which can be unloaded, disabled or exported.   |
+| Examples             | `cm backup MyWorld` will save a backup of MyWorld.                                                                                                    |
 
 |                      | Delete                                                 |
 |----------------------|--------------------------------------------------------|
