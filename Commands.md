@@ -235,13 +235,13 @@
 
 <br>  
    
-|                      | Disable                                                 |
-|----------------------|---------------------------------------------------------|
-| Description          |                                                         |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.disable` |
-| Usage                |                                                         |
-| Arguments            |                                                         |
-| Examples             |                                                         |
+|                      | Disable                                                                                                                                                            |
+|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          | Sets a world as disabled.  <br>A disabled world will not be loaded on server restart. <br>A disabled world can not be loaded automatically during entity transfer. |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.disable`                                                                                                            |
+| Usage                | `cm disable <unloaded-world>`                                                                                                                                      |
+| Arguments            | **Unloaded World**: The targeted world that will be disabled, which must be unloaded.                                                                              |
+| Examples             | `cm disable MyWorld` will disable MyWorld on the server.                                                                                                           |
 
 <br>  
    
