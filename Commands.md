@@ -285,13 +285,12 @@
 
 <br>  
    
-|                      | List                                                 |
-|----------------------|------------------------------------------------------|
-| Description          |                                                      |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.list` |
-| Usage                |                                                      |
-| Arguments            |                                                      |
-| Examples             |                                                      |
+|                      | List                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          | Shows a pagination of all existing worlds on the server.<br>Worlds can exist in 4 different states :<br>  - **Loaded**: fully accessible for players.<br>  - **Unloaded** _(Unloaded & Enabled)_: Not accessible for players. May be automatically loaded during entity transfer. <br>  - **Disabled** _(Unloaded & Disabled)_: Not accessible for players. Can't be automatically loaded during entity transfer.<br>  - **Exported**: Non-imported worlds that are stored in server folders.  |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.list`                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| Usage                | `cm list`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Examples             | `cm list` will show the list of all worlds.                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
 <br>  
    
