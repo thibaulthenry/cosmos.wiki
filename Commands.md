@@ -293,7 +293,17 @@
 | Examples             | `cm list` will show the list of all worlds.                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
 <br>  
-   
+
+|                      | Load                                                                                |
+|----------------------|-------------------------------------------------------------------------------------|
+| Description          | Loads a world on the server. Players will be able to join afterwards.               |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.load`                                |
+| Usage                | `cm load <unloaded-world>`                                                          |
+| Arguments            | **Unloaded World**: The targeted world that will be loaded, which must be unloaded. |
+| Examples             | `cm load MyWorld` will load MyWorld on the server.                                  |
+
+<br>  
+
 |                      | Move                                                 |
 |----------------------|------------------------------------------------------|
 | Description          |                                                      |
