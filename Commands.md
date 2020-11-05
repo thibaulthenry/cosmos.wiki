@@ -354,33 +354,33 @@
 
 <br>  
    
-|                      | Rename                                                 |
-|----------------------|--------------------------------------------------------|
-| Description          |                                                        |
+|  | Rename |
+|-|-|
+| Description | Renames a world with a new name.   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.rename` |
-| Usage                |                                                        |
-| Arguments            |                                                        |
-| Examples             |                                                        |
+| Usage | `cm rename <unloaded-world> <new-name>` |
+| Arguments | **Unloaded World**: The targeted world that will be renamed, which must be unloaded.<br><br>**New Name**: The new name of the targeted world. |
+| Examples | `cm rename MyWorld AnotherWorld` will rename MyWorld in AnotherWorld. |
 
 <br>  
    
-|                      | Reset                                                 |
-|----------------------|-------------------------------------------------------|
-| Description          |                                                       |
+|  | Reset |
+|-|-|
+| Description | Resets a world with an existing backup of it. <br>Resetting consists in unloading, restoring from backup, and loading a world in once. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.reset` |
-| Usage                |                                                       |
-| Arguments            |                                                       |
-| Examples             |                                                       |
+| Usage | `cm reset <world-backup>` |
+| Arguments | **World Backup**: The backup of the targeted world that will be reset. |
+| Examples | `cm reset MyWorld` will reset MyWorld which means it will be unloaded, restored from its last backup, and then loaded again. |
 
 <br>  
    
-|                      | Restore                                                 |
-|----------------------|---------------------------------------------------------|
-| Description          |                                                         |
+|  | Restore |
+|-|-|
+| Description | Restores a world with an existing backup of it. <br>The world must be unloaded beforehand. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.restore` |
-| Usage                |                                                         |
-| Arguments            |                                                         |
-| Examples             |                                                         |
+| Usage | `cm restore <world-backup>` |
+| Arguments | **World Backup**: The backup of the targeted world that will be restored. |
+| Examples | `cm restore MyWorldBackup` will restore MyWorldBackup. |
 
 <br>  
    
