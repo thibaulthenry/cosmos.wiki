@@ -314,13 +314,13 @@
 
 <br>  
    
-|                      | Move To                                                |
-|----------------------|--------------------------------------------------------|
-| Description          |                                                        |
+|  | Move To |
+|-|-|
+| Description | Transfers one or many entities to a destination entity.   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.moveto` |
-| Usage                |                                                        |
-| Arguments            |                                                        |
-| Examples             |                                                        |
+| Usage | `cm moveto <destination-target> [<targets>] [--safe-only]` |
+| Arguments | **Destination Target**: The entity where all targets will be transferred to.<br><br>**Targets** _(Optional)_: The entities that will be moved. Use any selector starting with `@` to target entities.<br>When missing, the moved target will correspond the command-source or command will fail if the source is not locatable.<br><br>**Safe Only Flag** _(Optional)_: Using this flag, targets will be transfered to the closest safe position from the given destination target. If there is no safe position, the command will fail.<br>When missing, the command will move targets to the exact destination target position. |
+| Examples | `cm moveto SomebodyElse Someone` will move Someone to the position of SomebodyElse.  <br>`cm moveto Someone` will move command-source to the position of Someone.<br>`cm moveto Someone @e[r=35]` will move all entities targeted by the selector `@e[r=35]` to the position of Someone.<br>`cm move SomebodyElse Someone --safe-only` will move Someone to the position of SomebodyElse in a safe way. |
 
 <br>  
    
