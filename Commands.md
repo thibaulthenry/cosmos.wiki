@@ -384,13 +384,13 @@
 
 <br>  
    
-|                      | Unload                                                 |
-|----------------------|--------------------------------------------------------|
-| Description          |                                                        |
+|  | Unload |
+|-|-|
+| Description | Unload a world from the server. <br>The world will not be accessible for players anymore. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.unload` |
-| Usage                |                                                        |
-| Arguments            |                                                        |
-| Examples             |                                                        |
+| Usage | `cm unload <loaded-world>` |
+| Arguments | **Loaded World**: The targeted world that will be unloaded, which must be loaded. |
+| Examples | `cm unload MyWorld` will unload MyWorld from the server. |
 
 <br>  
    
