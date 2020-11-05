@@ -394,13 +394,13 @@
 
 <br>  
    
-|                      | View Distance                                                |
-|----------------------|--------------------------------------------------------------|
-| Description          |                                                              |
+|  | View Distance |
+|-|-|
+| Description | Sets view distance of players on a world. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.viewdistance` |
-| Usage                |                                                              |
-| Arguments            |                                                              |
-| Examples             |                                                              |
+| Usage | `cm viewdistance [<loaded-world>] [<distance-in-chunks>]` |
+| Arguments | **Loaded World** _(Optional)_: The targeted world that will be unloaded, which must be loaded.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Distance In Chunks** _(Optional)_: The view distance of players in chunks. The distance goes from 3 to 32 chunks.<br>When missing the command will show the current view distance in the targeted world. |
+| Examples | `cm viewdistance MyWorld 32` will set the view distance on MyWorld to 32 chunks.<br>`cm viewdistance 3` will set the view distance on command-source's world to 3 chunks.<br>`cm viewdistance MyWorld` will show the current view distance in MyWorld.<br>`cm viewdistance` will show the current view distance in command-source's world. |
 
 ## Scoreboard objectives module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** >
