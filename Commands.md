@@ -324,13 +324,13 @@
 
 <br>  
    
-|                      | New                                                 |
-|----------------------|-----------------------------------------------------|
-| Description          |                                                     |
+|  | New |
+|-|-|
+| Description | Creates a new world on the server.  <br>Specify world dimension, world generator and world modifiers to customize your world.  <br>Be careful! Compability between world dimensions, world generator types and world modifiers is not assured. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.new` |
-| Usage                |                                                     |
-| Arguments            |                                                     |
-| Examples             |                                                     |
+| Usage | `cm new <new-name> [<world-dimension>] [<world-generator>] [<world-modifiers>]` |
+| Arguments | **New Name**: The name of the new world. You can not override existing world name.<br><br>**World Dimension** _(Optional)_: The dimension of the new world, `overworld`, `nether` or `the_end`.<br>When missing, the dimension will be overworld by default.<br><br>**World Generator** _(Optional)_: The generator of the new world, `overworld`, `nether`, `the_end`, `amplified`, `flat` _and more_.<br>When missing, the generator will match the world dimension.<br><br>**World Modifiers**: _(Optional)_: The modifiers of the new world, `skylands` or `void`. |
+| Examples | `cm new MyNewWorld` will create a world named MyNewWorld with overworld generation settings.<br>`cm new MyNewWorld nether` will create a world with nether generation settings.<br>`cm new MyNewWorld the_end` will create a world with the_end generation settings. <br>`cm new MyNewWorld overworld the_end` will create a world with the_end generation settings in overworld dimension.<br>`cm new MyNewWorld nether overworld skylands` will create a world with overworld generation settings overriden by skylands modifiers in nether dimension. |
 
 <br>  
    
