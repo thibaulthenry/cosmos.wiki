@@ -329,18 +329,18 @@
 | Description | Creates a new world on the server.  <br>Specify world dimension, world generator and world modifiers to customize your world.  <br>Be careful! Compability between world dimensions, world generator types and world modifiers is not assured. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.new` |
 | Usage | `cm new <new-name> [<world-dimension>] [<world-generator>] [<world-modifiers>]` |
-| Arguments | **New Name**: The name of the new world. You can not override existing world name.<br><br>**World Dimension** _(Optional)_: The dimension of the new world, `overworld`, `nether` or `the_end`.<br>When missing, the dimension will be overworld by default.<br><br>**World Generator** _(Optional)_: The generator of the new world, `overworld`, `nether`, `the_end`, `amplified`, `flat` _and more_.<br>When missing, the generator will match the world dimension.<br><br>**World Modifiers**: _(Optional)_: The modifiers of the new world, `skylands` or `void`. |
+| Arguments | **New Name**: The name of the new world. You can not override existing world name.<br><br>**World Dimension** _(Optional)_: The dimension of the new world, `overworld`, `nether` or `the_end`.<br>When missing, the dimension will be overworld by default.<br><br>**World Generator** _(Optional)_: The generator of the new world, `overworld`, `nether`, `the_end`, `amplified`, `flat` _and more_.<br>When missing, the generator will match the world dimension.<br><br>**World Modifiers** _(Optional)_: The modifiers of the new world, `skylands` or `void`. |
 | Examples | `cm new MyNewWorld` will create a world named MyNewWorld with overworld generation settings.<br>`cm new MyNewWorld nether` will create a world with nether generation settings.<br>`cm new MyNewWorld the_end` will create a world with the_end generation settings. <br>`cm new MyNewWorld overworld the_end` will create a world with the_end generation settings in overworld dimension.<br>`cm new MyNewWorld nether overworld skylands` will create a world with overworld generation settings overriden by skylands modifiers in nether dimension. |
 
 <br>  
    
-|                      | Per World                                                |
-|----------------------|----------------------------------------------------------|
-| Description          |                                                          |
+|  | Per World |
+|-|-|
+| Description | Toggles Cosmos per-world features on the server or shows the current feature state.<br>Note that you must specify the `save-config` flag to reactivate features on server restart.<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about per-world features. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.perworld` |
-| Usage                |                                                          |
-| Arguments            |                                                          |
-| Examples             |                                                          |
+| Usage | `cm perworld <per-world-command> [<state>] [--save-config]` |
+| Arguments | **Per World Command**: The per-world feature that will be changed or shown.<br><br>**State** _(Optional)_: The state of the feature, `true` to activate or `false` to disable.<br>When missing, the command will show the current feature state on the server.<br><br>**Save Config Flag** _(Optional)_: Using this flag, the state of the feature will be saved in Cosmos configuration file. Thus, the feature will keep the same state on server restart.<br>When missing, the command will not modify Cosmos configuration file. |
+| Examples | `cm perworld command-blocks true` will activate per-world command blocks on the server.<br>`cm perworld tab-lists 0` will disable per-world tab lists on the server.<br>`cm perworld scoreboards yes --save-config` will activate per-world scoreboards on the server and save it in configuration.<br>`cm perworld inventories` will show the current state of per-world inventories.<br>`cm perworld inventories --save-config` will show the current state of per-world inventories and save it in configuration. |
 
 <br>  
    
