@@ -344,13 +344,13 @@
 
 <br>  
    
-|                      | Position                                                 |
-|----------------------|----------------------------------------------------------|
-| Description          |                                                          |
+|  | Position |
+|-|-|
+| Description | Sends the position of one or many entities to a player.   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.position` |
-| Usage                |                                                          |
-| Arguments            |                                                          |
-| Examples             |                                                          |
+| Usage | `cm position [<targets>] [<message-receiver>]` |
+| Arguments | **Targets** _(Optional)_: The entities that will be localized. Use any selector starting with `@` to target entities.<br>When missing, the localized target will correspond to the command-source or the command will fail if the source is not locatable.<br><br>**Message receiver** _(Optional)_: The player that will receive the targets positions.<br>When missing, the command will send targets positions to the command-source. |
+| Examples | `cm position` will send position of the command-source to herself.<br>`cm position @a[r=35] Someone` will send positions of all entities targeted by the selector `@a[r=35]` to Someone.<br>`cm position @a[r=35]` will send positions of all entities targeted by the selection `@a[r=35]` to the command-source. |
 
 <br>  
    
