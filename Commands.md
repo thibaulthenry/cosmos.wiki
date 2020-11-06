@@ -590,14 +590,18 @@
 | Arguments | **World** _(Optional)_: The targeted world where current time and day number will be shown, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples | `cm time MyWorld calendar` will show current time and day number on MyWorld.<br>`cm time calendar` will show current time and day number on command-source's world. |
 
-|                      | Day                                                                          |
-|----------------------|------------------------------------------------------------------------------|
-| Description          |                                                                              |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.day` |
-| Usage                |                                                                              |
-| Arguments            |                                                                              |
-| Examples             |                                                                              |
+<br>  
+   
+|  | Dawn |
+|-|-|
+| Description | Sets world time to the closest occurrence of dawn.<br>Minecraft day cycle lasts 24000 ticks, corresponding to 20 minutes. Dawn value correspond to the tick 0 on 24000.  <br>Using this command, the day number will not be reset, changing by plus or minus one at most. |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.dawn` |
+| Usage | `cm time [<world>] dawn` |
+| Arguments | **World** _(Optional)_: The targeted world where world time will be set to dawn, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
+| Examples | `cm time MyWorld dawn` will set world time to the closest occurrence of dawn on MyWorld.<br>`cm time dawn` will set world time to the closest occurrence of dawn on command-source's world. |
 
+<br>  
+   
 |                      | Ignore Players Sleeping                                                                        |
 |----------------------|------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                |
@@ -606,6 +610,8 @@
 | Arguments            |                                                                                                |
 | Examples             |                                                                                                |
 
+<br>  
+   
 |                      | Midday                                                                          |
 |----------------------|---------------------------------------------------------------------------------|
 | Description          |                                                                                 |
@@ -614,6 +620,8 @@
 | Arguments            |                                                                                 |
 | Examples             |                                                                                 |
 
+<br>  
+   
 |                      | Midnight                                                                          |
 |----------------------|-----------------------------------------------------------------------------------|
 | Description          |                                                                                   |
@@ -622,6 +630,8 @@
 | Arguments            |                                                                                   |
 | Examples             |                                                                                   |
 
+<br>  
+   
 |                      | Night                                                                          |
 |----------------------|--------------------------------------------------------------------------------|
 | Description          |                                                                                |
@@ -630,6 +640,8 @@
 | Arguments            |                                                                                |
 | Examples             |                                                                                |
 
+<br>  
+   
 |                      | Real Time                                                                         |
 |----------------------|-----------------------------------------------------------------------------------|
 | Description          |                                                                                   |
@@ -638,6 +650,8 @@
 | Arguments            |                                                                                   |
 | Examples             |                                                                                   |
 
+<br>  
+   
 |                      | Set                                                                          |
 |----------------------|------------------------------------------------------------------------------|
 | Description          |                                                                              |
@@ -646,6 +660,8 @@
 | Arguments            |                                                                              |
 | Examples             |                                                                              |
 
+<br>  
+   
 |                      | Tomorrow                                                                          |
 |----------------------|-----------------------------------------------------------------------------------|
 | Description          |                                                                                   |
@@ -665,6 +681,8 @@
 | Arguments | **World** _(Optional)_: The targeted world where weather forecast will be shown, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples | `cm weather MyWorld forecast` will show the weather forecast on MyWorld.<br>`cm weather forecast` will show the weather forecast on command-source's world. |
 
+<br>  
+   
 |  | Rain |
 |-|-|
 | Description | Applies a rainy weather on a world. |
@@ -673,6 +691,8 @@
 | Arguments | **World** _(Optional)_: The targeted world where rainy weather will be set, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Duration Seconds** _(Optional)_: The duration in seconds of the rainy weather.<br>When missing, the rainy weather will last till the next weather toggle.  |
 | Examples | `cm weather MyWorld rain 150` will apply rainy weather on MyWorld for 150 seconds.<br>`cm weather rain` will apply rainy weather on command-source's world till the next weather toggle. |
 
+<br>  
+   
 |  | Sun |
 |-|-|
 | Description | Applies a sunny weather on a world. |
@@ -681,6 +701,8 @@
 | Arguments | **World** _(Optional)_: The targeted world where sunny weather will be set, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Duration Seconds** _(Optional)_: The duration in seconds of the sunny weather.<br>When missing, the sunny weather will last till the next weather toggle.  |
 | Examples | `cm weather MyWorld sun 300` will apply sunny weather on MyWorld for 300 seconds.<br>`cm weather sun` will apply sunny weather on command-source's world till the next weather toggle. |
 
+<br>  
+   
 |  | Thunder |
 |-|-|
 | Description | Applies a stormy weather on a world. |
