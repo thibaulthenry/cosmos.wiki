@@ -1,6 +1,6 @@
 ![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/f3c1a4c2b89f4540677a9cf43b0e357f/raw/c7666f1ddf44f69b184adbf13889c9115d06778d/cosmos_banner_3.svg "Cosmos Logo")
 
-## Cosmos - Multi-world and per-world management
+## Multi-world & Per-world management
 
 Cosmos is a lightweight **[Sponge](https://www.spongepowered.org/ "Sponge website")** plugin designed for **multi-world** management that also provides **per-world** features.
 
