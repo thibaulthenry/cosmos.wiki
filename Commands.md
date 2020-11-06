@@ -665,26 +665,26 @@
 | Arguments | **World** _(Optional)_: The targeted world where weather forecast will be shown, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples | `cm weather forecast MyWorld` will show the weather forecast on MyWorld.<br>`cm weather forecast` will show the weather forecast on command-source's world. |
 
-|                      | Rain                                                                                |
-|----------------------|-------------------------------------------------------------------------------------|
-| Description          |                                                                                     |
+|  | Rain |
+|-|-|
+| Description | Applies a rainy weather on a world. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.rain` |
-| Usage                |                                                                                     |
-| Arguments            |                                                                                     |
-| Examples             |                                                                                     |
+| Usage | `cm weather rainy [<world>] [<duration-seconds>]` |
+| Arguments | **World** _(Optional)_: The targeted world where rainy weather will be set, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Duration Seconds** _(Optional)_: The duration in seconds of the rainy weather.<br>When missing, the rainy weather will last till the next weather toggle.  |
+| Examples | `cm weather rain MyWorld 150` will apply rainy weather on MyWorld for 150 seconds.<br>`cm weather rain` will apply rainy weather on command-source's world till the next weather toggle. |
 
-|                      | Sun                                                                                |
-|----------------------|------------------------------------------------------------------------------------|
-| Description          |                                                                                    |
+|  | Sun |
+|-|-|
+| Description | Applies a sunny weather on a world. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.sun` |
-| Usage                |                                                                                    |
-| Arguments            |                                                                                    |
-| Examples             |                                                                                    |
+| Usage | `cm weather sun [<world>] [<duration-seconds>]` |
+| Arguments | **World** _(Optional)_: The targeted world where sunny weather will be set, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Duration Seconds** _(Optional)_: The duration in seconds of the sunny weather.<br>When missing, the sunny weather will last till the next weather toggle.  |
+| Examples | `cm weather sun MyWorld 300` will apply sunny weather on MyWorld for 300 seconds.<br>`cm weather sun` will apply sunny weather on command-source's world till the next weather toggle. |
 
-|                      | Thunder                                                                                |
-|----------------------|----------------------------------------------------------------------------------------|
-| Description          |                                                                                        |
+|  | Thunder |
+|-|-|
+| Description | Applies a stormy weather on a world. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.thunder` |
-| Usage                |                                                                                        |
-| Arguments            |                                                                                        |
-| Examples             |                                                                                        |
+| Usage | `cm weather thunder [<world>] [<duration-seconds>]` |
+| Arguments | **World** _(Optional)_: The targeted world where stormy weather will be set, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Duration Seconds** _(Optional)_: The duration in seconds of the stormy weather.<br>When missing, the stormy weather will last till the next weather toggle.  |
+| Examples | `cm weather thunder MyWorld 60` will apply stormy weather on MyWorld for 60 seconds.<br>`cm weather thunder` will apply stormy weather on command-source's world till the next weather toggle. |
