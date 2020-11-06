@@ -612,13 +612,13 @@
 
 <br>  
    
-|                      | Midday                                                                          |
-|----------------------|---------------------------------------------------------------------------------|
-| Description          |                                                                                 |
+|  | Midday |
+|-|-|
+| Description | Sets world time to the closest occurrence of midday.<br>Minecraft day cycle lasts 24000 ticks, corresponding to 20 minutes. Midday value correspond to the tick 6000 on 24000.  <br>Using this command, the day number will not be reset, changing by plus or minus one at most. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.midday` |
-| Usage                |                                                                                 |
-| Arguments            |                                                                                 |
-| Examples             |                                                                                 |
+| Usage | `cm time [<world>] midday` |
+| Arguments | **World** _(Optional)_: The targeted world where world time will be set to midday, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
+| Examples | `cm time MyWorld midday` will set world time to the closest occurrence of midday on MyWorld.<br>`cm time midday` will set world time to the closest occurrence of midday on command-source's world. |
 
 <br>  
    
