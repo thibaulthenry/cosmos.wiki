@@ -662,13 +662,13 @@
 
 <br>  
    
-|                      | Tomorrow                                                                          |
-|----------------------|-----------------------------------------------------------------------------------|
-| Description          |                                                                                   |
+|  | Tomorrow |
+|-|-|
+| Description | Sets world time to the next day at dawn. <br>Minecraft day cycle lasts 24000 ticks, corresponding to 20 minutes. <br>Using this command will change the day number. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.tomorrow` |
-| Usage                |                                                                                   |
-| Arguments            |                                                                                   |
-| Examples             |                                                                                   |
+| Usage | `cm time [<world>] tomorrow` |
+| Arguments | **World** _(Optional)_: The targeted world where world time will change to the next day, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
+| Examples | `cm time MyWorld tomorrow` will set world time of MyWorld to the next day.<br>`cm time tomorrow` will set world time of command-source's world to the next day. |
 
 ## Weather module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | Next >
