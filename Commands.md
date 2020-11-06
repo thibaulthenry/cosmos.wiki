@@ -657,13 +657,13 @@
 ## Weather module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | Next >
 
-|                      | Forecast                                                                                |
-|----------------------|-----------------------------------------------------------------------------------------|
-| Description          |                                                                                         |
+|  | Forecast |
+|-|-|
+| Description | Shows the weather forecast on a world. Sunny ? Rainy ? Stormy ? How long ? |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.forecast` |
-| Usage                |                                                                                         |
-| Arguments            |                                                                                         |
-| Examples             |                                                                                         |
+| Usage | `cm weather forecast [<world>]` |
+| Arguments | **World** _(Optional)_: The targeted world where weather forecast will be shown, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
+| Examples | `cm weather forecast MyWorld` will show the weather forecast on MyWorld.<br>`cm weather forecast` will show the weather forecast on command-source's world. |
 
 |                      | Rain                                                                                |
 |----------------------|-------------------------------------------------------------------------------------|
