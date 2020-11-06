@@ -652,13 +652,13 @@
 
 <br>  
    
-|                      | Set                                                                          |
-|----------------------|------------------------------------------------------------------------------|
-| Description          |                                                                              |
+|  | Set |
+|-|-|
+| Description | Sets exact world time. <br>Minecraft day cycle lasts 24000 ticks, corresponding to 20 minutes. <br>Goes upper to 18000 ticks (midnight) will start a new day, and so on for every 24000 ticks. <br>Using this command may change the day number. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.set` |
-| Usage                |                                                                              |
-| Arguments            |                                                                              |
-| Examples             |                                                                              |
+| Usage | `cm time [<world>] set <world-time>` |
+| Arguments | **World** _(Optional)_: The targeted world where world time will be changed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**World Time**: The amount of ticks representing world time. Must be greater or equal than zero. |
+| Examples | `cm time MyWorld set 0` will set world time of MyWorld to 0 (Dawn on Day n°0).<br>`cm time set 138000` will set world time of command-source's world to 138000 (Midnight on Day n°6). |
 
 <br>  
    
