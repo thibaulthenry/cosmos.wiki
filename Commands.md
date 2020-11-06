@@ -622,13 +622,13 @@
 
 <br>  
    
-|                      | Midnight                                                                          |
-|----------------------|-----------------------------------------------------------------------------------|
-| Description          |                                                                                   |
+|  | Midnight |
+|-|-|
+| Description | Sets world time to the closest occurrence of midnight.<br>Minecraft day cycle lasts 24000 ticks, corresponding to 20 minutes. Midnight value correspond to the tick 18000 on 24000.  <br>Using this command, the day number will not be reset, changing by plus or minus one at most. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.midnight` |
-| Usage                |                                                                                   |
-| Arguments            |                                                                                   |
-| Examples             |                                                                                   |
+| Usage | `cm time [<world>] midnight` |
+| Arguments | **World** _(Optional)_: The targeted world where world time will be set to midnight, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
+| Examples | `cm time MyWorld midnight` will set world time to the closest occurrence of midnight on MyWorld.<br>`cm time midnight` will set world time to the closest occurrence of midnight on command-source's world. |
 
 <br>  
    
