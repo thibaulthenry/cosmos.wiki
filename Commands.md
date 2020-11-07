@@ -445,13 +445,13 @@
 
 <br>  
    
-|                      | Set Display                                                                                                                                                                              |
-|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                                          |
+|  | Set Display |
+|-|-|
+| Description | Fills display slot with an objective or clear it.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.setdisplay` |
-| Usage                |                                                                                                                                                                                          |
-| Arguments            |                                                                                                                                                                                          |
-| Examples             |                                                                                                                                                                                          |
+| Usage | `cm scoreboard [<world>] objectives setdisplay <display-slot> [<objective>]` |
+| Arguments | **World** _(Optional)_: The targeted world where display slot will be filled or cleared, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Display Slot**: The display slot that will be filled or cleared, `belowName`, `list` or `sidebar`.<br>Use `sidebar.team.<color>` for sidebar slot that is only displayed to players who are on teams which use the specified color.<br>See more details about **[display slots](https://minecraft.gamepedia.com/Scoreboard#Display_slots "Display Slots - Official Minecraft Wiki")**.<br><br>**Objective** _(Optional)_: The existing objective from targeted world scoreboard that will be displayed in slot.<br>When missing, the command will clear the targeted display slot. |
+| Examples | `cm scoreboard MyWorld objectives setdisplay belowName health` will display objective named health in belowName slot on MyWorld's scoreboard.<br>`cm scoreboard objectives setdisplay list deaths` will display objective named deaths in list slot on command-source's world scoreboard.<br>`cm scoreboard MyWorld objectives setdisplay list` will clear slot list on MyWorld's scoreboard.<br>`cm scoreboard objectives setdisplay sidebar` will clear slot sidebar on command-source's world scoreboard. |
 
 ## Scoreboard players module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)** >
