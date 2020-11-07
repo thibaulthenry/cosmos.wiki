@@ -572,13 +572,13 @@
 
 <br>  
    
-|                      | Option                                                                                                                                                                     |
-|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                            |
+|  | Option |
+|-|-|
+| Description | Modifies team option value.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.option` |
-| Usage                |                                                                                                                                                                            |
-| Arguments            |                                                                                                                                                                            |
-| Examples             |                                                                                                                                                                            |
+| Usage | `cm scoreboard [<world>] teams option <team> <team-option> <value>` |
+| Arguments | **World** _(Optional)_: The targeted world where team option will be modified, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team**: The existing team from targeted world scoreboard where option will be modified.<br><br>**Team Option**: The option that will be modified, `collisionRule`, `friendlyfire`, `seeFriendlyInvisibles`, _and more_.<br>See the **[full option list](https://minecraft.gamepedia.com/Commands/team#Arguments "Team options - Official Minecraft Wiki")** and their corresponding values.<br><br>**Value**: The value of the modified team option. |
+| Examples | `cm scoreboard MyWorld teams option team1 deathMessageVisibility hideForOwnTeam` will hide death messages between members of team1 from scoreboard of MyWorld.<br>`cm scoreboard teams option team2 friendlyFire false` will disable friendlyFire between members of team2 from scoreboard of command-source's world.<br>`cm scoreboard teams option team3 color aqua` will set aqua color for team3 from scoreboard of command-source's world. |
 
 <br>  
    
