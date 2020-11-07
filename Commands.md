@@ -552,13 +552,13 @@
 
 <br>  
    
-|                      | Leave                                                                                                                                                                     |
-|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                           |
+|  | Leave |
+|-|-|
+| Description | Withdraws one or many entities from their team or just a simple text value. <br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.leave` |
-| Usage                |                                                                                                                                                                           |
-| Arguments            |                                                                                                                                                                           |
-| Examples             |                                                                                                                                                                           |
+| Usage | `cm scoreboard [<world>] teams leave [<targets>]` |
+| Arguments | **World** _(Optional)_: The targeted world where targets will be withdrawn, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets** _(Optional)_: The entities or a simple text value that will be withdrawn. <br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.<br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.<br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br>When missing, the target will correspond the command-source or command will fail if the source is not locatable. |
+| Examples | `cm scoreboard MyWorld teams leave NotEvenEntity` will withdraw NotEvenEntity from his team from scoreboard of MyWorld.<br>`cm scoreboard teams leave *` will withdraw from their teams all entries registered from scoreboard of command-source's world. <br>`cm scoreboard teams leave @e[r=35]` will withdraw from their teams all entities targeted by selector `@e[r=35]` from scoreboard of command-source's world. <br>`cm scoreboard MyWorld teams leave &9Someone` will withdraw ![bluesomeone](https://user-images.githubusercontent.com/25883318/98444819-36f4af80-2114-11eb-9774-91cee533adb8.png) from his team from scoreboard of MyWorld.<br>`cm scoreboard teams leave "{\"text\":\"Beast Player\",\"bold\":true,\"color\":\"yellow\"}"` will withdraw ![beastplayer](https://user-images.githubusercontent.com/25883318/98444800-001e9980-2114-11eb-8987-1ade2dc60334.png) from his team from scoreboard of command-source's world. |
 
 <br>  
    
