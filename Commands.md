@@ -642,13 +642,13 @@
 
 <br>  
    
-|                      | Real Time                                                                         |
-|----------------------|-----------------------------------------------------------------------------------|
-| Description          |                                                                                   |
+|  | Real time |
+|-|-|
+| Description | Toggles the synchronisation between Minecraft world time and server real time, or shows the current state of the feature.<br>Note that you must specify the `save-config` flag to keep the state of this feature on server restart.<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about this feature. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.realtime` |
-| Usage                |                                                                                   |
-| Arguments            |                                                                                   |
-| Examples             |                                                                                   |
+| Usage | `cm time [<world>] realtime [<state>] [--save-config]` |
+| Arguments | **World** _(Optional)_: The targeted world where time will be synchronized with server time, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the feature, `true` to activate or `false` to disable.  <br>When missing, the command will show the current feature state on the server.  <br><br>**Save Config Flag** _(Optional)_: Using this flag, the state of the feature will be saved in Cosmos configuration file. Thus, the feature will keep the same state on server restart.  <br>When missing, the command will not modify Cosmos configuration file. |
+| Examples | `cm time MyWorld realtime true` will synchronise time on MyWorld with server time.<br>`cm time realtime` will show the current feature state on command-source's world.<br>`cm time realtime no --save-config` will disable time synchronisation with server on command-source's world and this state will be saved in Cosmos configuration file.<br>`cm time MyWorld realtime --save-config` will show the current feature state on MyWorld and this state will be saved in Cosmos configuration file. |
 
 <br>  
    
