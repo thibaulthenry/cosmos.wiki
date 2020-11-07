@@ -612,13 +612,13 @@
 
 <br>  
    
-|                      | Ignore Players Sleeping                                                                        |
-|----------------------|------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                |
+|  | Ignore Players Sleeping |
+|-|-|
+| Description | Toggles the ability of players to skip night by sleeping, or shows the current state of the feature.<br>Note that you must specify the `save-config` flag to keep the state of this feature on server restart.<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about this feature. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.ignoreplayerssleeping` |
-| Usage                |                                                                                                |
-| Arguments            |                                                                                                |
-| Examples             |                                                                                                |
+| Usage | `cm time [<world>] ignoreplayerssleeping [<state>] [--save-config]` |
+| Arguments | **World** _(Optional)_: The targeted world where players will or won't be able to skip night by sleeping, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the feature, `true` to activate or `false` to disable.  <br>When missing, the command will show the current feature state on the server.  <br><br>**Save Config Flag** _(Optional)_: Using this flag, the state of the feature will be saved in Cosmos configuration file. Thus, the feature will keep the same state on server restart.  <br>When missing, the command will not modify Cosmos configuration file. |
+| Examples | `cm time MyWorld ignoreplayerssleeping true` will prevent players to skip night by sleeping on MyWorld.<br>`cm time ignoreplayerssleeping` will show the current feature state on command-source's world.<br>`cm time ignoreplayerssleeping no --save-config` will allow players to skip night by sleeping on command-source's world and this state will be saved in Cosmos configuration file.<br>`cm time MyWorld ignoreplayerssleeping --save-config` will show the current feature state on MyWorld and this state will be saved in Cosmos configuration file. |
 
 <br>  
    
