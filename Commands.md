@@ -582,13 +582,13 @@
 
 <br>  
    
-|                      | Remove                                                                                                                                                                     |
-|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                            |
+|  | Remove |
+|-|-|
+| Description | Deletes a team.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.remove` |
-| Usage                |                                                                                                                                                                            |
-| Arguments            |                                                                                                                                                                            |
-| Examples             |                                                                                                                                                                            |
+| Usage | `cm scoreboard [<world>] teams remove <team>` |
+| Arguments | **World** _(Optional)_: The targeted world where team will be removed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team**: The existing team from targeted world scoreboard that will be deleted. |
+| Examples | `cm scoreboard MyWorld teams remove team1` will remove team1 from scoreboard of MyWorld.<br>`cm scoreboard teams remove team2` will remove team2 from scoreboard of command-source's world. |
 
 ## Time module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#weather-module)** >
