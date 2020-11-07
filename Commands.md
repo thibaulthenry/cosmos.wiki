@@ -532,13 +532,13 @@
 
 <br>  
    
-|                      | Empty                                                                                                                                                                     |
-|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                           |
+|  | Empty |
+|-|-|
+| Description | Removes all members of a team.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.empty` |
-| Usage                |                                                                                                                                                                           |
-| Arguments            |                                                                                                                                                                           |
-| Examples             |                                                                                                                                                                           |
+| Usage | `cm scoreboard [<world>] teams empty <team>` |
+| Arguments | **World** _(Optional)_: The targeted world where all members of a team will be removed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team**: The existing team from targeted world scoreboard whose all members will be removed. |
+| Examples | `cm scoreboard MyWorld teams empty team1` will remove all entries registered in team1 from scoreboard of MyWorld.<br>`cm scoreboard teams empty team2` will remove all entries registered in team2 from scoreboard of command-source's world. |
 
 <br>  
    
@@ -562,13 +562,13 @@
 
 <br>  
    
-|                      | List                                                                                                                                                                     |
-|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                          |
+|  | List |
+|-|-|
+| Description | Shows a pagination of existing teams or team members.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.list` |
-| Usage                |                                                                                                                                                                          |
-| Arguments            |                                                                                                                                                                          |
-| Examples             |                                                                                                                                                                          |
+| Usage | `cm scoreboard [<world>] teams list [<team>]` |
+| Arguments | **World** _(Optional)_: The targeted world where list of teams will be shown, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team** _(Optional)_: The existing team from targeted world scoreboard whose members will be listed.<br>When missing, the command will list every existing teams from targeted world scoreboard. |
+| Examples | `cm scoreboard MyWorld teams list` will show all the teams registered from scoreboard of MyWorld.<br>`cm scoreboard teams list team1` will show all the entries registered in team1 from scoreboard of command-source's world. |
 
 <br>  
    
