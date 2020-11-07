@@ -415,13 +415,13 @@
 
 <br>  
    
-|                      | List                                                                                                                                                                               |
-|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                                    |
+|  | List |
+|-|-|
+| Description | List all existing objectives on world scoreboard with their display names and criteria.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.list` |
-| Usage                |                                                                                                                                                                                    |
-| Arguments            |                                                                                                                                                                                    |
-| Examples             |                                                                                                                                                                                    |
+| Usage | `cm scoreboard [<world>] objectives list` |
+| Arguments | **World** _(Optional)_: The targeted world where existing objectives will be listed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
+| Examples | `cm scoreboard MyWorld objectives list` will show a pagination of all existing objectives on MyWorld's scoreboard.<br>`cm scoreboard objectives list` will show a pagination of all existing objectives on command-source's world scoreboard. |
 
 <br>  
    
@@ -506,13 +506,13 @@
 
 <br>  
    
-|                      | Remove                                                                                                                                                                         |
-|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                                |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.remove` |
-| Usage                |                                                                                                                                                                                |
-| Arguments            |                                                                                                                                                                                |
-| Examples             |                                                                                                                                                                                |
+|  | Remove |
+|-|-|
+| Description | Deletes an objective from world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.remove` |
+| Usage | `cm scoreboard [<world>] objectives remove <objective>` |
+| Arguments | **World** _(Optional)_: The targeted world where objective will be removed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Objective**: The existing objective from targeted world scoreboard that will be deleted. |
+| Examples | `cm scoreboard MyWorld objectives remove obj1` will remove obj1 from scoreboard of MyWorld.<br>`cm scoreboard objectives remove obj2` will remove obj2 from scoreboard of command-source's world. |
 
 <br>  
    
@@ -608,10 +608,10 @@
    
 |  | Remove |
 |-|-|
-| Description | Deletes a team.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
+| Description | Deletes a team from world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.remove` |
 | Usage | `cm scoreboard [<world>] teams remove <team>` |
-| Arguments | **World** _(Optional)_: The targeted world where team will be removed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team**: The existing team from targeted world scoreboard that will be deleted. |
+| Arguments | **World** _(Optional)_: The targeted world where team will be removed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team**: The existing team from targeted world scoreboard that will be removed. |
 | Examples | `cm scoreboard MyWorld teams remove team1` will remove team1 from scoreboard of MyWorld.<br>`cm scoreboard teams remove team2` will remove team2 from scoreboard of command-source's world. |
 
 ## Time module
