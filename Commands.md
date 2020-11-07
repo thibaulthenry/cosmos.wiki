@@ -425,23 +425,23 @@
 
 <br>  
    
-|                      | Modify                                                                                                                                                                               |
-|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                                      |
+|  | Modify |
+|-|-|
+| Description | Changes the display name or the render type of an objective.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.modify` |
-| Usage                |                                                                                                                                                                                      |
-| Arguments            |                                                                                                                                                                                      |
-| Examples             |                                                                                                                                                                                      |
+| Usage | `cm scoreboard [<world>] objectives modify <objective> <modify-command> <value>` |
+| Arguments | **World** _(Optional)_: The targeted world where objective will be modified, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Objective**: The existing objective from targeted world scoreboard that will be modified.<br><br>**Modify Command**: The type of modification that will be applied to the objective, `displayname` or `rendertype`.<br><br>**Value**: The value of the modification. <br>For rendertype, `hearts` or `integer`.<br>For displayname, simple text or formatted text. For more details, please refer to the objective add command upon above. |
+| Examples | `cm scoreboard MyWorld objectives modify life rendertype hearts` will render objective named life with hearts on MyWorld's scoreboard.<br>`cm scoreboard objectives modify deaths displayname &dWasted` will display objective named deaths as ![wasted](https://user-images.githubusercontent.com/25883318/98452635-72fa3580-2151-11eb-86e2-b82fb463236f.png) on scoreboard of command-source's world.<br>`cm scoreboard objectives modify kills displayname "[{\"text\":\"Number\",\"bold\":true,\"color\":\"blue\"},{\"text\":\" of \",\"italic\":true,\"color\":\"white\"},{\"text\":\"kills\",\"underlined\":true,\"color\":\"red\"}]"` will display objective named kills as ![nbrofheart](https://user-images.githubusercontent.com/25883318/98452179-3593a900-214d-11eb-8201-c3eb9853e9f5.png) on scoreboard of command-source's world. |
 
 <br>  
    
-|                      | Remove                                                                                                                                                                               |
-|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                                      |
+|  | Remove |
+|-|-|
+| Description | Deletes an objective from world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.remove` |
-| Usage                |                                                                                                                                                                                      |
-| Arguments            |                                                                                                                                                                                      |
-| Examples             |                                                                                                                                                                                      |
+| Usage | `cm scoreboard [<world>] objectives remove <objective>` |
+| Arguments | **World** _(Optional)_: The targeted world where objective will be removed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Objective**: The existing objective from targeted world scoreboard that will be deleted. |
+| Examples | `cm scoreboard MyWorld objectives remove obj1` will remove obj1 from scoreboard of MyWorld.<br>`cm scoreboard objectives remove obj2` will remove obj2 from scoreboard of command-source's world. |
 
 <br>  
    
@@ -506,13 +506,13 @@
 
 <br>  
    
-|  | Remove |
-|-|-|
-| Description | Deletes an objective from world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.remove` |
-| Usage | `cm scoreboard [<world>] objectives remove <objective>` |
-| Arguments | **World** _(Optional)_: The targeted world where objective will be removed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Objective**: The existing objective from targeted world scoreboard that will be deleted. |
-| Examples | `cm scoreboard MyWorld objectives remove obj1` will remove obj1 from scoreboard of MyWorld.<br>`cm scoreboard objectives remove obj2` will remove obj2 from scoreboard of command-source's world. |
+|                      | Rremove                                                                                                                                                                         |
+|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          |                                                                                                                                                                                |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.random` |
+| Usage                |                                                                                                                                                                                |
+| Arguments            |                                                                                                                                                                                |
+| Examples             |                                                                                                                                                                                |
 
 <br>  
    
