@@ -405,14 +405,16 @@
 ## Scoreboard objectives module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** >
 
-|                      | Add                                                                                                                                                                               |
-|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                                   |
+|  | Add |
+|-|-|
+| Description | Creates a new objective on world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.add` |
-| Usage                |                                                                                                                                                                                   |
-| Arguments            |                                                                                                                                                                                   |
-| Examples             |                                                                                                                                                                                   |
+| Usage | `cm scoreboard [<world>] objectives add <objective-name> <criterion> [<display-name>]` |
+| Arguments | **World** _(Optional)_: The targeted world where an objective will be added, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Objective Name**: The functional name of the objective. It can be at most 16 characters long.<br><br>**Criterion**: The criterion of the objective that will define its behavior.<br>See the **[full criterion list](https://minecraft.gamepedia.com/Scoreboard#Criteria "Scoreboard Criteria - Official Minecraft Wiki")** and their descriptions.<br><br>**Display Name** _(Optional)_: The display name of the objective. It can be at most 32 characters long.<br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.<br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br>When missing, the display name will correspond to the objective name without any formatting. |
+| Examples | `cm scoreboard MyWorld objectives add obj1 dummy` will create an objective named obj1 on MyWorld's scoreboard with dummy criterion.<br>`cm scoreboard objectives add deaths deaths` will create an objective named deaths on command-source's world scoreboard with deaths criterion.<br>`cm scoreboard MyWorld objectives add home_sweet_home stat.use_item.minecraft.wooden_door &bHomeland` will create an objective named home_sweet_home on MyWorld's scoreboard with statistic criterion when using wooden door, which will be displayed as ![text3](https://user-images.githubusercontent.com/25883318/98452166-21e84280-214d-11eb-9c1d-d7f65db1b24b.png).<br>`cm scoreboard objectives add life health "[{\"text\":\"Number\",\"bold\":true,\"color\":\"blue\"},{\"text\":\" of \",\"italic\":true,\"color\":\"white\"},{\"text\":\"hearts\",\"underlined\":true,\"color\":\"red\"}]"` will create an objective named life on command-source's world scoreboard with health criterion, which will be displayed as ![nbrofheart](https://user-images.githubusercontent.com/25883318/98452179-3593a900-214d-11eb-8201-c3eb9853e9f5.png). |
 
+<br>  
+   
 |                      | List                                                                                                                                                                               |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                                    |
@@ -421,6 +423,8 @@
 | Arguments            |                                                                                                                                                                                    |
 | Examples             |                                                                                                                                                                                    |
 
+<br>  
+   
 |                      | Modify                                                                                                                                                                               |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                                      |
@@ -429,6 +433,8 @@
 | Arguments            |                                                                                                                                                                                      |
 | Examples             |                                                                                                                                                                                      |
 
+<br>  
+   
 |                      | Remove                                                                                                                                                                               |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                                      |
@@ -437,6 +443,8 @@
 | Arguments            |                                                                                                                                                                                      |
 | Examples             |                                                                                                                                                                                      |
 
+<br>  
+   
 |                      | Set Display                                                                                                                                                                              |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                                          |
@@ -456,6 +464,8 @@
 | Arguments            |                                                                                                                                                                             |
 | Examples             |                                                                                                                                                                             |
 
+<br>  
+   
 |                      | Get                                                                                                                                                                         |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                             |
@@ -464,6 +474,8 @@
 | Arguments            |                                                                                                                                                                             |
 | Examples             |                                                                                                                                                                             |
 
+<br>  
+   
 |                      | List                                                                                                                                                                         |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                              |
@@ -472,6 +484,8 @@
 | Arguments            |                                                                                                                                                                              |
 | Examples             |                                                                                                                                                                              |
 
+<br>  
+   
 |                      | Operation                                                                                                                                                                         |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                                   |
@@ -480,6 +494,8 @@
 | Arguments            |                                                                                                                                                                                   |
 | Examples             |                                                                                                                                                                                   |
 
+<br>  
+   
 |                      | Random                                                                                                                                                                         |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                                |
@@ -488,6 +504,8 @@
 | Arguments            |                                                                                                                                                                                |
 | Examples             |                                                                                                                                                                                |
 
+<br>  
+   
 |                      | Remove                                                                                                                                                                         |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                                |
@@ -496,6 +514,8 @@
 | Arguments            |                                                                                                                                                                                |
 | Examples             |                                                                                                                                                                                |
 
+<br>  
+   
 |                      | Reset                                                                                                                                                                         |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                               |
@@ -504,6 +524,8 @@
 | Arguments            |                                                                                                                                                                               |
 | Examples             |                                                                                                                                                                               |
 
+<br>  
+   
 |                      | Set                                                                                                                                                                         |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                             |
@@ -512,6 +534,8 @@
 | Arguments            |                                                                                                                                                                             |
 | Examples             |                                                                                                                                                                             |
 
+<br>  
+   
 |                      | Test                                                                                                                                                                         |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          |                                                                                                                                                                              |
@@ -524,10 +548,10 @@
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** >
 |  | Add |
 |-|-|
-| Description | Creates a new team on a world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
+| Description | Creates a new team on world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.add` |
 | Usage | `cm scoreboard [<world>] teams add <team-name> [<display-name>]` |
-| Arguments | **World** _(Optional)_: The targeted world where a team will be added on scoreboard, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team Name**: The functional name of the team. It can be at most 16 characters long. <br><br>**Display Name** _(Optional)_: The display name of the team. It can be at most 32 characters long.<br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.<br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br>When missing, the display name will correspond to the team name without any formatting. |
+| Arguments | **World** _(Optional)_: The targeted world where a team will be added, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team Name**: The functional name of the team. It can be at most 16 characters long. <br><br>**Display Name** _(Optional)_: The display name of the team. It can be at most 32 characters long.<br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.<br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br>When missing, the display name will correspond to the team name without any formatting. |
 | Examples | `cm scoreboard MyWorld teams add team1 TeamOne` will create a team named team1 on MyWorld's scoreboard displayed as TeamOne.<br>`cm scoreboard teams add team2` will create a team named team2 on command-source's world scoreboard. <br>`cm scoreboard MyWorld teams add team3 &bDreamers` will create a team named team3 on MyWorld's scoreboard displayed as ![text3](https://user-images.githubusercontent.com/25883318/98443336-e3319880-210a-11eb-84e0-0784cfc9c280.png). <br>`cm scoreboard teams add team4 "[{\"text\":\"The\",\"bold\":true,\"color\":\"blue\"},{\"text\":\" French \",\"italic\":true,\"color\":\"white\"},{\"text\":\"Guys\",\"underlined\":true,\"color\":\"red\"}]"` will create a team named team4 on command-source's world scoreboard displayed as ![team4](https://user-images.githubusercontent.com/25883318/98443260-86ce7900-210a-11eb-8098-bc65bcdecf49.png). |
 
 <br>  
