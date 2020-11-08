@@ -466,13 +466,13 @@
 
 <br>  
    
-|                      | Get                                                                                                                                                                         |
-|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          |                                                                                                                                                                             |
+|  | Get |
+|-|-|
+| Description | Shows objective scores of one or many entities, or just a simple text value.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.get` |
-| Usage                |                                                                                                                                                                             |
-| Arguments            |                                                                                                                                                                             |
-| Examples             |                                                                                                                                                                             |
+| Usage | `cm scoreboard [<world>] players get <targets> <objective>` |
+| Arguments | **World** _(Optional)_: The targeted world where scores will be shown, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets**: The entities or a simple text value that will have objective scores shown. It can be at most 40 characters long.<br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.  <br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.  <br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br><br>**Objective**: The existing objective from targeted world scoreboard where scores will be shown. |
+| Examples | `cm scoreboard MyWorld players get NotEvenEntity obj1` will show NotEvenEntity's score on objective obj1 from MyWorld's scoreboard.<br>`cm scoreboard players get * obj2` will show scores of all entries registered on objective obj2 from command-source's world scoreboard.<br>`cm scoreboard players get @e[r=35] obj3` will show scores of all entities targeted by selector `@e[r=35]` on objective obj3 from MyWorld's scoreboard.<br>`cm scoreboard MyWorld players get &3Someone obj4` will show ![darkcyanmone](https://user-images.githubusercontent.com/25883318/98467655-c2cf1000-21d6-11eb-8841-2bd98f798db1.png)'s score on objective obj4 from command-source's world scoreboard.<br>`cm scoreboard players get "{\"text\":\"Beast Player\",\"bold\":true,\"color\":\"blue\"}" obj5` will show ![bluebeast](https://user-images.githubusercontent.com/25883318/98464831-c6a66680-21c5-11eb-977b-9f7eb7bcb169.png)'s score on objective obj5 from MyWorld's scoreboard. |
 
 <br>  
    
