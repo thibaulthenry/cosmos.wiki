@@ -30,6 +30,7 @@
 * **[Release notes](https://github.com/thibaulthenry/cosmos/wiki/Release-notes)**
     - [1.0.0 - API 7.3.0](https://github.com/thibaulthenry/cosmos/wiki/Release-notes#version-100---api-730)
 * **[Planned features](https://github.com/thibaulthenry/cosmos/wiki/Planned-features)**
+* **[Sponge Related Issues](https://github.com/thibaulthenry/cosmos/wiki/Sponge-Related-Issues)**
 
 ### Other
 * **[Tutorial videos](https://github.com/thibaulthenry/cosmos/wiki/Tutorial-videos)**
