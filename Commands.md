@@ -1,5 +1,8 @@
 ![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/f3c1a4c2b89f4540677a9cf43b0e357f/raw/c7666f1ddf44f69b184adbf13889c9115d06778d/cosmos_banner_3.svg "Cosmos Logo")
 
+In this section, you will find a detailed list of all commands available in Cosmos, with the required permissions to use them.  
+As the section is pretty large, feel free click on the navigation buttons to jump into the previous or next module.
+
 ## Border module
 < Back | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** >
 
