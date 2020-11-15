@@ -4,6 +4,7 @@ In this section, you will find out the planned features for Cosmos, in short or 
 
 * **Sponge API 7 :**
   * Enhancement of the per-world inventories. Add the possibility to share inventories between entrance world and Nether/End dimensions
+  * Enhancement of the rules command from properties module.
 
 * **Sponge API 8 :**
   * Portals management
