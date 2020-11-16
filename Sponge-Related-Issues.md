@@ -3,12 +3,12 @@
 In this section, you will find out the all the issues identified and linked to Sponge :
 
 * Scoreboard module:
-  * About 30 objectives criteria are missing compared to the Minecraft Vanilla catalog. [#2187](https://github.com/SpongePowered/SpongeAPI/issues/2187 "Linked issue")
-  * Locked field is not implemented, making impossible to develop **[enable](https://minecraft.gamepedia.com/Scoreboard#Players_commands)** command from Minecraft Vanilla. [#2230](https://github.com/SpongePowered/SpongeAPI/issues/2230 "Linked issue")
-  * Teams colors do not show up as it would in Minecraft Vanilla.
+  * About 30 objectives criteria are missing compared to the Minecraft Vanilla catalog. [API#2187](https://github.com/SpongePowered/SpongeAPI/issues/2187 "Linked issue")
+  * Locked field is not implemented, making impossible to develop **[enable](https://minecraft.gamepedia.com/Scoreboard#Players_commands)** command from Minecraft Vanilla. [API#2230](https://github.com/SpongePowered/SpongeAPI/issues/2230 "Linked issue")
+  * Teams colors do not show up as it would in Minecraft Vanilla. [Common#3198](https://github.com/SpongePowered/SpongeCommon/issues/3198 "Linked issue")
 
 * Time module:
-  * It is possible to enable `doDaylightCycle` game rule even if real time feature is activated, which makes the sky glitching.
+  * It is possible to enable `doDaylightCycle` game rule even if real time feature is activated, which makes the sky glitching. [Common#3201](https://github.com/SpongePowered/SpongeCommon/pull/3201 "Linked issue")
 
 * Miscellaneous:
   * Using Nether portal in non-default world always redirect to the first generated portal in Nether, regardless of the player's coordinates on the map.
