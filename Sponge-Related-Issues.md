@@ -4,7 +4,8 @@ In this section, you will find out the all the issues identified and linked to S
 
 * Scoreboard module:
   * About 30 objectives criteria are missing compared to the Minecraft Vanilla catalog. [API#2187](https://github.com/SpongePowered/SpongeAPI/issues/2187 "Linked issue")
-  * Locked field is not implemented, making impossible to develop **[enable](https://minecraft.gamepedia.com/Scoreboard#Players_commands)** command from Minecraft Vanilla. [API#2230](https://github.com/SpongePowered/SpongeAPI/issues/2230 "Linked issue")
+  * Locked field is not implemented, making impossible to develop the mirror of **[enable](https://minecraft.gamepedia.com/Scoreboard#Players_commands)** command from Minecraft Vanilla. [API#2230](https://github.com/SpongePowered/SpongeAPI/issues/2230 "Linked issue")
+  * Tags are not implemented, making impossible to develop the mirror of **[tag](https://minecraft.gamepedia.com/Scoreboard#Players_commands)** command from Minecraft Vanilla.
   * Teams colors do not show up as it would in Minecraft Vanilla. [Common#3198](https://github.com/SpongePowered/SpongeCommon/issues/3198 "Linked issue")
 
 * Time module:
