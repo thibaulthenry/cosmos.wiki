@@ -5,96 +5,98 @@ Cosmos is a lightweight plugin as its configuration, made up of a single file.
 To configure Cosmos, open the config folder of your Sponge server and edit the `cosmos.conf` file inside.
 
 ```java
+####################################################################
+##                   Cosmos configuration file                    ##
+##                   Version 1.0.0                                ##
+####################################################################
+
 perworld {
+    # /!\ Warning /!\
+    # Currently, per world features are considering Nether and End dimensions as worlds in their own right.
+    # /!\ Warning /!\
+
+
+    # 'true' or 'false". If 'true', players will have separated advancement trees on each world.
+    # Otherwise, the advancement tree is shared between worlds.
     advancements=false
+
+    # 'true' or 'false". If 'true', players will only see messages from players on the same world.
+    # Otherwise, there will be a single message channel on the whole server.
     chats=false
+
+    # 'true' or 'false". If 'true', players with required permissions will be able to enable or disable
+    # command blocks on a specific world, using the allow command blocks command of properties module.
+    # Otherwise, command blocks activation will be governed by server.properties file on the whole server.
     commandblocks=false
+
+    # 'true' or 'false". If 'true', players will have separated experience bars on each world.
+    # Otherwise, the experience bar is shared between worlds.
     experiences=false
+
+    # 'true' or 'false". If 'true', players game modes will match the defined game mode of the world they
+    # are located in. Players with required permissions will be able to modify the world game mode using
+    # the game mode command of properties modules.
+    # Otherwise, game mode affectation will be governed by server.properties file on the whole server.
     gamemodes=false
+
+    # 'true' or 'false". If 'true', players will have separated health bars on each world.
+    # Otherwise, the health bar is shared between worlds.
     healths=false
+
+    # 'true' or 'false". If 'true', players will have separated hunger bars on each world.
+    # Otherwise, the hunger bar is shared between worlds.
     hungers=false
+
+    # 'true' or 'false". If 'true', players will have separated inventories on each world.
+    # Otherwise, the inventory is shared between worlds.
     inventories=false
+
+    # 'true' or 'false". If 'true', each world will have its own scoreboard.
+    # Otherwise, there will be a single scoreboard on the whole server.
+    # Players with required permissions will be able to use the enhanced scoreboard commands
+    # replicated from the vanilla implementation but with additional possibilities, like colors, json parsing, and more.
+    #
+    # Check out the Wiki for more information:
+    # https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module
+    #
+    # Last but not least, if 'true', vanilla scoreboard commands are handled by the Cosmos scoreboard implementation,
+    # even if a command block send them.
+    # It means that you can import on your server custom maps which would use vanilla scoreboard commands without
+    # polluting the scoreboard of other worlds.
+    # Thus, you can also import two copies of the same maps without having any objective or score conflicts, since
+    # scoreboards are encapsulated within their own world.
     scoreboards=false
+
+    # 'true' or 'false". If 'true', players will only appear on the tab list of the world they are located in.
+    # Otherwise, there will be a single tab list on the whole server.
     tablists=false
 }
 
 time {
+    # 'true' or 'false". If 'true', players with required permissions will be able to use real time command.
+    # Otherwise, the command is totally disabled.
     realtime=true
+
+    # 'true' or 'false". If 'true',  sky position will be updated 24000 times a day (24 hours) on real time worlds.
+    # Otherwise, sky position is updated every minute (1440 times a day).
     realtimesmoothupdate=true
+
+    # List of the worlds saved in config and applying real time.
+    # It means that real time will remain applied on those worlds on server restarts.
+    # Players with required permissions will be able to enable or disable real time on a
+    # specific world using the real time command of time module, with the --save-config
+    # flag to add the world uuid in the list below.
     realtimeworlds=[]
+
+    # 'true' or 'false". If 'true', players with required permissions will be able to use ignore players sleeping command.
+    # Otherwise, the command is totally disabled.
     ignoreplayerssleeping=true
+
+    # List of the worlds saved in config and ignoring players sleeping.
+    # It means that players sleeping will remain ignored on those worlds on server restarts.
+    # Players with required permissions will be able to enable or disable player sleep ignorance on a
+    # specific world using the ignore players sleeping command of time module, with the --save-config
+    # flag to add the world uuid in the list below.
     ignoreplayerssleepingworlds=[]
 }
 ```
-
-___
-
-### Per world
-
-#### Advancements 
-
-By setting this field to `true`, players advancements will be different on each world.
-
-#### Chats 
-
-By setting this field to `true`, players will only see messages from players on the same world
-
-#### Command blocks 
-
-By setting this field to `true`, you will be able to enable or disable command blocks on each world.
-
-#### Experiences
-
-By setting this field to `true`, players experience bars will be different on each world.
-
-#### Game modes 
-
-By setting this field to `true`, you will be able to set a specific game mode on each world.
-
-#### Healths
-
-By setting this field to `true`, players health bars will be different on each world.
-
-#### Hungers 
-
-By setting this field to `true`, players hunger bars will be different on each world.
-
-#### Inventories 
-
-By setting this field to `true`, players inventories will be different on each world.
-
-#### Scoreboards 
-
-By setting this field to `true`, you will have access to a different scoreboard on each world.
-
-#### Tab lists 
-
-By setting this field to `true`, players will only see a tab list with players currently on the same world.
-
-___
-
-### Time
-
-#### Real time 
-
-By setting this field to `true`, you will be able to set real time management on selected worlds.
-
-#### Real time smooth update 
-
-By setting this field to `true`, sky position will be updated 24000 times a day (24 hours) on real time worlds. Otherwise, sky position is updated every minute (1440 times a day).
-
-#### Real time worlds
-
-List of the real time worlds saved in config, which means real time will stay enabled on server restarts. 
-
-#### Ignore players sleeping
-
-By setting this field to `true`, you will be able to ignore players sleeping on selected worlds
-
-#### Ignore players sleeping worlds
-
-List of the worlds saved in config and ignoring players sleeping. It means that players sleeping will remain ignored on server restarts. 
-
-
-
-
