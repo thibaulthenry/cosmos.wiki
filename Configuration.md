@@ -54,30 +54,34 @@ perworld {
     # 'true' or 'false". If 'true', each world will have its own scoreboard.
     # Otherwise, there will be a single scoreboard on the whole server.
     # Players with required permissions will be able to use the enhanced scoreboard commands
-    # replicated from the vanilla implementation but with additional possibilities, like colors, json parsing, and more.
+    # replicated from the vanilla implementation but with additional possibilities, like colors, 
+    # json parsing, and more.
     #
     # Check out the Wiki for more information:
     # https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module
     #
-    # Last but not least, if 'true', vanilla scoreboard commands are handled by the Cosmos scoreboard implementation,
-    # even if a command block send them.
-    # It means that you can import on your server custom maps which would use vanilla scoreboard commands without
-    # polluting the scoreboard of other worlds.
-    # Thus, you can also import two copies of the same maps without having any objective or score conflicts, since
-    # scoreboards are encapsulated within their own world.
+    # Last but not least, if 'true', vanilla scoreboard commands are handled by the Cosmos
+    # scoreboard implementation, even if a command block send them.
+    # It means that you can import on your server custom maps which would use vanilla 
+    # scoreboard commands without polluting the scoreboard of other worlds.
+    # Thus, you can also import two copies of the same maps without having any objective 
+    # or score conflicts, sincescoreboards are encapsulated within their own world.
     scoreboards=false
 
-    # 'true' or 'false". If 'true', players will only appear on the tab list of the world they are located in.
+    # 'true' or 'false". If 'true', players will only appear on the tab list of the world
+    # they are located in.
     # Otherwise, there will be a single tab list on the whole server.
     tablists=false
 }
 
 time {
-    # 'true' or 'false". If 'true', players with required permissions will be able to use real time command.
+    # 'true' or 'false". If 'true', players with required permissions will be able to use 
+    # real time command.
     # Otherwise, the command is totally disabled.
     realtime=true
 
-    # 'true' or 'false". If 'true',  sky position will be updated 24000 times a day (24 hours) on real time worlds.
+    # 'true' or 'false". If 'true',  sky position will be updated 24000 times a day (24 hours)
+    # on real time worlds.
     # Otherwise, sky position is updated every minute (1440 times a day).
     realtimesmoothupdate=true
 
@@ -88,7 +92,8 @@ time {
     # flag to add the world uuid in the list below.
     realtimeworlds=[]
 
-    # 'true' or 'false". If 'true', players with required permissions will be able to use ignore players sleeping command.
+    # 'true' or 'false". If 'true', players with required permissions will be able to use 
+    # ignore players sleeping command.
     # Otherwise, the command is totally disabled.
     ignoreplayerssleeping=true
 
