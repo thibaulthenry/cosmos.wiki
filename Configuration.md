@@ -4,7 +4,7 @@ Cosmos is a lightweight plugin as its configuration, made up of a single file.
  
 To configure Cosmos, open the config folder of your Sponge server and edit the `cosmos.conf` file inside.
 
-```java
+```NGINX
 ####################################################################
 ##                   Cosmos configuration file                    ##
 ##                   Version 1.0.0                                ##
