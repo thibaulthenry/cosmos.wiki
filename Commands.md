@@ -214,13 +214,13 @@ As the section is pretty large, feel free click on the navigation buttons to jum
 | Usage                | `cm properties [<world>] spawnposition [<x> <y> <z>]`                                                                                                                                                                                                                                                                                                                                                                                                |
 | Arguments            | **World** _(Optional)_: The targeted world where spawn position will be placed, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**X, Y & Z** _(Optional)_: The default spawn position.  <br>When missing, the command will show the current property position in the targeted world.  |
 | Examples             | `cm properties MyWorld spawnposition 100 64 -100` will place spawn position of MyWorld at `<x: 100, y: 64, z: -100>`.<br>`cm properties spawnposition false` will place spawn position of command-source's world at `<x: 0, y: 80, z: 1500>`.<br>`cm properties MyWorld spawnposition` will show the current property position in MyWorld.<br>`cm properties spawnposition` will show the current property position in command-source's world.           |
-
+___
 ## Root module 
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** >
 
 |                      | Backup                                                                                                                                                |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          | Saves a copy of a world that can be restored afterwards.<br>Only one backup can be saved at once. Using this command will override existing backup.   |
+| Description          | Saves a copy of a world that can be restored afterwards. <br>Multiple backups of the same world can be saved. <br>Backup name format: `<world-name>_<yearMonthDay>_<hoursMinutesSeconds>_<world-uuid>`  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.backup`                                                                                                |
 | Usage                | `cm backup <unloaded-world \| disabled-world \| exported-world>`                                                                                      |
 | Arguments            | **Unloaded World, Disabled World or Exported World**: The targeted world that will be saved as backup, which must either be unloaded, disabled or exported. |
@@ -369,7 +369,7 @@ As the section is pretty large, feel free click on the navigation buttons to jum
    
 |  | Reset |
 |-|-|
-| Description | Resets a world with an existing backup of it. <br>Resetting consists in unloading, restoring from backup, and loading a world in once. |
+| Description | Resets a world with an existing backup of it. <br>Resetting consists in unloading, restoring from backup, and loading a world in once. <br>Backup name format: `<world-name>_<yearMonthDay>_<hoursMinutesSeconds>_<world-uuid>`|
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.reset` |
 | Usage | `cm reset <world-backup>` |
 | Arguments | **World Backup**: The backup of the targeted world that will be reset. |
@@ -379,7 +379,7 @@ As the section is pretty large, feel free click on the navigation buttons to jum
    
 |  | Restore |
 |-|-|
-| Description | Restores a world with an existing backup of it. <br>The world must be unloaded beforehand. |
+| Description | Restores a world with an existing backup of it. <br>The world must be unloaded beforehand. <br>Backup name format: `<world-name>_<yearMonthDay>_<hoursMinutesSeconds>_<world-uuid>` |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.restore` |
 | Usage | `cm restore <world-backup>` |
 | Arguments | **World Backup**: The backup of the targeted world that will be restored. |
@@ -404,7 +404,7 @@ As the section is pretty large, feel free click on the navigation buttons to jum
 | Usage | `cm viewdistance [<loaded-world>] [<distance-in-chunks>]` |
 | Arguments | **Loaded World** _(Optional)_: The targeted world that will be unloaded, which must be loaded.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Distance In Chunks** _(Optional)_: The view distance of players in chunks. The distance goes from 3 to 32 chunks.<br>When missing the command will show the current view distance in the targeted world. |
 | Examples | `cm viewdistance MyWorld 32` will set the view distance on MyWorld to 32 chunks.<br>`cm viewdistance 3` will set the view distance on command-source's world to 3 chunks.<br>`cm viewdistance MyWorld` will show the current view distance in MyWorld.<br>`cm viewdistance` will show the current view distance in command-source's world. |
-
+___
 ## Scoreboard objectives module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** >
 
@@ -455,7 +455,7 @@ As the section is pretty large, feel free click on the navigation buttons to jum
 | Usage | `cm scoreboard [<world>] objectives setdisplay <display-slot> [<objective>]` |
 | Arguments | **World** _(Optional)_: The targeted world where display slot will be filled or cleared, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Display Slot**: The display slot that will be filled or cleared, `belowName`, `list` or `sidebar`.<br>Use `sidebar.team.<color>` for sidebar slot that is only displayed to players who are on teams which use the specified color.<br>See more details about **[display slots](https://minecraft.gamepedia.com/Scoreboard#Display_slots "Display Slots - Official Minecraft Wiki")**.<br><br>**Objective** _(Optional)_: The existing objective from targeted world scoreboard that will be displayed in slot.<br>When missing, the command will clear the targeted display slot. |
 | Examples | `cm scoreboard MyWorld objectives setdisplay belowName health` will display objective named health in belowName slot on MyWorld's scoreboard.<br>`cm scoreboard objectives setdisplay list deaths` will display objective named deaths in list slot on command-source's world scoreboard.<br>`cm scoreboard MyWorld objectives setdisplay list` will clear slot list on MyWorld's scoreboard.<br>`cm scoreboard objectives setdisplay sidebar` will clear slot sidebar on command-source's world scoreboard. |
-
+___
 ## Scoreboard players module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)** >
 
@@ -546,7 +546,7 @@ As the section is pretty large, feel free click on the navigation buttons to jum
 | Usage | `cm scoreboard [<world>] players test <targets> <objective> <min> [<max>]` |
 | Arguments | **World** _(Optional)_: The targeted world where scores will be tested, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets**: The entities or a simple text value that will have objective scores tested. It can be at most 40 characters long.<br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.  <br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.  <br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br><br>**Objective**: The existing objective from targeted world scoreboard where scores will be tested.<br><br>**Min**: The minimum value of the random range (inclusive). Must be between -2,147,483,648 and 2,147,483,647 (inclusive).<br>Must be lower than the maximum value.<br>Use wildcard `*` to set negative integer limit (-2,147,483,648) as minimum value.<br><br>**Max** _(Optional)_: The maximum value of the random range (inclusive). Must be between -2,147,483,648 and 2,147,483,647 (inclusive).<br>Must be greater than the minimum value.<br>Use wildcard `*` to set positive integer limit (2,147,483,647) as maximum value.<br>When missing, the maximum value will correspond to the positive integer limit. |
 | Examples | `cm scoreboard MyWorld players test NotEvenEntity obj1 0 10` will test if score of NotEvenEntity on objective obj1 from MyWorld's scoreboard is between 0 and 10.<br>`cm scoreboard players test * obj2 -15 -5` will test one by one if scores of all entries registered on objective obj2 from command-source's world scoreboard is between -15 and -5.<br>`cm scoreboard players test @e[r=35] obj3 -5 20` will test one by one if scores of all entities targeted by selector `@e[r=35]` on objective obj3 from command-source's world scoreboard is between -5 and 20. <br>`cm scoreboard MyWorld players test &cSomeone obj4 100` will test if score of ![redsomone](https://user-images.githubusercontent.com/25883318/98469499-58bb6880-21e0-11eb-8b53-edfa458e6284.png) on objective obj4 from MyWorld's scoreboard is between 100 and 2,147,483,647. <br>`cm scoreboard players test "{\"text\":\"Beast Player\",\"strikethrough\":true,\"color\":\"yellow\"}" obj5 * 20` will test if score of ![yellowbest](https://user-images.githubusercontent.com/25883318/98469497-56590e80-21e0-11eb-9829-93f2d3c55e92.png) on objective obj5 from command-source's world scoreboard is between -2,147,483,648 and 20. |
-
+___
 ## Scoreboard teams module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** >
 |  | Add |
@@ -616,7 +616,7 @@ As the section is pretty large, feel free click on the navigation buttons to jum
 | Usage | `cm scoreboard [<world>] teams remove <team>` |
 | Arguments | **World** _(Optional)_: The targeted world where team will be removed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team**: The existing team from targeted world scoreboard that will be removed. |
 | Examples | `cm scoreboard MyWorld teams remove team1` will remove team1 from scoreboard of MyWorld.<br>`cm scoreboard teams remove team2` will remove team2 from scoreboard of command-source's world. |
-
+___
 ## Time module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#weather-module)** >
 
@@ -707,7 +707,7 @@ As the section is pretty large, feel free click on the navigation buttons to jum
 | Usage | `cm time [<world>] tomorrow` |
 | Arguments | **World** _(Optional)_: The targeted world where world time will change to the next day, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples | `cm time MyWorld tomorrow` will set world time of MyWorld to the next day.<br>`cm time tomorrow` will set world time of command-source's world to the next day. |
-
+___
 ## Weather module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | Next >
 
