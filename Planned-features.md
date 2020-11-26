@@ -9,6 +9,7 @@ In this section, you will find out the planned features for Cosmos, in short or 
   * Use worlds UUID for backup. Add the possibility to backup multiple times. **[WIP]**
   * Rename a world will rename all its backups, show a message if backups have been renamed.
   * Make a backup module and add the remove, surname, list command.
+  * World Info command
 
 * **Sponge API 8 :**
   * Add Portals management.
