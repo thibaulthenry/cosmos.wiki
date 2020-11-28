@@ -10,6 +10,7 @@ In this section, you will find out the planned features for Cosmos, in short or 
   * Rename a world will rename all its backups, show a message if backups have been renamed.
   * Make a backup module and add the remove, surname, list command.
   * World Info command
+  * In world list: [Info] [TP] [Safe TP]
 
 * **Sponge API 8 :**
   * Add Portals management.
