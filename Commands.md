@@ -6,13 +6,23 @@ As the section is pretty large, feel free click on the navigation buttons to jum
 ## Backup module
 < Back | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)** >
 
+|  | Delete |
+|-|-|
+| Description | Deletes an existing backup.  <br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.delete` |
+| Usage | `cm backup delete <world-backup>` |
+| Arguments | **World Backup**: The backup that will be deleted. |
+| Examples | `cm backup delete MyWorldBackup` will delete MyWorldBackup. |
+
+<br>  
+   
 |  | Reset |
 |-|-|
 | Description | Resets a world with an existing backup of it. <br>Resetting consists in unloading, restoring from backup, and loading a world in once. <br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.reset` |
 | Usage | `cm backup reset <world-backup>` |
-| Arguments | **World Backup**: The backup of the targeted world that will be reset. |
-| Examples | `cm backup reset MyWorldBackup` will reset MyWorld which means it will be unloaded, restored from its last backup, and then loaded again. |
+| Arguments | **World Backup**: The backup that will be reset for the linked world. |
+| Examples | `cm backup reset MyWorldBackup` will reset MyWorldBackup which means it will be unloaded, restored from its last backup, and then loaded again. |
 
 <br>  
    
@@ -21,7 +31,7 @@ As the section is pretty large, feel free click on the navigation buttons to jum
 | Description | Restores a world with an existing backup of it.<br>The world must be unloaded beforehand.<br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.restore` |
 | Usage | `cm backup restore <world-backup>` |
-| Arguments | **World Backup**: The backup of the targeted world that will be restored. |
+| Arguments | **World Backup**: The backup that will be restored for the linked world. |
 | Examples | `cm backup restore MyWorldBackup` will restore MyWorldBackup. |
 
 <br>
