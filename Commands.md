@@ -44,6 +44,16 @@ As the section is pretty large, feel free click on the navigation buttons to jum
 | Arguments | **Unloaded World, Disabled World or Exported World**: The targeted world that will be saved as backup, which must either be unloaded, disabled or exported. |
 | Examples | `cm backup save MyWorld` will save a backup of MyWorld. |
 
+<br>  
+  
+|  | Tag |
+|-|-|
+| Description | Tags an existing backup to identify it easier.  <br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.tag` |
+| Usage | `cm backup tag <world-backup> <tag>` |
+| Arguments | **World Backup**: The backup that will be tagged.<br><br>**Tag**: The tag that will be attached to the backup. It can be at most 16 characters long.<br>Underscores `_` will be replaced with dashes `-`. |
+| Examples | `cm backup tag world_20201130_203500 monday` will tag backup world_20201130_203500 with monday. It will now be displayed as world_monday. |
+
 ## Border module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#backup-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** >
 
