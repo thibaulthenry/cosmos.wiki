@@ -15,7 +15,17 @@ As the section is pretty large, feel free click on the navigation buttons to jum
 | Examples | `cm backup delete MyWorldBackup` will delete MyWorldBackup. |
 
 <br>  
-   
+
+|  | List |
+|-|-|
+| Description | Shows a pagination of all existing backups or existing backups for a world.<br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.list` |
+| Usage | `cm backup list [<world>]` |
+| Arguments | **World** _(Optional)_: The targeted world that will filter the list, which must have at least one backup.<br>When missing, the command will show all existing backups. |
+| Examples | `cm backup list` will show the list of all existing backups.<br>`cm backup list SavedWorld` will show the list of all existing backups for SavedWorld. |
+
+<br>  
+
 |  | Reset |
 |-|-|
 | Description | Resets a world with an existing backup of it. <br>Resetting consists in unloading, restoring from backup, and loading a world in once. <br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
@@ -334,7 +344,7 @@ ___
 | Description | Shows a pagination of all existing worlds on the server.<br>Worlds can exist in 4 different states :<br>  - **Loaded**: fully accessible for players.<br>  - **Unloaded** _(Unloaded & Enabled)_: Not accessible for players. May be automatically loaded during entity transfer. <br>  - **Disabled** _(Unloaded & Disabled)_: Not accessible for players. Can't be automatically loaded during entity transfer.<br>  - **Exported**: Non-imported worlds that are stored in server folders. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.list` |
 | Usage | `cm list [<world-dimension>]` |
-| Arguments | **World Dimension** _(Optional)_: The dimension filter applied to the list, `overworld`, `nether` or `the_end`.<br>When missing, all worlds will be shown. |
+| Arguments | **World Dimension** _(Optional)_: The dimension filter applied to the list, `overworld`, `nether` or `the_end`.<br>When missing, the command will show all detected worlds in the server. |
 | Examples | `cm list` will show the list of all worlds.<br>`cm list nether` will show the list of all worlds in nether dimension. |
 
 <br>  
