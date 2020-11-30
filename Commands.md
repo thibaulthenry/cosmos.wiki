@@ -3,8 +3,41 @@
 In this section, you will find a detailed list of all commands available in Cosmos, with the required permissions to use them.  
 As the section is pretty large, feel free click on the navigation buttons to jump into the previous or next module.
 
+## Backup module
+< Back | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)** >
+
+|                      | Backup                                                                                                                                                |
+|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Description          | Saves a copy of a world that can be restored afterwards. <br>Multiple backups of the same world can be saved. <br>Backup name format: `<world-name>_<yearMonthDay>_<hoursMinutesSeconds>_<world-uuid>`  |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.backup`                                                                                                |
+| Usage                | `cm backup <unloaded-world \| disabled-world \| exported-world>`                                                                                      |
+| Arguments            | **Unloaded World, Disabled World or Exported World**: The targeted world that will be saved as backup, which must either be unloaded, disabled or exported. |
+| Examples             | `cm backup MyWorld` will save a backup of MyWorld.                                                                                                    |
+
+<br>  
+
+|  | Reset |
+|-|-|
+| Description | Resets a world with an existing backup of it. <br>Resetting consists in unloading, restoring from backup, and loading a world in once. <br>Backup name format: `<world-name>_<yearMonthDay>_<hoursMinutesSeconds>_<world-uuid>`|
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.reset` |
+| Usage | `cm reset <world-backup>` |
+| Arguments | **World Backup**: The backup of the targeted world that will be reset. |
+| Examples | `cm reset MyWorld` will reset MyWorld which means it will be unloaded, restored from its last backup, and then loaded again. |
+
+<br>  
+   
+|  | Restore |
+|-|-|
+| Description | Restores a world with an existing backup of it. <br>The world must be unloaded beforehand. <br>Backup name format: `<world-name>_<yearMonthDay>_<hoursMinutesSeconds>_<world-uuid>` |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.restore` |
+| Usage | `cm restore <world-backup>` |
+| Arguments | **World Backup**: The backup of the targeted world that will be restored. |
+| Examples | `cm restore MyWorldBackup` will restore MyWorldBackup. |
+
+<br>
+
 ## Border module
-< Back | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** >
+< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#backup-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** >
 
 |                      | Center                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -217,16 +250,6 @@ ___
 ___
 ## Root module 
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** >
-
-|                      | Backup                                                                                                                                                |
-|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description          | Saves a copy of a world that can be restored afterwards. <br>Multiple backups of the same world can be saved. <br>Backup name format: `<world-name>_<yearMonthDay>_<hoursMinutesSeconds>_<world-uuid>`  |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.backup`                                                                                                |
-| Usage                | `cm backup <unloaded-world \| disabled-world \| exported-world>`                                                                                      |
-| Arguments            | **Unloaded World, Disabled World or Exported World**: The targeted world that will be saved as backup, which must either be unloaded, disabled or exported. |
-| Examples             | `cm backup MyWorld` will save a backup of MyWorld.                                                                                                    |
-
-<br>  
    
 |                      | Delete                                                                                                                                                 |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -365,27 +388,7 @@ ___
 | Arguments | **Unloaded World**: The targeted world that will be renamed, which must be unloaded.<br><br>**New Name**: The new name of the targeted world. |
 | Examples | `cm rename MyWorld AnotherWorld` will rename MyWorld in AnotherWorld. |
 
-<br>  
-   
-|  | Reset |
-|-|-|
-| Description | Resets a world with an existing backup of it. <br>Resetting consists in unloading, restoring from backup, and loading a world in once. <br>Backup name format: `<world-name>_<yearMonthDay>_<hoursMinutesSeconds>_<world-uuid>`|
-| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.reset` |
-| Usage | `cm reset <world-backup>` |
-| Arguments | **World Backup**: The backup of the targeted world that will be reset. |
-| Examples | `cm reset MyWorld` will reset MyWorld which means it will be unloaded, restored from its last backup, and then loaded again. |
-
-<br>  
-   
-|  | Restore |
-|-|-|
-| Description | Restores a world with an existing backup of it. <br>The world must be unloaded beforehand. <br>Backup name format: `<world-name>_<yearMonthDay>_<hoursMinutesSeconds>_<world-uuid>` |
-| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.restore` |
-| Usage | `cm restore <world-backup>` |
-| Arguments | **World Backup**: The backup of the targeted world that will be restored. |
-| Examples | `cm restore MyWorldBackup` will restore MyWorldBackup. |
-
-<br>  
+<br>    
    
 |  | Unload |
 |-|-|
