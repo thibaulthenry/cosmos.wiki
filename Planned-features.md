@@ -9,7 +9,7 @@ In this section, you will find out the planned features for Cosmos, in short or 
   * Rename a world will rename all its backups, show a message if backups have been renamed. 
   * Make a backup module and add the remove, surname, list command. **[WIP]**
   * World Info command 
-  * In world list: [Info] [TP] [Safe TP]
+  * In world list: [Info] [TP] [Safe TP] **[WIP]**
 
 * **Sponge API 8 :**
   * Enhancement of the rules command from properties module.
