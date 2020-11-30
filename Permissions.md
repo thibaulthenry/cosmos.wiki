@@ -98,79 +98,94 @@ Here, the commands are stored inside the time module. You need extra access to t
 
 The following table contains all the permissions available in Cosmos
 
-|                       | Permission                                       | Suggested role | Description                                 |
-|-----------------------|--------------------------------------------------|----------------|---------------------------------------------|
-| border                | cosmos.commands.border.center                    | admin          | Allow center command usage                  |
-| border                | cosmos.commands.border.damageamount              | admin          | Allow damage-amount command usage           |
-| border                | cosmos.commands.border.damagethreshold           | admin          | Allow damage-threshold command usage        |
-| border                | cosmos.commands.border.information               | admin          | Allow information command usage             |
-| border                | cosmos.commands.border.operate                   | admin          | Allow operate command usage                 |
-| border                | cosmos.commands.border.remove                    | admin          | Allow remove command usage                  |
-| border                | cosmos.commands.border.size                      | admin          | Allow size command usage                    |
-| border                | cosmos.commands.border.transpose                 | admin          | Allow transpose command usage               |
-| border                | cosmos.commands.border.warningdistance           | admin          | Allow warning-distance command usage        |
-| border                | cosmos.commands.border.warningtime               | admin          | Allow warning-time command usage            |
-| properties            | cosmos.commands.properties.allowcommandblocks    | admin          | Allow allow-command-blocks command usage    |
-| properties            | cosmos.commands.properties.difficulty            | admin          | Allow difficulty command usage              |
-| properties            | cosmos.commands.properties.gamemode              | admin          | Allow game-mode command usage               |
-| properties            | cosmos.commands.properties.generatespawnonload   | admin          | Allow generate-spawn-on-load command usage  |
-| properties            | cosmos.commands.properties.generatortype         | admin          | Allow generator-type command usage          |
-| properties            | cosmos.commands.properties.hardcore              | admin          | Allow hardcore command usage                |
-| properties            | cosmos.commands.properties.keepspawnloaded       | admin          | Allow keep-spawn-loaded command usage       |
-| properties            | cosmos.commands.properties.loadonstartup         | admin          | Allow load-on-startup command usage         |
-| properties            | cosmos.commands.properties.pvp                   | admin          | Allow pvp command usage                     |
-| properties            | cosmos.commands.properties.rules                 | admin          | Allow rules command usage                   |
-| properties            | cosmos.commands.properties.spawnposition         | admin          | Allow spawn-position command usage          |
-| root                  | cosmos.commands.root.backup                      | admin          | Allow backup command usage                  |
-| root                  | cosmos.commands.root.delete                      | admin          | Allow delete command usage                  |
-| root                  | cosmos.commands.root.disable                     | admin          | Allow disable command usage                 |
-| root                  | cosmos.commands.root.duplicate                   | admin          | Allow duplicate command usage               |
-| root                  | cosmos.commands.root.enable                      | admin          | Allow enable command usage                  |
-| root                  | cosmos.commands.root.help                        | user           | Allow help command usage                    |
-| root                  | cosmos.commands.root.import                      | admin          | Allow import command usage                  |
-| root                  | cosmos.commands.root.list                        | admin          | Allow list command usage                    |
-| root                  | cosmos.commands.root.load                        | admin          | Allow load command usage                    |
-| root                  | cosmos.commands.root.move                        | admin          | Allow move command usage                    |
-| root                  | cosmos.commands.root.moveto                      | admin          | Allow move-to command usage                 |
-| root                  | cosmos.commands.root.new                         | admin          | Allow new command usage                     |
-| root                  | cosmos.commands.root.perworld                    | admin          | Allow perworld command usage                |
-| root                  | cosmos.commands.root.position                    | admin          | Allow position command usage                |
-| root                  | cosmos.commands.root.rename                      | admin          | Allow rename command usage                  |
-| root                  | cosmos.commands.root.reset                       | admin          | Allow reset command usage                   |
-| root                  | cosmos.commands.root.restore                     | admin          | Allow restore command usage                 |
-| root                  | cosmos.commands.root.unload                      | admin          | Allow unload command usage                  |
-| root                  | cosmos.commands.root.viewdistance                | admin          | Allow view-distance command usage           |
-| scoreboard.objectives | cosmos.commands.scoreboard.objectives.add        | admin          | Allow add command usage                     |
-| scoreboard.objectives | cosmos.commands.scoreboard.objectives.list       | admin          | Allow list command usage                    |
-| scoreboard.objectives | cosmos.commands.scoreboard.objectives.modify     | admin          | Allow modify command usage                  |
-| scoreboard.objectives | cosmos.commands.scoreboard.objectives.remove     | admin          | Allow remove command usage                  |
-| scoreboard.objectives | cosmos.commands.scoreboard.objectives.setdisplay | admin          | Allow set-display command usage             |
-| scoreboard.players    | cosmos.commands.scoreboard.players.add           | admin          | Allow add command usage                     |
-| scoreboard.players    | cosmos.commands.scoreboard.players.get           | admin          | Allow get command usage                     |
-| scoreboard.players    | cosmos.commands.scoreboard.players.list          | admin          | Allow list command usage                    |
-| scoreboard.players    | cosmos.commands.scoreboard.players.operation     | admin          | Allow operation command usage               |
-| scoreboard.players    | cosmos.commands.scoreboard.players.random        | admin          | Allow random command usage                  |
-| scoreboard.players    | cosmos.commands.scoreboard.players.remove        | admin          | Allow remove command usage                  |
-| scoreboard.players    | cosmos.commands.scoreboard.players.reset         | admin          | Allow reset command usage                   |
-| scoreboard.players    | cosmos.commands.scoreboard.players.set           | admin          | Allow set command usage                     |
-| scoreboard.players    | cosmos.commands.scoreboard.players.test          | admin          | Allow test command usage                    |
-| scoreboard.teams      | cosmos.commands.scoreboard.teams.add             | admin          | Allow add command usage                     |
-| scoreboard.teams      | cosmos.commands.scoreboard.teams.empty           | admin          | Allow empty command usage                   |
-| scoreboard.teams      | cosmos.commands.scoreboard.teams.join            | admin          | Allow join command usage                    |
-| scoreboard.teams      | cosmos.commands.scoreboard.teams.leave           | admin          | Allow leave command usage                   |
-| scoreboard.teams      | cosmos.commands.scoreboard.teams.list            | admin          | Allow list command usage                    |
-| scoreboard.teams      | cosmos.commands.scoreboard.teams.option          | admin          | Allow option command usage                  |
-| scoreboard.teams      | cosmos.commands.scoreboard.teams.remove          | admin          | Allow remove command usage                  |
-| time                  | cosmos.commands.time.calendar                    | user           | Allow calendar command usage                |
-| time                  | cosmos.commands.time.day                         | admin          | Allow day command usage                     |
-| time                  | cosmos.commands.time.ignoreplayerssleeping       | admin          | Allow ignore-players-sleeping command usage |
-| time                  | cosmos.commands.time.midday                      | admin          | Allow midday command usage                  |
-| time                  | cosmos.commands.time.midnight                    | admin          | Allow midnight command usage                |
-| time                  | cosmos.commands.time.night                       | admin          | Allow night command usage                   |
-| time                  | cosmos.commands.time.realtime                    | admin          | Allow real-time command usage               |
-| time                  | cosmos.commands.time.set                         | admin          | Allow set command usage                     |
-| time                  | cosmos.commands.time.tomorrow                    | admin          | Allow tomorrow command usage                |
-| weather               | cosmos.commands.weather.forecast                 | admin          | Allow forecast command usage                |
-| weather               | cosmos.commands.weather.rain                     | admin          | Allow rain command usage                    |
-| weather               | cosmos.commands.weather.sun                      | admin          | Allow sun command usage                     |
-| weather               | cosmos.commands.weather.thunder                  | admin          | Allow thunder command usage                 |
+| Module | Permission | Description |
+|-|-|-|
+| backup | cosmos.commands.backup.delete | Allow delete command usage |
+| backup | cosmos.commands.backup.list | Allow list command usage |
+| backup | cosmos.commands.backup.reset | Allow reset command usage |
+| backup | cosmos.commands.backup.restore | Allow restore command usage |
+| backup | cosmos.commands.backup.save | Allow save command usage |
+| backup | cosmos.commands.backup.tag | Allow tag command usage |
+| border | cosmos.commands.border.center | Allow center command usage |
+| border | cosmos.commands.border.damageamount | Allow damageamount command usage |
+| border | cosmos.commands.border.damagethreshold | Allow damagethreshold command usage |
+| border | cosmos.commands.border.information | Allow information command usage |
+| border | cosmos.commands.border.operate | Allow operate command usage |
+| border | cosmos.commands.border.remove | Allow remove command usage |
+| border | cosmos.commands.border.size | Allow size command usage |
+| border | cosmos.commands.border.transpose | Allow transpose command usage |
+| border | cosmos.commands.border.warningdistance | Allow warningdistance command usage |
+| border | cosmos.commands.border.warningtime | Allow warningtime command usage |
+| properties | cosmos.commands.properties.allowcommandblocks | Allow allowcommandblocks command usage |
+| properties | cosmos.commands.properties.difficulty | Allow difficulty command usage |
+| properties | cosmos.commands.properties.gamemode | Allow gamemode command usage |
+| properties | cosmos.commands.properties.generatespawnonload | Allow generatespawnonload command usage |
+| properties | cosmos.commands.properties.generatortype | Allow generatortype command usage |
+| properties | cosmos.commands.properties.hardcore | Allow hardcore command usage |
+| properties | cosmos.commands.properties.keepspawnloaded | Allow keepspawnloaded command usage |
+| properties | cosmos.commands.properties.loadonstartup | Allow loadonstartup command usage |
+| properties | cosmos.commands.properties.pvp | Allow pvp command usage |
+| properties | cosmos.commands.properties.rules | Allow rules command usage |
+| properties | cosmos.commands.properties.spawnposition | Allow spawnposition command usage |
+| root | cosmos.commands.root.delete | Allow delete command usage |
+| root | cosmos.commands.root.disable | Allow disable command usage |
+| root | cosmos.commands.root.duplicate | Allow duplicate command usage |
+| root | cosmos.commands.root.enable | Allow enable command usage |
+| root | cosmos.commands.root.help | Allow help command usage |
+| root | cosmos.commands.root.import | Allow import command usage |
+| root | cosmos.commands.root.list | Allow list command usage |
+| root | cosmos.commands.root.load | Allow load command usage |
+| root | cosmos.commands.root.move | Allow move command usage |
+| root | cosmos.commands.root.moveto | Allow moveto command usage |
+| root | cosmos.commands.root.new | Allow new command usage |
+| root | cosmos.commands.root.perworld | Allow perworld command usage |
+| root | cosmos.commands.root.position | Allow position command usage |
+| root | cosmos.commands.root.rename | Allow rename command usage |
+| root | cosmos.commands.root.unload | Allow unload command usage |
+| root | cosmos.commands.root.viewdistance | Allow viewdistance command usage |
+| objectives | cosmos.commands.scoreboard.objectives.add | Allow add command usage |
+| objectives | cosmos.commands.scoreboard.objectives.list | Allow list command usage |
+| objectives | cosmos.commands.scoreboard.objectives.modify | Allow modify command usage |
+| objectives | cosmos.commands.scoreboard.objectives.remove | Allow remove command usage |
+| objectives | cosmos.commands.scoreboard.objectives.setdisplay | Allow setdisplay command usage |
+| players | cosmos.commands.scoreboard.players.add | Allow add command usage |
+| players | cosmos.commands.scoreboard.players.get | Allow get command usage |
+| players | cosmos.commands.scoreboard.players.list | Allow list command usage |
+| players | cosmos.commands.scoreboard.players.operation | Allow operation command usage |
+| players | cosmos.commands.scoreboard.players.random | Allow random command usage |
+| players | cosmos.commands.scoreboard.players.remove | Allow remove command usage |
+| players | cosmos.commands.scoreboard.players.reset | Allow reset command usage |
+| players | cosmos.commands.scoreboard.players.set | Allow set command usage |
+| players | cosmos.commands.scoreboard.players.test | Allow test command usage |
+| teams | cosmos.commands.scoreboard.teams.add | Allow add command usage |
+| teams | cosmos.commands.scoreboard.teams.empty | Allow empty command usage |
+| teams | cosmos.commands.scoreboard.teams.join | Allow join command usage |
+| teams | cosmos.commands.scoreboard.teams.leave | Allow leave command usage |
+| teams | cosmos.commands.scoreboard.teams.list | Allow list command usage |
+| teams | cosmos.commands.scoreboard.teams.option | Allow option command usage |
+| teams | cosmos.commands.scoreboard.teams.remove | Allow remove command usage |
+| time | cosmos.commands.time.calendar | Allow calendar command usage |
+| time | cosmos.commands.time.dawn | Allow dawn command usage |
+| time | cosmos.commands.time.dusk | Allow dusk command usage |
+| time | cosmos.commands.time.ignoreplayerssleeping | Allow ignoreplayerssleeping command usage |
+| time | cosmos.commands.time.midday | Allow midday command usage |
+| time | cosmos.commands.time.midnight | Allow midnight command usage |
+| time | cosmos.commands.time.realtime | Allow realtime command usage |
+| time | cosmos.commands.time.set | Allow set command usage |
+| time | cosmos.commands.time.tomorrow | Allow tomorrow command usage |
+| weather | cosmos.commands.weather.forecast | Allow forecast command usage |
+| weather | cosmos.commands.weather.rain | Allow rain command usage |
+| weather | cosmos.commands.weather.sun | Allow sun command usage |
+| weather | cosmos.commands.weather.thunder | Allow thunder command usage |
+|  | cosmos.modules.backup | Allow access to backup module |
+|  | cosmos.modules.border | Allow access to border module |
+|  | cosmos.modules.properties | Allow access to properties module |
+|  | cosmos.modules.root | Allow access to root module |
+|  | cosmos.modules.scoreboard | Allow access to scoreboard module |
+|  | cosmos.modules.scoreboard.objectives | Allow access to objectives module |
+|  | cosmos.modules.scoreboard.players | Allow access to players module |
+|  | cosmos.modules.scoreboard.players.root | Allow access to players root module |
+|  | cosmos.modules.scoreboard.root | Allow access to scoreboard root module |
+|  | cosmos.modules.scoreboard.teams | Allow access to teams module |
+|  | cosmos.modules.time | Allow access to time module |
+|  | cosmos.modules.weather | Allow access to weather module |
