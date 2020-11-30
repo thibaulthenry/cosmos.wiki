@@ -4,14 +4,14 @@ In this section, you will find out the planned features for Cosmos, in short or 
 
 * **Sponge API 7 :**
   * Enhancement of the per-world inventories. Add the possibility to share inventories between entrance world and Nether/End dimensions.
-  * Enhancement of the rules command from properties module.
   * Add more customization when creating new world.
   * Use worlds UUID for backup. Add the possibility to backup multiple times. **[WIP]**
-  * Rename a world will rename all its backups, show a message if backups have been renamed.
-  * Make a backup module and add the remove, surname, list command.
-  * World Info command
+  * Rename a world will rename all its backups, show a message if backups have been renamed. 
+  * Make a backup module and add the remove, surname, list command. **[WIP]**
+  * World Info command 
   * In world list: [Info] [TP] [Safe TP]
 
 * **Sponge API 8 :**
+  * Enhancement of the rules command from properties module.
   * Add Portals management.
   * The possibility to link Nether/End dimensions with a given world, and not only with the default world.
