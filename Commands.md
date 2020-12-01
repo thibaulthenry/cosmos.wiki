@@ -339,6 +339,16 @@ ___
 
 <br>  
    
+|  | Information |
+|-|-|
+| Description | Shows information about a world depending on its state.<br><br>**_(for loaded, unloaded, disabled worlds)_**<br>- State <br>- UUID<br>- Seed<br>- Dimension<br>- Spawn position<br>- Difficulty<br>- Game mode<br>**_(for loaded, unloaded worlds)_**<br>- Generator type<br>- Whether world loads on startup <br>- Whether world keeps spawn loaded<br>- Whether world generates spawn on load<br>- Whether world has PvP enabled<br>- Whether world is hardcore<br>- Whether world allow command blocks<br>**_(for loaded worlds)_**<br>- Number of living entities<br>- Number of tile entities<br>- Number of players<br>- Number of loaded chunks |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.information` |
+| Usage | `cm information <loaded-world \| unloaded-world \| disabled-world>` |
+| Arguments | **Loaded World, Unloaded World or Disabled World**: The targeted world that will have information displayed, which must either be loaded, unloaded or disabled. |
+| Examples | `cm information MyWorld` will show information about MyWorld. |
+
+<br>  
+
 |  | List |
 |-|-|
 | Description | Shows a pagination of all existing worlds on the server.<br>Worlds can exist in 4 different states :<br>  - **Loaded**: fully accessible for players.<br>  - **Unloaded** _(Unloaded & Enabled)_: Not accessible for players. May be automatically loaded during entity transfer. <br>  - **Disabled** _(Unloaded & Disabled)_: Not accessible for players. Can't be automatically loaded during entity transfer.<br>  - **Exported**: Non-imported worlds that are stored in server folders. |
