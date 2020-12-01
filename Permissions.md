@@ -133,6 +133,7 @@ The following table contains all the permissions available in Cosmos
 | root | cosmos.commands.root.enable | Allow enable command usage |
 | root | cosmos.commands.root.help | Allow help command usage |
 | root | cosmos.commands.root.import | Allow import command usage |
+| root | cosmos.commands.root.information | Allow information command usage |
 | root | cosmos.commands.root.list | Allow list command usage |
 | root | cosmos.commands.root.load | Allow load command usage |
 | root | cosmos.commands.root.move | Allow move command usage |
