@@ -50,8 +50,8 @@ As the section is pretty large, feel free click on the navigation buttons to jum
 |-|-|
 | Description | Saves a copy of a world that can be restored afterwards. <br>Multiple backups of the same world can be saved. <br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.save` |
-| Usage | `cm backup save <unloaded-world \| disabled-world \| exported-world>` |
-| Arguments | **Unloaded World, Disabled World or Exported World**: The targeted world that will be saved as backup, which must either be unloaded, disabled or exported. |
+| Usage | `cm backup save <unloaded-world \| disabled-world` |
+| Arguments | **Unloaded World or Disabled World**: The targeted world that will be saved as backup, which must either be unloaded or disabled. |
 | Examples | `cm backup save MyWorld` will save a backup of MyWorld. |
 
 <br>  
