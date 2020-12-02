@@ -1,3 +1,105 @@
 ![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/f3c1a4c2b89f4540677a9cf43b0e357f/raw/c7666f1ddf44f69b184adbf13889c9115d06778d/cosmos_banner_3.svg "Cosmos Logo")
 
 ## Version 1.0.0 - API 7.3.0
+
+Please welcome the first version of Cosmos designed for Minecraft `1.12.2` and Sponge API `7.3.0`.  
+To introduce the plugin, I will explore all the existing modules and also describe all the per-world features available.
+
+###### For more information about plugin setup, commands and permissions, check out the **[official Wiki](https://github.com/thibaulthenry/cosmos/wiki)** which is full of details.
+
+### Backup module
+
+* Save backups for a world
+* List all existing backups
+* Restore a backup for a world
+* Reset a world with a backup _(unload, restore, load in once)_
+* Tag a backup to identify it easier
+* Delete a backup  
+
+### Border module
+
+* Show the information about the border on a world
+* Center the border on a world
+* Set the diameter of the border on a world
+* Set the damage amount of the border on a world _(damage per blocks per seconds)_
+* Set the damage thresh of the border on a world _(distance outside the border before taking damage)_
+* Set the warning distance of the border on a world _(causes the screen to be tinted red when the player is within the specified number of blocks from the world border)_
+* Set the warning time of the border on a world _(causes the screen to be tinted red when a contracting world border reaches the player within the specified time)_
+* Remove the border on a world 
+* Operate the border on a world _(plus, minus, times and divide operators)_
+* Transpose the border on a world _(from start diameter to end diameter during specified amount of time)_
+
+### Properties module
+
+* Allow command blocks on a world
+* Set the difficulty on a world
+* Set the game mode on a world _(**[see per-world features](https://github.com/thibaulthenry/cosmos/wiki/Configuration)**)_
+* Set wether spawn generates on load on a world
+* Set the generator type on a world
+* Set hardcore mode on a world
+* Set wether spawn keeps being loaded even without players on a world
+* Set wether a world is automatically loaded on server start
+* Toggle player versus player on a world
+* Change world game rules on a world
+* Set spawn position on a world
+
+### Root module
+
+* Show the help for all Cosmos commands `/cm help`
+* Import an existing world folder
+* Create a new world with custom settings
+* Load / unload a world
+* Enable / disable a world _(more information about **[world states](https://github.com/thibaulthenry/cosmos/wiki/World-States)**)_
+* Show information about a world
+* List all existing worlds _(including loaded, unloaded, disabled and exported worlds)_
+* Copy a world
+* Rename a world
+* Delete a world
+* Set the view distance on a world _(may drastically slow server with huge view distance)_
+* Move one or many entities to specified coordinates
+* Move one or many entities to another entity
+* Send coordinate(s) of one or many entities to yourself or another player
+* Toggle per-world functionnalities _(**[see per-world features](https://github.com/thibaulthenry/cosmos/wiki/Configuration)**)_
+ 
+### Scoreboard module
+
+Mostly a mirror of the vanilla scoreboard commands in Minecraft _1.12.2_.   
+This module is only available if per-world scoreboards are enabled.  
+Additionnal features like colors and json parsing can be used.
+
+Vanilla scoreboard commands will be mapped to Cosmos ones if per-world scoreboards are enabled.
+
+See more details in the **[scoreboard module section in the Wiki ](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)**.
+
+### Time module
+
+* Show the time and the day number on a world
+* Set the time to the nearest dawn, dusk, midday or midnight. _(may preserve the day number, -1, +0 or +1 at most)_
+* Set the time on a world with a specified about of ticks. _(will not preserve the day number)_
+* Set the time to the next day at dusk.
+* Toggle realtime on a world _(day light cycle will be synchronized with local server time)_
+* Ignore player sleeping on a world _(time will not skip to the next day when players sleep in bed)_
+
+### Weather module
+
+* Forecast the current weather on a world
+* Set sunny weather on a world
+* Set rainy weather on a world
+* Set stormy weather on a world
+
+### Per-world features
+
+* Advancements
+* Chats
+* Command blocks
+* Experiences
+* Game modes
+* Healths
+* Hungers
+* Inventories
+* Scoreboards
+* Tab lists
+
+More information about **[per-world features](https://github.com/thibaulthenry/cosmos/wiki/Configuration)**
+
+***
