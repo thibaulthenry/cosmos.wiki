@@ -15,4 +15,4 @@ In this section, you will find out the all the issues identified and linked to S
   * It's not possible to manage portal agents so Nether/End portal management is still not possible. [Common#3212](https://github.com/SpongePowered/Sponge/pull/3212 "Linked issue")
 
 <br><br>
-_Last update: 11th November 2020_
+_Last update: 16th December 2020_
