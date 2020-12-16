@@ -29,7 +29,7 @@ By the time Cosmos grows up, the documentation will be supplemented by the misad
 ### A looking forward plugin
 
 Cosmos is and will remain up to date with the last version of the Sponge API.  
-Big changes will come out with the API 8, currently in development and targetting Minecraft 1.15. These changes will allow a simplified development of new functionalities that are now missing, like Portal management or multiple Nether/End dimensions.
+Big changes will come out with the API 8, currently in development and targetting Minecraft 1.16. These changes will allow a simplified development of new functionalities that are now missing, like Portal management or multiple Nether/End dimensions.
 
 At the same time, you will have the opportunity to ask for implementation of new features that you would like to get in the plugin, in order to best meet your needs. For this, use the dedicated **[Discord server](https://discord.gg/euKgQdTbBA "Cosmos Discord Server")** or the **[issue reporting page](https://github.com/thibaulthenry/cosmos/issues "Issue Reporting Page")**.
 
