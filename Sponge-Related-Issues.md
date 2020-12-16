@@ -12,8 +12,7 @@ In this section, you will find out the all the issues identified and linked to S
   * It is possible to enable `doDaylightCycle` game rule even if real time feature is activated, which makes the sky glitching. [Common#3201](https://github.com/SpongePowered/SpongeCommon/pull/3201 "Linked issue")
 
 * Miscellaneous:
-  * Using Nether portal in non-default world always redirect to the first generated portal in Nether, regardless of the player's coordinates on the map.
-  * Using Nether portal in Nether world always redirect to the default world linked portal, regardless the world from where the player came from before reaching Nether.
+  * It's not possible to manage portal agents so Nether/End portal management is still not possible. [Common#3212](https://github.com/SpongePowered/Sponge/pull/3212 "Linked issue")
 
 <br><br>
 _Last update: 11th November 2020_
