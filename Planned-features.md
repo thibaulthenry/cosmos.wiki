@@ -3,8 +3,8 @@
 In this section, you will find out the planned features for Cosmos, in short or long term.
 
 * **Sponge API 7 :**
-  * Enhancement of the per-world inventories. Add the possibility to share inventories between entrance world and Nether/End dimensions.
-  * Add more customization when creating new world. **[[Waiting Sponge]](https://github.com/SpongePowered/SpongeAPI/pull/2264/files)**
+  * Enhancement of the per-world inventories. Add the possibility to share inventories between entrance world and Nether/End dimensions. **[[Waiting Sponge]](https://github.com/SpongePowered/SpongeAPI/pull/2264/files)**
+  * Add more customization when creating new world. 
   * Rename a world will rename all its backups, show a message if backups have been renamed. 
   * World Info command.
 
