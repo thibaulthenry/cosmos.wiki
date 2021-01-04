@@ -40,7 +40,7 @@ In doing so, open the **eula.txt** file and replace `eula=false` to `eula=true`.
 
 ## Step 4 - Download & install Cosmos
 
-Here we are, Cosmos. Download the plugin **right down below**.
+Here we are, Cosmos. Download the plugin **[right here](https://ore.spongepowered.org/Kazz96/Cosmos/versions)**.
 
 Be careful to select compatible version with your Sponge server.
 
