@@ -13,4 +13,4 @@ In this section, you will find out the planned features for Cosmos, in short or 
   * The possibility to link Nether/End dimensions with a given world, and not only with the default world.
 
 <br><br>
-_Last update: January 7th, 2021_
+_Last update: January 7, 2021_
