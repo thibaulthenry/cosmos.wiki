@@ -6,7 +6,7 @@ Please welcome this minor update of Cosmos designed for Minecraft `1.12.2` and S
 
 ### Features
 
-* Enable structures commands **[Wiki](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-enable-structures)**
+* Enable structures commands **[[Wiki]](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-enable-structures)**
 
 ### Bug Fixes
 
@@ -15,7 +15,7 @@ Please welcome this minor update of Cosmos designed for Minecraft `1.12.2` and S
 ### Bug Report
 
 If you ever found a bug using the Cosmos plugin, feel free to report an issue on the appropriate section. 
-**[Issues](https://github.com/thibaulthenry/cosmos/issues "Report a bug on the issues dashboard")** :bug:
+**[[Issues]](https://github.com/thibaulthenry/cosmos/issues "Report a bug on the issues dashboard")**
 
 ### Support Cosmos
 
