@@ -2,6 +2,8 @@
 
 In this section, you will find a detailed list of all commands available in Cosmos, with the required permissions to use them.  
 As the section is pretty large, feel free click on the navigation buttons to jump into the previous or next module.
+<br><br>
+_Last update: January 9, 2021_
 
 ## Backup module
 < Back | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)** >
@@ -185,6 +187,16 @@ ___
 | Usage                | `cm properties [<world>] difficulty [<level>]`                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 | Arguments            | **World** _(Optional)_: The targeted world where difficulty will be changed, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Level** _(Optional)_: The difficulty level, `peaceful`, `easy`, `normal` or `hard`.  <br>When missing, the command will show the current difficulty level in the targeted world.  |
 | Examples             | `cm properties MyWorld difficulty hard` will set difficulty level to hard in MyWorld.<br>`cm properties difficulty peaceful` will set difficulty level to peaceful in command-source's world.<br>`cm properties MyWorld difficulty` will show the current difficulty level in MyWorld.<br>`cm properties difficulty` will show the current difficulty level in command-source's world.                                                                                          |
+
+<br>  
+ 
+|  | Enable Structures |
+|-|-|
+| Description | Enables or disables structures generation or show the current property state. |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.enablestructures` |
+| Usage | `cm properties [<world>] enablestructures [<state>]` |
+| Arguments | **World** _(Optional)_: The targeted world where structures generation will be enabled, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the property, `true` to enable or `false` to disable.  <br>When missing, the command will show the current property state in the targeted world. |
+| Examples | `cm properties MyWorld enablestructures true` will enable structures generation in MyWorld.<br>`cm properties enablestructures false` will disable structures generation in command-source's world.<br>`cm properties MyWorld enablestructures` will show the current property state in MyWorld.<br>`cm properties enablestructures` will show the current property state in command-source's world. |
 
 <br>  
    
