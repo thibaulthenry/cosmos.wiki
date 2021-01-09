@@ -1,5 +1,26 @@
 ![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/f3c1a4c2b89f4540677a9cf43b0e357f/raw/c7666f1ddf44f69b184adbf13889c9115d06778d/cosmos_banner_3.svg "Cosmos Logo")
 
+## Version 1.0.1 - API 7.3.0
+
+Please welcome this minor update of Cosmos designed for Minecraft `1.12.2` and Sponge API `7.3.0`.  
+
+### Features
+
+* Enable structures commands **[Wiki](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-enable-structures)**
+
+### Bug Fixes
+
+* Some typos
+
+### Bug Report
+
+If you ever found a bug using the Cosmos plugin, feel free to report an issue on the appropriate section. 
+**[Issues](https://github.com/thibaulthenry/cosmos/issues "Report a bug on the issues dashboard")** :bug:
+
+### Support Cosmos
+
+If you enjoy using Cosmos on your Minecraft server, do not hesitate to give a star on the **[Ore page](http://ore.spongepowered.org/Kazz96/Cosmos)** and the **[Github repository](https://github.com/thibaulthenry/cosmos)**, this will help the plugin to be better referenced. 
+
 ## Version 1.0.0 - API 7.3.0
 
 Please welcome the first version of Cosmos designed for Minecraft `1.12.2` and Sponge API `7.3.0`.  
