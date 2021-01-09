@@ -470,6 +470,8 @@ ___
 ## Scoreboard objectives module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** >
 
+###### Scoreboard Objectives Add 
+
 |  | Add |
 |-|-|
 | Description | Creates a new objective on world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
@@ -478,7 +480,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where an objective will be added, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Objective Name**: The functional name of the objective. It can be at most 16 characters long.<br><br>**Criterion**: The criterion of the objective that will define its behavior.<br>See the **[full criterion list](https://minecraft.gamepedia.com/Scoreboard#Criteria "Scoreboard Criteria - Official Minecraft Wiki")** and their descriptions.<br><br>**Display Name** _(Optional)_: The display name of the objective. It can be at most 32 characters long.<br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.<br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br>When missing, the display name will correspond to the objective name without any formatting. |
 | Examples | `cm scoreboard MyWorld objectives add obj1 dummy` will create an objective named obj1 on MyWorld's scoreboard with dummy criterion.<br>`cm scoreboard objectives add deaths deaths` will create an objective named deaths on command-source's world scoreboard with deaths criterion.<br>`cm scoreboard MyWorld objectives add home_sweet_home stat.use_item.minecraft.wooden_door &bHomeland` will create an objective named home_sweet_home on MyWorld's scoreboard with statistic criterion when using wooden door, which will be displayed as ![text3](https://user-images.githubusercontent.com/25883318/98452166-21e84280-214d-11eb-9c1d-d7f65db1b24b.png).<br>`cm scoreboard objectives add life health "[{\"text\":\"Number\",\"bold\":true,\"color\":\"blue\"},{\"text\":\" of \",\"italic\":true,\"color\":\"white\"},{\"text\":\"hearts\",\"underlined\":true,\"color\":\"red\"}]"` will create an objective named life on command-source's world scoreboard with health criterion, which will be displayed as ![nbrofheart](https://user-images.githubusercontent.com/25883318/98452179-3593a900-214d-11eb-8201-c3eb9853e9f5.png). |
 
-<br>  
+###### Scoreboard Objectives List 
    
 |  | List |
 |-|-|
@@ -488,7 +490,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where existing objectives will be listed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples | `cm scoreboard MyWorld objectives list` will show a pagination of all existing objectives on MyWorld's scoreboard.<br>`cm scoreboard objectives list` will show a pagination of all existing objectives on command-source's world scoreboard. |
 
-<br>  
+###### Scoreboard Objectives Modify 
    
 |  | Modify |
 |-|-|
@@ -498,7 +500,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where objective will be modified, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Objective**: The existing objective from targeted world scoreboard that will be modified.<br><br>**Modify Command**: The type of modification that will be applied to the objective, `displayname` or `rendertype`.<br><br>**Value**: The value of the modification. <br>For rendertype, `hearts` or `integer`.<br>For displayname, simple text or formatted text. For more details, please refer to the objective add command upon above. |
 | Examples | `cm scoreboard MyWorld objectives modify life rendertype hearts` will render objective named life with hearts on MyWorld's scoreboard.<br>`cm scoreboard objectives modify deaths displayname &dWasted` will display objective named deaths as ![wasted](https://user-images.githubusercontent.com/25883318/98452635-72fa3580-2151-11eb-86e2-b82fb463236f.png) on scoreboard of command-source's world.<br>`cm scoreboard objectives modify kills displayname "[{\"text\":\"Number\",\"bold\":true,\"color\":\"blue\"},{\"text\":\" of \",\"italic\":true,\"color\":\"white\"},{\"text\":\"kills\",\"underlined\":true,\"color\":\"red\"}]"` will display objective named kills as ![nbrofheart](https://user-images.githubusercontent.com/25883318/98452179-3593a900-214d-11eb-8201-c3eb9853e9f5.png) on scoreboard of command-source's world. |
 
-<br>  
+###### Scoreboard Objectives Remove 
    
 |  | Remove |
 |-|-|
@@ -508,7 +510,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where objective will be removed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Objective**: The existing objective from targeted world scoreboard that will be deleted. |
 | Examples | `cm scoreboard MyWorld objectives remove obj1` will remove obj1 from scoreboard of MyWorld.<br>`cm scoreboard objectives remove obj2` will remove obj2 from scoreboard of command-source's world. |
 
-<br>  
+###### Scoreboard Objectives Set Display 
    
 |  | Set Display |
 |-|-|
@@ -521,6 +523,8 @@ ___
 ## Scoreboard players module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)** >
 
+###### Scoreboard Players Add 
+
 |  | Add |
 |-|-|
 | Description | Increases objective scores of one or many entities, or just a simple text value.<br>If targets have no registered scores on selected objective, the command will create new one.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
@@ -529,7 +533,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where score amount will be added, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets**: The entities or a simple text value that will have objective scores increased. It can be at most 40 characters long.<br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.  <br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.  <br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br><br>**Objective**: The existing objective from targeted world scoreboard where scores will be increased.<br><br>**Amount**: The amount that will be added to targets scores on selected objective. Must be greater than zero. |
 | Examples | `cm scoreboard players add NotEvenEntity obj1 5` will increase NotEvenEntity's score by 5 on objective obj1 from command-source's world scoreboard.<br>`cm scoreboard players add * obj2 2` will increase scores of all entries registered by 2 on objective obj2 from command-source's world scoreboard.<br>`cm scoreboard MyWorld players add @e[r=35] obj3 2` will increase scores of all entities targeted by selector `@e[r=35]` on objective obj3 from MyWorld's scoreboard.<br>`cm scoreboard players add &bSomeone obj4 3` will increase ![cyanmone](https://user-images.githubusercontent.com/25883318/98464988-a4611880-21c6-11eb-95f8-ee3f419c5161.png)'s score by 3 on objective obj4 from command-source's world scoreboard.<br>`cm scoreboard players add "{\"text\":\"Beast Player\",\"bold\":true,\"color\":\"blue\"}" obj5 666` will increase ![bluebeast](https://user-images.githubusercontent.com/25883318/98464831-c6a66680-21c5-11eb-977b-9f7eb7bcb169.png)'s score by 666 on objective obj5 from command-source's world scoreboard. |
 
-<br>  
+###### Scoreboard Players Get 
    
 |  | Get |
 |-|-|
@@ -539,7 +543,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where scores will be shown, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets**: The entities or a simple text value that will have objective scores shown. It can be at most 40 characters long.<br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.  <br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.  <br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br><br>**Objective**: The existing objective from targeted world scoreboard where scores will be shown. |
 | Examples | `cm scoreboard MyWorld players get NotEvenEntity obj1` will show NotEvenEntity's score on objective obj1 from MyWorld's scoreboard.<br>`cm scoreboard players get * obj2` will show scores of all entries registered on objective obj2 from command-source's world scoreboard.<br>`cm scoreboard players get @e[r=35] obj3` will show scores of all entities targeted by selector `@e[r=35]` on objective obj3 from MyWorld's scoreboard.<br>`cm scoreboard MyWorld players get &3Someone obj4` will show ![darkcyanmone](https://user-images.githubusercontent.com/25883318/98467655-c2cf1000-21d6-11eb-8841-2bd98f798db1.png)'s score on objective obj4 from command-source's world scoreboard.<br>`cm scoreboard players get "{\"text\":\"Beast Player\",\"bold\":true,\"color\":\"blue\"}" obj5` will show ![bluebeast](https://user-images.githubusercontent.com/25883318/98464831-c6a66680-21c5-11eb-977b-9f7eb7bcb169.png)'s score on objective obj5 from MyWorld's scoreboard. |
 
-<br>  
+###### Scoreboard Players List 
    
 |  | List |
 |-|-|
@@ -549,7 +553,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where entries or scores will be shown, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets** _(Optional)_: The entities or a simple text value that will have objective scores shown. It can be at most 40 characters long.<br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.  <br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.  <br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br>When missing, the command will show all entries names registered in targeted world scoreboard. |
 | Examples | `cm scoreboard MyWorld players list NotEvenEntity` will show scores of NotEvenEntity on every objectives from MyWorld's scoreboard.<br>`cm scoreboard players list` will show names of all entries registered from command-source's world scoreboard.<br>`cm scoreboard players list *` will show scores of all entries registered on every objectives registered from command-source's world scoreboard.<br>`cm scoreboard MyWorld players list @e[r=35]` will show scores of all entities targeted by selector `@e[r=35]` on every objectives registered from MyWorld's scoreboard.<br>`cm scoreboard players list &3Someone` will show scores of ![darkcyanmone](https://user-images.githubusercontent.com/25883318/98467655-c2cf1000-21d6-11eb-8841-2bd98f798db1.png) on every objectives registered from command-source's world scoreboard.<br>`cm scoreboard players list "{\"text\":\"Beast Player\",\"italic\":true,\"color\":\"gray\"}"` will show scores of ![graybeast](https://user-images.githubusercontent.com/25883318/98468161-79cc8b00-21d9-11eb-8016-cb86dec1f6db.png) on every objectives registered from command-source's world scoreboard. |
 
-<br> 
+###### Scoreboard Players Operation 
    
 |  | Operation |
 |-|-|
@@ -559,7 +563,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where operation will be applied, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets**: The entities or a simple text value that will be used as targets for the operation. It can be at most 40 characters long.<br>Use wildcard `*` to target every entries registered from scoreboard of targeted world. <br>Be careful! It is not possible to use wildcard for both targets and sources at the same time.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.  <br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.  <br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br><br>**Objective**: The existing objective that will be used as target objective for the operation.<br><br>**Operand**: The operation that will be applied between targets and sources.<br>  - `+=` _Addition_: Add source's score to target one.<br>  - `-=` _Subtraction_: Subtract source's score from target one.<br>  - `*=` _Multiplication_: Multiply target's and source's scores, and use the result to set the target score.<br>  - `/=` _Division_: Divide target's score by source's score, and use the result (rounded down) to set the target score.<br>  - `%=` _Modulus_: Divide target's score by source's score, and use the remainder to set the target score.<br>  - `=` _Assign_: Set target's score to source one.<br>  - `<` _Min_: Set target's score to source's score only if source has the lesser score.<br>  - `>` _Max_: Set target's score to source's score only if source has the greater score.<br>  - `><` _Swaps_: Swaps target's and source's scores. This is the only operation modifying source's score.<br><br>**Sources**: The entities or a simple text value that will be used as sources for the operation.<br>Use any inputs as described for the targets argument.<br><br>**Source Objective**: The existing objective that will be used as source objective for the operation. |
 | Examples | `cm scoreboard MyWorld players operation NotEvenEntity obj += Someone sourceObj` will add score of Someone on sourceObj to score of NotEvenEntity on obj from MyWorld's scoreboard.<br>`cm scoreboard players operation * obj *= &9Someone sourceObj` will multiply scores of all entries registered on obj with score of ![bluesomeone](https://user-images.githubusercontent.com/25883318/98444819-36f4af80-2114-11eb-9774-91cee533adb8.png) on sourceObj from command-source's world scoreboard.<br>`cm scoreboard players operation @e[r=35] obj = Player1 sourceObj` will assign score of Player1 on sourceObj to scores of all entities targeted by the selector `@e[r=35]` on obj from command-source's world scoreboard. <br>`cm scoreboard MyWorld players operation "{\"text\":\"Beast Player\",\"bold\":true,\"color\":\"light_purple\"}" obj >< &eSun sourceObj` will swap score of ![pinkbeast](https://user-images.githubusercontent.com/25883318/98471954-fb2f1800-21ef-11eb-9128-13d9e43560fe.png) on obj with score of ![sun](https://user-images.githubusercontent.com/25883318/98471957-ff5b3580-21ef-11eb-8b45-dea8323ac7e5.png) on sourceObj from MyWorld's scoreboard. |
 
-<br>  
+###### Scoreboard Players Random 
    
 |  | Random |
 |-|-|
@@ -569,7 +573,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where scores will be randomly changed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets**: The entities or a simple text value that will have objective scores randomly changed. It can be at most 40 characters long.<br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.  <br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.  <br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br><br>**Objective**: The existing objective from targeted world scoreboard where scores will be randomly changed.<br><br>**Min**: The minimum value of the random range (inclusive). Must be between -2,147,483,648 and 2,147,483,647 (inclusive).<br>Must be lower or equal than the maximum value.<br>Use wildcard `*` to set negative integer limit (-2,147,483,648) as minimum value.<br><br>**Max**: The maximum value of the random range (inclusive). Must be between -2,147,483,648 and 2,147,483,647 (inclusive).<br>Must be greater or equal than the minimum value.<br>Use wildcard `*` to set positive integer limit (2,147,483,647) as maximum value. |
 | Examples | `cm scoreboard MyWorld players random NotEvenEntity obj1 0 10` will set random value between 0 and 10 to NotEvenEntity on objective obj1 from MyWorld's scoreboard.<br>`cm scoreboard players random * obj2 -15 -5` will set random value between -15 and -5 to all entries registered on objective obj2 from command-source's world scoreboard.<br>`cm scoreboard players random @e[r=35] obj3 -5 20` will set random value between -5 and 20 to all entities targeted by selector `@e[r=35]` on objective obj3 from command-source's world scoreboard.<br>`cm scoreboard MyWorld players random &cSomeone obj4 100 *` will set random value between 100 and 2,147,483,647 to ![redsomone](https://user-images.githubusercontent.com/25883318/98469499-58bb6880-21e0-11eb-8b53-edfa458e6284.png) on objective obj4 from MyWorld's scoreboard. <br>`cm scoreboard players random "{\"text\":\"Beast Player\",\"strikethrough\":true,\"color\":\"yellow\"}" obj5 * 20` will set random value between -2,147,483,648 and 20 to ![yellowbest](https://user-images.githubusercontent.com/25883318/98469497-56590e80-21e0-11eb-9829-93f2d3c55e92.png) on objective obj5 from command-source's world scoreboard. |
 
-<br>  
+###### Scoreboard Players Remove 
    
 |  | Remove |
 |-|-|
@@ -579,7 +583,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where score amount will be removed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets**: The entities or a simple text value that will have objective scores decreased. It can be at most 40 characters long. <br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.  <br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.  <br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br><br>**Objective**: The existing objective from targeted world scoreboard where scores will be decreased.<br><br>**Amount**: The amount that will be removed to targets scores on selected objective. Must be greater than zero. |
 | Examples | `cm scoreboard players remove NotEvenEntity obj1 5` will decrease NotEvenEntity's score by 5 on objective obj1 from command-source's world scoreboard.<br>`cm scoreboard players remove * obj2 2` will decrease scores of all entries registered by 2 on objective obj2 from command-source's world scoreboard<br>`cm scoreboard MyWorld players remove @e[r=35] obj3 2` will decrease scores of all entities targeted by selector `@e[r=35]` on objective obj3 from MyWorld's scoreboard.<br>`cm scoreboard players remove &bSomeone obj4 3` will decrease ![cyanmone](https://user-images.githubusercontent.com/25883318/98464988-a4611880-21c6-11eb-95f8-ee3f419c5161.png)'s score by 3 on objective obj4 from command-source's world scoreboard<br>`cm scoreboard players remove "{\"text\":\"Beast Player\",\"bold\":true,\"color\":\"blue\"}" obj5 666` will decrease ![bluebeast](https://user-images.githubusercontent.com/25883318/98464831-c6a66680-21c5-11eb-977b-9f7eb7bcb169.png)'s score by 666 on objective obj5 from command-source's world scoreboard |
 
-<br>  
+###### Scoreboard Players Reset 
    
 |  | Reset |
 |-|-|
@@ -589,7 +593,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where scores will be deleted, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets**: The entities or a simple text value that will have objective scores deleted. It can be at most 40 characters long.<br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.  <br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.  <br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br><br>**Objective** _(Optional)_: The existing objective from targeted world scoreboard where scores will be deleted.<br>When missing, the command will delete targets scores on all registered objectives. |
 | Examples | `cm scoreboard MyWorld players reset NotEvenEntity obj1` will delete NotEvenEntity's score on objective obj1 from MyWorld's scoreboard.<br>`cm scoreboard players reset *` will delete scores of all entries registered on all registered objectives from command-source's world scoreboard.<br>`cm scoreboard MyWorld players reset @e[r=35] obj3` will delete scores of all entities targeted by selector `@e[r=35]` on objective obj3 from MyWorld's scoreboard.<br>`cm scoreboard players reset &bSomeone obj4` will delete ![cyanmone](https://user-images.githubusercontent.com/25883318/98464988-a4611880-21c6-11eb-95f8-ee3f419c5161.png)'s score on objective obj4 from command-source's world scoreboard.<br>`cm scoreboard MyWorld players reset "{\"text\":\"Beast Player\",\"bold\":true,\"color\":\"blue\"}" obj5` will delete ![bluebeast](https://user-images.githubusercontent.com/25883318/98464831-c6a66680-21c5-11eb-977b-9f7eb7bcb169.png)'s score on objective obj5 from MyWorld's scoreboard. |
 
-<br>  
+###### Scoreboard Players Set 
    
 |  | Set |
 |-|-|
@@ -599,7 +603,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where scores will be changed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets**: The entities or a simple text value that will have objective scores changed. It can be at most 40 characters long.<br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.  <br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.  <br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br><br>**Objective**: The existing objective from targeted world scoreboard where scores will be changed.<br><br>**Score**: The new score values on selected objective. Must be between -2,147,483,648 and 2,147,483,647 (inclusive). |
 | Examples | `cm scoreboard MyWorld players set NotEvenEntity obj1 5` will set NotEvenEntity's score to 5 on objective obj1 from MyWorld's scoreboard.<br>`cm scoreboard players set * obj2 -18` will set scores of all entries registered to -18 on objective obj2 from command-source's world scoreboard.<br>`cm scoreboard players set @e[r=35] obj3 47` will set scores of all entities targeted by selector `@e[r=35]` to 47 on objective obj3 from command-source's world scoreboard.<br>`cm scoreboard MyWorld players set &bSomeone obj4 0` will set ![cyanmone](https://user-images.githubusercontent.com/25883318/98464988-a4611880-21c6-11eb-95f8-ee3f419c5161.png)'s score to 0 on objective obj4 from MyWorld's scoreboard.<br>`cm scoreboard players set "{\"text\":\"Beast Player\",\"bold\":true,\"color\":\"blue\"}" obj5 9999` will set ![bluebeast](https://user-images.githubusercontent.com/25883318/98464831-c6a66680-21c5-11eb-977b-9f7eb7bcb169.png)'s score to 9999 on objective obj5 from command-source's world scoreboard. |
 
-<br>  
+###### Scoreboard Players Test 
    
 |  | Test |
 |-|-|
@@ -611,6 +615,9 @@ ___
 ___
 ## Scoreboard teams module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-players-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** >
+
+###### Scoreboard Teams Add 
+
 |  | Add |
 |-|-|
 | Description | Creates a new team on world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
@@ -619,7 +626,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where a team will be added, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team Name**: The functional name of the team. It can be at most 16 characters long. <br><br>**Display Name** _(Optional)_: The display name of the team. It can be at most 32 characters long.<br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.<br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br>When missing, the display name will correspond to the team name without any formatting. |
 | Examples | `cm scoreboard MyWorld teams add team1 TeamOne` will create a team named team1 on MyWorld's scoreboard displayed as TeamOne.<br>`cm scoreboard teams add team2` will create a team named team2 on command-source's world scoreboard. <br>`cm scoreboard MyWorld teams add team3 &bDreamers` will create a team named team3 on MyWorld's scoreboard displayed as ![text3](https://user-images.githubusercontent.com/25883318/98443336-e3319880-210a-11eb-84e0-0784cfc9c280.png). <br>`cm scoreboard teams add team4 "[{\"text\":\"The\",\"bold\":true,\"color\":\"blue\"},{\"text\":\" French \",\"italic\":true,\"color\":\"white\"},{\"text\":\"Guys\",\"underlined\":true,\"color\":\"red\"}]"` will create a team named team4 on command-source's world scoreboard displayed as ![team4](https://user-images.githubusercontent.com/25883318/98443260-86ce7900-210a-11eb-8098-bc65bcdecf49.png). |
 
-<br>  
+###### Scoreboard Teams Empty 
    
 |  | Empty |
 |-|-|
@@ -629,7 +636,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where all members of a team will be removed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team**: The existing team from targeted world scoreboard whose all members will be removed. |
 | Examples | `cm scoreboard MyWorld teams empty team1` will remove all entries registered in team1 from scoreboard of MyWorld.<br>`cm scoreboard teams empty team2` will remove all entries registered in team2 from scoreboard of command-source's world. |
 
-<br>  
+###### Scoreboard Teams Join 
    
 |  | Join |
 |-|-|
@@ -639,7 +646,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where targets will be enrolled, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team**: The existing team on targeted world scoreboard where targets will be enrolled.<br><br>**Targets** _(Optional)_: The entities or a simple text value that will be enrolled. It can be at most 40 characters long.<br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.<br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.<br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br>When missing, the target will correspond the command-source or command will fail if the source is not locatable. |
 | Examples | `cm scoreboard MyWorld teams join team1 NotEvenEntity` will enroll NotEvenEntity in team1 from scoreboard of MyWorld.<br>`cm scoreboard teams join team2 *` will enroll in team2 all entries registered from scoreboard of command-source's world. <br>`cm scoreboard teams join team3 @e[r=35]` will enroll all entities targeted by selector `@e[r=35]` in team3 from scoreboard of command-source's world. <br>`cm scoreboard MyWorld teams join team4 &9Someone` will enroll ![bluesomeone](https://user-images.githubusercontent.com/25883318/98444819-36f4af80-2114-11eb-9774-91cee533adb8.png) in team4 from scoreboard of MyWorld.<br>`cm scoreboard teams join team5 "{\"text\":\"Beast Player\",\"bold\":true,\"color\":\"yellow\"}"` will enroll ![beastplayer](https://user-images.githubusercontent.com/25883318/98444800-001e9980-2114-11eb-8987-1ade2dc60334.png) in team5 from scoreboard of command-source's world. |
 
-<br>  
+###### Scoreboard Teams Leave 
    
 |  | Leave |
 |-|-|
@@ -649,7 +656,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where targets will be withdrawn, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Targets** _(Optional)_: The entities or a simple text value that will be withdrawn. It can be at most 40 characters long.<br>Use wildcard `*` to target every entries registered from scoreboard of targeted world.<br>Use any **[selector](https://minecraft.gamepedia.com/Commands#Target_selectors "Target selectors - Official Minecraft Wiki")** starting with `@` to target entities.<br>Use **[Formatting Codes](https://minecraft.gamepedia.com/Formatting_codes "Formatting Codes - Official Minecraft Wiki")** with `&` or `§` characters to customize colors and styles.<br>Use **[Raw JSON text format](https://minecraft.gamepedia.com/Raw_JSON_text_format "Raw JSON text format - Official Minecraft Wiki")** to customize colors, styles and more.<br>When missing, the target will correspond the command-source or command will fail if the source is not locatable. |
 | Examples | `cm scoreboard MyWorld teams leave NotEvenEntity` will withdraw NotEvenEntity from his team from scoreboard of MyWorld.<br>`cm scoreboard teams leave *` will withdraw from their teams all entries registered from scoreboard of command-source's world. <br>`cm scoreboard teams leave @e[r=35]` will withdraw from their teams all entities targeted by selector `@e[r=35]` from scoreboard of command-source's world. <br>`cm scoreboard MyWorld teams leave &9Someone` will withdraw ![bluesomeone](https://user-images.githubusercontent.com/25883318/98444819-36f4af80-2114-11eb-9774-91cee533adb8.png) from his team from scoreboard of MyWorld.<br>`cm scoreboard teams leave "{\"text\":\"Beast Player\",\"bold\":true,\"color\":\"yellow\"}"` will withdraw ![beastplayer](https://user-images.githubusercontent.com/25883318/98444800-001e9980-2114-11eb-8987-1ade2dc60334.png) from his team from scoreboard of command-source's world. |
 
-<br>  
+###### Scoreboard Teams List 
    
 |  | List |
 |-|-|
@@ -659,7 +666,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where list of teams will be shown, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team** _(Optional)_: The existing team from targeted world scoreboard whose members will be listed.<br>When missing, the command will list every existing teams from targeted world scoreboard. |
 | Examples | `cm scoreboard MyWorld teams list` will show all the teams registered from scoreboard of MyWorld.<br>`cm scoreboard teams list team1` will show all the entries registered in team1 from scoreboard of command-source's world. |
 
-<br>  
+###### Scoreboard Teams Option 
    
 |  | Option |
 |-|-|
@@ -669,7 +676,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where team option will be modified, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Team**: The existing team from targeted world scoreboard where option will be modified.<br><br>**Team Option**: The option that will be modified, `collisionRule`, `friendlyfire`, `seeFriendlyInvisibles`, _and more_.<br>See the **[full option list](https://minecraft.gamepedia.com/Commands/team#Arguments "Team options - Official Minecraft Wiki")** and their corresponding values.<br><br>**Value**: The value of the modified team option. |
 | Examples | `cm scoreboard MyWorld teams option team1 deathMessageVisibility hideForOwnTeam` will hide death messages between members of team1 from scoreboard of MyWorld.<br>`cm scoreboard teams option team2 friendlyFire false` will disable friendlyFire between members of team2 from scoreboard of command-source's world.<br>`cm scoreboard teams option team3 color aqua` will set aqua color for team3 from scoreboard of command-source's world. |
 
-<br>  
+###### Scoreboard Teams Remove 
    
 |  | Remove |
 |-|-|
@@ -682,6 +689,8 @@ ___
 ## Time module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-teams-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#weather-module)** >
 
+###### Time Calendar 
+
 |  | Calendar |
 |-|-|
 | Description | Shows the current time and day number of a world. |
@@ -690,7 +699,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where current time and day number will be shown, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples | `cm time MyWorld calendar` will show current time and day number on MyWorld.<br>`cm time calendar` will show current time and day number on command-source's world. |
 
-<br>  
+###### Time Dawn 
    
 |  | Dawn |
 |-|-|
@@ -700,7 +709,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where world time will be set to dawn, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples | `cm time MyWorld dawn` will set world time to the closest occurrence of dawn on MyWorld.<br>`cm time dawn` will set world time to the closest occurrence of dawn on command-source's world. |
 
-<br>  
+###### Time Dusk 
    
 |  | Dusk |
 |-|-|
@@ -710,7 +719,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where world time will be set to dusk, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples | `cm time MyWorld dusk` will set world time to the closest occurrence of dusk on MyWorld.<br>`cm time dusk` will set world time to the closest occurrence of dusk on command-source's world. |
 
-<br>  
+###### Time Ignore Players Sleeping
    
 |  | Ignore Players Sleeping |
 |-|-|
@@ -720,7 +729,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where players will or won't be able to skip night by sleeping, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the feature, `true` to activate or `false` to disable.  <br>When missing, the command will show the current feature state on the server.  <br><br>**Save Config Flag** _(Optional)_: Using this flag, the state of the feature will be saved in Cosmos configuration file. Thus, the feature will keep the same state on server restart.  <br>When missing, the command will not modify Cosmos configuration file. |
 | Examples | `cm time MyWorld ignoreplayerssleeping true` will prevent players to skip night by sleeping on MyWorld.<br>`cm time ignoreplayerssleeping` will show the current feature state on command-source's world.<br>`cm time ignoreplayerssleeping no --save-config` will allow players to skip night by sleeping on command-source's world and this state will be saved in Cosmos configuration file.<br>`cm time MyWorld ignoreplayerssleeping --save-config` will show the current feature state on MyWorld and this state will be saved in Cosmos configuration file. |
 
-<br>  
+###### Time Midday 
    
 |  | Midday |
 |-|-|
@@ -730,7 +739,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where world time will be set to midday, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples | `cm time MyWorld midday` will set world time to the closest occurrence of midday on MyWorld.<br>`cm time midday` will set world time to the closest occurrence of midday on command-source's world. |
 
-<br>  
+###### Time Midnight 
    
 |  | Midnight |
 |-|-|
@@ -740,9 +749,9 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where world time will be set to midnight, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples | `cm time MyWorld midnight` will set world time to the closest occurrence of midnight on MyWorld.<br>`cm time midnight` will set world time to the closest occurrence of midnight on command-source's world. |
 
-<br>  
+###### Time Real Time 
    
-|  | Real time |
+|  | Real Time |
 |-|-|
 | Description | Toggles the synchronisation between Minecraft world time and server real time, or shows the current state of the feature.<br>Note that you must specify the `save-config` flag to keep the state of this feature on server restart.<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about this feature. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.realtime` |
@@ -750,7 +759,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where time will be synchronized with server time, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the feature, `true` to activate or `false` to disable.  <br>When missing, the command will show the current feature state on the server.  <br><br>**Save Config Flag** _(Optional)_: Using this flag, the state of the feature will be saved in Cosmos configuration file. Thus, the feature will keep the same state on server restart.  <br>When missing, the command will not modify Cosmos configuration file. |
 | Examples | `cm time MyWorld realtime true` will synchronise time on MyWorld with server time.<br>`cm time realtime` will show the current feature state on command-source's world.<br>`cm time realtime no --save-config` will disable time synchronisation with server on command-source's world and this state will be saved in Cosmos configuration file.<br>`cm time MyWorld realtime --save-config` will show the current feature state on MyWorld and this state will be saved in Cosmos configuration file. |
 
-<br>  
+###### Time Set 
    
 |  | Set |
 |-|-|
@@ -760,7 +769,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where world time will be changed, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**World Time**: The amount of ticks representing world time. Must be greater or equal than zero. |
 | Examples | `cm time MyWorld set 0` will set world time of MyWorld to 0 (Dawn on Day n°0).<br>`cm time set 138000` will set world time of command-source's world to 138000 (Midnight on Day n°6). |
 
-<br>  
+###### Time Tomorrow 
    
 |  | Tomorrow |
 |-|-|
@@ -773,6 +782,8 @@ ___
 ## Weather module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | Next >
 
+###### Weather Forecast 
+
 |  | Forecast |
 |-|-|
 | Description | Shows the weather forecast on a world. Sunny ? Rainy ? Stormy ? How long ? |
@@ -781,7 +792,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where weather forecast will be shown, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples | `cm weather MyWorld forecast` will show the weather forecast on MyWorld.<br>`cm weather forecast` will show the weather forecast on command-source's world. |
 
-<br>  
+###### Weather Rain 
    
 |  | Rain |
 |-|-|
@@ -791,7 +802,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where rainy weather will be set, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Duration Seconds** _(Optional)_: The duration in seconds of the rainy weather.<br>When missing, the rainy weather will last till the next weather toggle.  |
 | Examples | `cm weather MyWorld rain 150` will apply rainy weather on MyWorld for 150 seconds.<br>`cm weather rain` will apply rainy weather on command-source's world till the next weather toggle. |
 
-<br>  
+###### Weather Sun 
    
 |  | Sun |
 |-|-|
@@ -801,7 +812,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where sunny weather will be set, which can either be loaded, unloaded or disabled.<br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Duration Seconds** _(Optional)_: The duration in seconds of the sunny weather.<br>When missing, the sunny weather will last till the next weather toggle.  |
 | Examples | `cm weather MyWorld sun 300` will apply sunny weather on MyWorld for 300 seconds.<br>`cm weather sun` will apply sunny weather on command-source's world till the next weather toggle. |
 
-<br>  
+###### Weather Thunder 
    
 |  | Thunder |
 |-|-|
