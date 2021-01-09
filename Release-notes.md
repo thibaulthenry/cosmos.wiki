@@ -21,6 +21,8 @@ If you ever found a bug using the Cosmos plugin, feel free to report an issue on
 
 If you enjoy using Cosmos on your Minecraft server, do not hesitate to give a star on the **[Ore page](http://ore.spongepowered.org/Kazz96/Cosmos)** and the **[Github repository](https://github.com/thibaulthenry/cosmos)**, this will help the plugin to be better referenced. 
 
+***
+
 ## Version 1.0.0 - API 7.3.0
 
 Please welcome the first version of Cosmos designed for Minecraft `1.12.2` and Sponge API `7.3.0`.  
@@ -122,5 +124,3 @@ See more details in the **[scoreboard module section in the Wiki ](https://githu
 * Tab lists
 
 More information about **[per-world features](https://github.com/thibaulthenry/cosmos/wiki/Configuration)**
-
-***
