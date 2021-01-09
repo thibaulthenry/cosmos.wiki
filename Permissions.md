@@ -1,4 +1,6 @@
 ![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/f3c1a4c2b89f4540677a9cf43b0e357f/raw/c7666f1ddf44f69b184adbf13889c9115d06778d/cosmos_banner_3.svg "Cosmos Logo")
+<br><br>
+_Last update: January 9, 2021_
 
 ## What are permissions ?
 
@@ -118,6 +120,7 @@ The following table contains all the permissions available in Cosmos
 | border | cosmos.commands.border.warningtime | Allow warningtime command usage |
 | properties | cosmos.commands.properties.allowcommandblocks | Allow allowcommandblocks command usage |
 | properties | cosmos.commands.properties.difficulty | Allow difficulty command usage |
+| properties | cosmos.commands.properties.enablestructures | Allow enablestructures command usage |
 | properties | cosmos.commands.properties.gamemode | Allow gamemode command usage |
 | properties | cosmos.commands.properties.generatespawnonload | Allow generatespawnonload command usage |
 | properties | cosmos.commands.properties.generatortype | Allow generatortype command usage |
