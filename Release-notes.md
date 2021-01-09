@@ -8,7 +8,7 @@ Please welcome this minor update of Cosmos designed for Minecraft `1.12.2` and S
 
 ### Features
 
-* Enable structures commands **[[Help]](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-enable-structures "Command description on wiki")**
+* Enable structures command **[[Help]](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-enable-structures "Command description on wiki")**
 
 ### Bug Fixes
 
