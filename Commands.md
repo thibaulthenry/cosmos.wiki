@@ -8,6 +8,8 @@ _Last update: January 9, 2021_
 ## Backup module
 < Back | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)** >
 
+###### Backup Delete
+
 |  | Delete |
 |-|-|
 | Description | Deletes an existing backup.  <br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
@@ -16,7 +18,7 @@ _Last update: January 9, 2021_
 | Arguments | **World Backup**: The backup that will be deleted. |
 | Examples | `cm backup delete MyWorldBackup` will delete MyWorldBackup. |
 
-<br>  
+###### Backup List
 
 |  | List |
 |-|-|
@@ -25,8 +27,8 @@ _Last update: January 9, 2021_
 | Usage | `cm backup list [<world>]` |
 | Arguments | **World** _(Optional)_: The targeted world that will filter the list, which must have at least one backup.<br>When missing, the command will show all existing backups. |
 | Examples | `cm backup list` will show the list of all existing backups.<br>`cm backup list SavedWorld` will show the list of all existing backups for SavedWorld. |
-
-<br>  
+ 
+###### Backup Reset
 
 |  | Reset |
 |-|-|
@@ -36,7 +38,7 @@ _Last update: January 9, 2021_
 | Arguments | **World Backup**: The backup that will be reset for the linked world. |
 | Examples | `cm backup reset MyWorldBackup` will reset MyWorldBackup which means it will be unloaded, restored from its last backup, and then loaded again. |
 
-<br>  
+###### Backup Restore 
    
 |  | Restore |
 |-|-|
@@ -46,7 +48,7 @@ _Last update: January 9, 2021_
 | Arguments | **World Backup**: The backup that will be restored for the linked world. |
 | Examples | `cm backup restore MyWorldBackup` will restore MyWorldBackup. |
 
-<br>
+###### Backup Save 
 
 |  | Save |
 |-|-|
@@ -56,7 +58,7 @@ _Last update: January 9, 2021_
 | Arguments | **Unloaded World or Disabled World**: The targeted world that will be saved as backup, which must either be unloaded or disabled. |
 | Examples | `cm backup save MyWorld` will save a backup of MyWorld. |
 
-<br>  
+###### Backup Tag 
   
 |  | Tag |
 |-|-|
@@ -69,6 +71,8 @@ _Last update: January 9, 2021_
 ## Border module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#backup-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** >
 
+###### Border Center
+
 |                      | Center                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Centers world border or show its current center position.                                                                                                                                                                                                                                                                                                                                                                                  |
@@ -77,7 +81,7 @@ _Last update: January 9, 2021_
 | Arguments            | **Loaded World** _(Optional)_: The targeted world where the border will be centered, which must be loaded.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**X & Z** _(Optional)_: The position where the border will be centered.<br>Use `#me` to provide your position or `#target` to provide the position of the block you're looking at.<br>Use `~` to provide coordinates relative to the command-source.<br>When missing the command will show the current border position in the targeted world. |
 | Examples             | `cm border MyWorld center 0 0` will center the border of MyWorld at `<x: 0, z: 0>`.<br>`cm border center 0 0` will center the border of command-source's world at `<x: 0, z: 0>`.<br>`cm border MyWorld center` will show the current border center position of MyWorld.<br>`cm border center` will show the current border center position of command-source's world.                                                                                                  |
 
-<br>  
+###### Border Damage Amount
                                                                                                                                                                                                                                                                                                                                                                                                                     
 |                      | Damage Amount                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -87,7 +91,7 @@ _Last update: January 9, 2021_
 | Arguments            | **Loaded World** _(Optional)_: The targeted world where the border damage amount will be changed, which must be loaded. <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Amount** _(Optional)_: The damage amount per second per block.  <br>When missing the command will show the current border damage amount in the targeted world. |
 | Examples             | `cm border MyWorld damageamount 0.5` will set the border damage amount of MyWorld to 0.5.<br>`cm border damageamount 1.5` will set the command-source's world border damage amount to 1.5.<br>`cm border MyWorld damageamount` will show the current border damage amount of MyWorld.<br>`cm border damageamount` will show the current border damage amount of command-source's world.                                                                         |
 
-<br>  
+###### Border Damage Threshold
      
 |                      | Damage Threshold                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -97,7 +101,7 @@ _Last update: January 9, 2021_
 | Arguments            | **Loaded World** _(Optional)_: The targeted world where the border damage threshold will be changed, which must be loaded. <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Distance** _(Optional)_: The distance in blocks before players take damage.<br>When missing the command will show the current border damage threshold in the targeted world. |
 | Examples             | `cm border MyWorld damagethreshold 5` will set the border damage threshold of MyWorld to 5.<br>`cm border damagethreshold 3.5` will set the command-source's world border damage threshold to 3.5.<br>`cm border MyWorld damagethreshold` will show the current border damage threshold of MyWorld.<br>`cm border damagethreshold` will show the current border damage threshold of command-source's world.                                                                      |
 
-<br>  
+###### Border Information
      
 |                      | Information                                                                                                                                                                                                                                                           |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -107,7 +111,7 @@ _Last update: January 9, 2021_
 | Arguments            | **Loaded World** _(Optional)_: The targeted world to show border information about, which must be loaded. <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples             | `cm border MyWorld information` will show information about MyWorld's border.<br>`cm border info` will show information about command-source's world border.                                                                                                            |
 
-<br>  
+###### Border Operate
      
 |                      | Operate                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -117,7 +121,7 @@ _Last update: January 9, 2021_
 | Arguments            | **Loaded World** _(Optional)_: The targeted world where the border will be operated, which must be loaded.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Operand**: The operation to apply on the targeted world border.  <br>Can be addition _(+=)_, substraction _(-=), multiplication _(*=)_ or division _(/=)_.<br><br>**Value**: The value of the operation. Can be negative.<br><br>**Duration milliseconds** _(Optional)_: The position where the border will be centered.  <br>When missing the operation result will be applied instantly. Otherwise, the border will move smoothly to its end diameter. |
 | Examples             | `cm border MyWorld operate += 100 3000` will add 100 blocks to the diameter of MyWorld's border in 3 seconds.<br>`cm border operate -= 50` will substract 50 blocks to the diameter of command-source's world border instantly.<br>`cm border MyWorld operate *= 2` will double the diameter of MyWorld's border instantly.<br>`cm border operate /= 4 15000` will divide the diameter of command-source's world border by 4 in 15 seconds.                                                                                                                                                                                                                                                                                                   |
 
-<br>  
+###### Border Remove
      
 |                      | Remove                                                                                                                                                                                                                                                                 |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -127,7 +131,7 @@ _Last update: January 9, 2021_
 | Arguments            | **Loaded World** _(Optional)_: The targeted world where the border will be removed, which must be loaded.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable. |
 | Examples             | `cm border MyWorld remove` will remove world border on MyWorld.<br>`cm border remove` will remove world border on command-source's world.                                                                                                                                |
 
-<br>  
+###### Border Size
      
 |                      | Size                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -137,7 +141,7 @@ _Last update: January 9, 2021_
 | Arguments            | **Loaded World** _(Optional)_: The targeted world where the border diameter will be changed, which must be loaded.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Diameter** _(Optional)_: The diameter size in blocks.  <br>When missing, the command will show the current border diameter size in the targeted world.  |
 | Examples             | `cm border MyWorld size 500` will set the border diameter of MyWorld to 500 blocks.<br>`cm border size 300` will set the border diameter of command-source's world to 300 blocks.<br>`cm border MyWorld size` will show the current border diameter size of MyWorld.<br>`cm border size` will show the current border diameter size of command-source's world.                                                                          |
 
-<br>  
+###### Border Transpose
      
 |                      | Transpose                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -147,7 +151,7 @@ _Last update: January 9, 2021_
 | Arguments            | **Loaded World** _(Optional)_: The targeted world where the border will be transposed, which must be loaded.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Duration Milliseconds**: The amount of time during which world border will move uniformly.<br><br>**End Diameter**: The diameter of the world border after the transposition.<br><br>**Start Diameter** _(Optional)_: The diameter of the world border before the transposition starts.<br>When missing, the start diameter will correspond to the current world border diameter size. |
 | Examples             | `cm border MyWorld transpose 8000 0 500` will move the border diameter of MyWorld from 500 to 0 blocks in 8 seconds.<br>`cm border MyWorld transpose 20000 1000` will move the border diameter of MyWorld from its current size to 1000 blocks in 20 seconds.<br>`cm border transpose 200000 100 1000` will move the border diameter of command-source's world from 1000 to 100 blocks in 3 minutes and 20 seconds.<br>`cm border transpose 3000 500` will move the border diameter of command-source's world from its current size to 500 blocks in 3 seconds.                                                                                                    |
 
-<br>  
+###### Border Warning Distance
      
 |                      | Warning Distance                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -157,7 +161,7 @@ _Last update: January 9, 2021_
 | Arguments            | **Loaded World** _(Optional)_: The targeted world where the border warning distance will be changed, which must be loaded.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Distance**: The amount of blocks before the screen starts to be tinted red. Can be floating. <br>When missing, the command will show the current border warning distance in the targeted world. |
 | Examples             | `cm border MyWorld warningdistance 5` will set border warning distance in MyWorld to 5 blocks.<br>`cm border warningdistance 15` will set border warning distance in command-source's world to 15 blocks.<br>`cm border MyWorld warningdistance` will show the current border warning distance in MyWorld.<br>`cm border warningdistance` will show the current border warning distance in command-source's world.                                                                                            |
 
-<br>  
+###### Border Warning Time
      
 |                      | Warning Time                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -170,6 +174,8 @@ ___
 ## Properties module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** >
 
+###### Properties Allow Commands Blocks
+
 |                      | Allow Commands Blocks                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Activates or disables commands blocks or show the current property state.  <br>Note that you must use Cosmos per-world feature to manage it on specific world.  <br>Otherwise the activation will be governed by `server.properties` file on the whole server.                                                                                                                                                                                                                        |
@@ -178,7 +184,7 @@ ___
 | Arguments            | **World** _(Optional)_: The targeted world where commands blocks will be allowed, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the property, `true` to activate or `false` to disable.  <br>When missing, the command will show the current property state in the targeted world.  |
 | Examples             | `cm properties MyWorld allowcommandblocks true` will activate command blocks in MyWorld.<br>`cm properties allowcommandblocks false` will disable command blocks in command-source's world.<br>`cm properties MyWorld allowcommandblocks` will show the current property state in MyWorld.<br>`cm properties allowcommandblocks` will show the current property state in command-source's world.                                                                                      |
 
-<br>  
+###### Properties Difficulty
    
 |                      | Difficulty                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -188,7 +194,7 @@ ___
 | Arguments            | **World** _(Optional)_: The targeted world where difficulty will be changed, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Level** _(Optional)_: The difficulty level, `peaceful`, `easy`, `normal` or `hard`.  <br>When missing, the command will show the current difficulty level in the targeted world.  |
 | Examples             | `cm properties MyWorld difficulty hard` will set difficulty level to hard in MyWorld.<br>`cm properties difficulty peaceful` will set difficulty level to peaceful in command-source's world.<br>`cm properties MyWorld difficulty` will show the current difficulty level in MyWorld.<br>`cm properties difficulty` will show the current difficulty level in command-source's world.                                                                                          |
 
-<br>  
+###### Properties Enable Structures
  
 |  | Enable Structures |
 |-|-|
@@ -198,7 +204,7 @@ ___
 | Arguments | **World** _(Optional)_: The targeted world where structures generation will be enabled, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the property, `true` to enable or `false` to disable.  <br>When missing, the command will show the current property state in the targeted world. |
 | Examples | `cm properties MyWorld enablestructures true` will enable structures generation in MyWorld.<br>`cm properties enablestructures false` will disable structures generation in command-source's world.<br>`cm properties MyWorld enablestructures` will show the current property state in MyWorld.<br>`cm properties enablestructures` will show the current property state in command-source's world. |
 
-<br>  
+###### Properties Game Mode
    
 |                      | Game Mode                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -208,7 +214,7 @@ ___
 | Arguments            | **World** _(Optional)_: The targeted world where game mode will be changed, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Value** _(Optional)_: The game mode, `adventure`, `creative`, `survival`, `spectator` or `not_set` _(defined by `server.properties` file)_.  <br>When missing, the command will show the current game mode in the targeted world.  |
 | Examples             | `cm properties MyWorld gamemode adventure` will set game mode to adventure in MyWorld.<br>`cm properties gamemode spectator` will set game mode to spectator in command-source's world.<br>`cm properties MyWorld gamemode` will show the current game mode in MyWorld.<br>`cm properties gamemode` will show the current game mode in command-source's world.                                                                                                                                                                  |
 
-<br>  
+###### Properties Generate Spawn On Load
    
 |                      | Generate Spawn On Load                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -218,7 +224,7 @@ ___
 | Arguments            | **World** _(Optional)_: The targeted world where spawn chunks will be generated on load, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the property, `true`, to activate or `false` to disable.  <br>When missing, the command will show the current property state in the targeted world.  |
 | Examples             | `cm properties MyWorld generatespawnonload true` will activate spawn generation on load in MyWorld.<br>`cm properties generatespawnonload false` will disable spawn generation on load in command-source's world.<br>`cm properties MyWorld generatespawnonload` will show the current property state in MyWorld.<br>`cm properties generatespawnonload ` will show the current property state in command-source's world.                                                                     |
 
-<br>  
+###### Properties Generator Type
    
 |                      | Generator Type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 |----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -228,7 +234,7 @@ ___
 | Arguments            | **World** _(Optional)_: The targeted world where generator type will be changed, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Value** _(Optional)_: The generator type value, `flat`, `amplified`, `large_biomes`, `default` _and more_.  <br>When missing, the command will show the current generator type in the targeted world.  |
 | Examples             | `cm properties MyWorld generatortype amplified` will set generator type to amplified in MyWorld.<br>`cm properties generatortype flat` will set generator type to flat in command-source's world.<br>`cm properties MyWorld generatortype` will show the current generator type in MyWorld.<br>`cm properties generatortype` will show the current generator type in command-source's world.                                                                                                             |
 
-<br>  
+###### Properties Hardcore
    
 |                      | Hardcore                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -238,7 +244,7 @@ ___
 | Arguments            | **World** _(Optional)_: The targeted world where hardcore mode will be activated, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the property, `true` to activate or `false` to disable.  <br>When missing, the command will show the current property state in the targeted world.  |
 | Examples             | `cm properties MyWorld hardcore true` will activate hardcore mode in MyWorld.<br>`cm properties hardcore false` will disable hardcore mode in command-source's world.<br>`cm properties MyWorld hardcore` will show the current property state in MyWorld.<br>`cm properties hardcore` will show the current property state in command-source's world.                                                                                                                                    |
 
-<br>  
+###### Properties Keep Spawn Loaded
    
 |                      | Keep Spawn Loaded                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -248,7 +254,7 @@ ___
 | Arguments            | **World** _(Optional)_: The targeted world where spawn chunks will remain loaded, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the property, `true` to activate or `false` to disable.  <br>When missing, the command will show the current property state in the targeted world.  |
 | Examples             | `cm properties MyWorld keepspawnloaded true` will activate permanent spawn loading in MyWorld.<br>`cm properties keepspawnloaded false` will disable permanent spawn loading in command-source's world.<br>`cm properties MyWorld keepspawnloaded` will show the current property state in MyWorld.<br>`cm properties keepspawnloaded` will show the current property state in command-source's world.                                                                                    |
 
-<br>  
+###### Properties Load On Startup
    
 |                      | Load On Startup                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -258,7 +264,7 @@ ___
 | Arguments            | **World** _(Optional)_: The targeted world where startup loading will be activated, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the property, `true` to activate or `false` to disable.  <br>When missing, the command will show the current property state in the targeted world.  |
 | Examples             | `cm properties MyWorld loadonstartup true` will activate startup loading in MyWorld.<br>`cm properties loadonstartup false` will disable startup loading in command-source's world.<br>`cm properties MyWorld loadonstartup` will show the current property state in MyWorld.<br>`cm properties loadonstartup` will show the current property state in command-source's world.                                                                                                              |
 
-<br>  
+###### Properties PvP
    
 |                      | PvP                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -268,7 +274,7 @@ ___
 | Arguments            | **World** _(Optional)_: The targeted world where player versus player will be activated, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**State** _(Optional)_: The state of the property, `true` to activate or `false` to disable.  <br>When missing, the command will show the current property state in the targeted world.  |
 | Examples             | `cm properties MyWorld pvp true` will activate player versus player in MyWorld.<br>`cm properties pvp false` will disable player versus player in command-source's world.<br>`cm properties MyWorld pvp` will show the current property state in MyWorld.<br>`cm properties pvp` will show the current property state in command-source's world.                                                                                                                                                 |
 
-<br>  
+###### Properties Rules
    
 |                      | Rules                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -278,7 +284,7 @@ ___
 | Arguments            | **World** _(Optional)_: The targeted world where game rule will be changed, which can be loaded, unloaded or disabled.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Game Rule**: The targeted game rule. See full **[game rules list](https://minecraft.gamepedia.com/Commands/gamerule "Game rules list - Official Minecraft Wiki")**<br><br>**Value** _(Optional)_: The value of the specified game rule.  <br>When missing, the command will show the current game rule value in the targeted world.  |
 | Examples             | `cm properties MyWorld rules do_mob_spawning false` will set `doMobSpawning` rule value to `false` in MyWorld.<br>`cm properties rules random_tick_speed 15` will set `randomTickSpeed` rule value to `15` in command-source's world.<br>`cm properties MyWorld rules do_weather_cycle` will show the current value of `doWeatherCycle` rule in MyWorld.<br>`cm properties rules do_fire_tick` will show the current value of `doFireTick` rule in command-source's world.                                                                                                                                                                |
 
-<br>  
+###### Properties Spawn Position
    
 |                      | Spawn Position                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -291,6 +297,8 @@ ___
 ## Root module 
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)** >
    
+###### Root Delete
+
 |                      | Delete                                                                                                                                                 |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Deletes a world from the server, including world folder and Cosmos per world files.                                                                    |
@@ -299,7 +307,7 @@ ___
 | Arguments            | **Unloaded World, Disabled World or Exported World**: The targeted world that will be deleted, which must either be unloaded, disabled or exported. |
 | Examples             | `cm delete MyWorld` will delete any track of MyWorld from the server.                                                                                  |
 
-<br>  
+###### Root Disable
    
 |                      | Disable                                                                                                                                                            |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -309,7 +317,7 @@ ___
 | Arguments            | **Unloaded World**: The targeted world that will be disabled, which must be unloaded.                                                                              |
 | Examples             | `cm disable MyWorld` will disable MyWorld on the server.                                                                                                           |
 
-<br>  
+###### Root Duplicate
    
 |                      | Duplicate                                                                                               |
 |----------------------|---------------------------------------------------------------------------------------------------------|
@@ -319,7 +327,7 @@ ___
 | Arguments            | **World**: The targeted world that will be duplicated.<br><br>**New Name**: The name of the world copy. |
 | Examples             | `cm duplicate MyWorld AnotherWorld` will generate an exact copy of MyWorld with AnotherWorld as name.   |
 
-<br>  
+###### Root Enable
    
 |                      | Enable                                                                                                                 |
 |----------------------|------------------------------------------------------------------------------------------------------------------------|
@@ -329,7 +337,7 @@ ___
 | Arguments            | **Disabled World**: The targeted world that will be enabled, which must be disabled.                                   |
 | Examples             | `cm enable MyWorld` will enable MyWorld on the server.                                                                 |
 
-<br>  
+###### Root Help
    
 |                      | Help                                                                                                                                     |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------|
@@ -339,7 +347,7 @@ ___
 | Arguments            | **Command** _(Optional)_: The command that will be detailed.<br>When missing, the command will show the pagination of all command helps. |
 | Examples             | `cm help` will show the pagination of all command helps.<br>`cm help move` will show the help for the command `move`.                    |
 
-<br>  
+###### Root Import
    
 |                      | Import                                                                                                                      |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------|
@@ -349,7 +357,7 @@ ___
 | Arguments            | **Exported World**: The targeted world that will be imported, which must be exported.                                       |
 | Examples             | `cm import MyWorld` will import MyWorld on the server.                                                                      |
 
-<br>  
+###### Root Information
    
 |  | Information |
 |-|-|
@@ -359,7 +367,7 @@ ___
 | Arguments | **Loaded World, Unloaded World or Disabled World**: The targeted world that will have information displayed, which must either be loaded, unloaded or disabled. |
 | Examples | `cm information MyWorld` will show information about MyWorld. |
 
-<br>  
+###### Root List 
 
 |  | List |
 |-|-|
@@ -369,7 +377,7 @@ ___
 | Arguments | **World Dimension** _(Optional)_: The dimension filter applied to the list, `overworld`, `nether` or `the_end`.<br>When missing, the command will show all existing worlds in the server. |
 | Examples | `cm list` will show the list of all worlds.<br>`cm list nether` will show the list of all worlds in nether dimension. |
 
-<br>  
+###### Root Load
 
 |                      | Load                                                                                |
 |----------------------|-------------------------------------------------------------------------------------|
@@ -379,7 +387,7 @@ ___
 | Arguments            | **Unloaded World**: The targeted world that will be loaded, which must be unloaded. |
 | Examples             | `cm load MyWorld` will load MyWorld on the server.                                  |
 
-<br>  
+###### Root Move 
 
 |  | Move |
 |-|-|
@@ -389,7 +397,7 @@ ___
 | Arguments | **Targets** _(Optional)_: The entities that will be moved. Use any selector starting with `@` to target entities.<br>When missing, the moved target will correspond the command-source or command will fail if the source is not locatable.<br><br>**Loaded World or Unloaded World** _(Optional)_: The targeted world where targets will be moved, which must either be loaded or unloaded.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**X, Y & Z** _(Optional)_: The position where targets will be moved.<br>Use `#me` to provide your position or `#target` to provide the position of the block you're looking at.<br>Use `~` to provide coordinates relative to the command-source.<br>When missing, the position will correspond to the targeted world spawn position.<br><br>**Pitch, Yaw & Roll** _(Optional)_: The rotation applied to the targets in degrees. See the 3D graph down below showing all rotation axis.<br>Pitch goes from 90 (downward) to -90 (upward).  <br>Yaw is a bit tricky, 180 is equivalent to -180 and turns towards North, 0 turns towards South, 90 towards West, and -90 towards East.<br>Roll is very rarely taken into account.<br><br>**Safe Only Flag** _(Optional)_: Using this flag, targets will be transfered to the closest safe position from the given coordinates. If there is no safe position, the command will fail.<br>When missing, the command will move targets to the exact given coordinates.<br><br>![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/dbefc2ddbf18f0842905606b1644d8b8/raw/8f75b23aaba1d9984429b9faa2d7ed4cc1e9afe8/yaw_pitch_roll.svg "Yaw Pitch Roll") |
 | Examples | `cm move Someone MyWorld 100 64 100 -90 180 0` will move Someone to MyWorld at `<x:100, y:64, z:100>` turned upward towards North.  <br>`cm move` will move command-source to spawn position of its current world.<br>`cm move @e[r=35]` will move all entities targeted by the selector `@e[r=35]` to spawn position of command-source's world.<br>`cm move MyWorld -300 100 0` will move command-source to MyWorld at `<x:-300, y:100, z:0>`.<br>`cm move Somebody MyWorld --safe-only` will move Somebody to spawn position of MyWorld in a safe way. |
 
-<br>  
+###### Root Move To
    
 |  | Move To |
 |-|-|
@@ -399,7 +407,7 @@ ___
 | Arguments | **Destination Target**: The entity where all targets will be transferred to.<br><br>**Targets** _(Optional)_: The entities that will be moved. Use any selector starting with `@` to target entities.<br>When missing, the moved target will correspond the command-source or command will fail if the source is not locatable.<br><br>**Safe Only Flag** _(Optional)_: Using this flag, targets will be transfered to the closest safe position from the given destination target. If there is no safe position, the command will fail.<br>When missing, the command will move targets to the exact destination target position. |
 | Examples | `cm moveto SomebodyElse Someone` will move Someone to the position of SomebodyElse.  <br>`cm moveto Someone` will move command-source to the position of Someone.<br>`cm moveto Someone @e[r=35]` will move all entities targeted by the selector `@e[r=35]` to the position of Someone.<br>`cm move SomebodyElse Someone --safe-only` will move Someone to the position of SomebodyElse in a safe way. |
 
-<br>  
+###### Root New 
    
 |  | New |
 |-|-|
@@ -409,7 +417,7 @@ ___
 | Arguments | **New Name**: The name of the new world. You can not override existing world name.<br><br>**World Dimension** _(Optional)_: The dimension of the new world, `overworld`, `nether` or `the_end`.<br>When missing, the dimension will be overworld by default.<br><br>**World Generator** _(Optional)_: The generator of the new world, `overworld`, `nether`, `the_end`, `amplified`, `flat` _and more_.<br>When missing, the generator will match the world dimension.<br><br>**World Modifiers** _(Optional)_: The modifiers of the new world, `skylands` or `void`. |
 | Examples | `cm new MyNewWorld` will create a world named MyNewWorld with overworld generation settings.<br>`cm new MyNewWorld nether` will create a world with nether generation settings.<br>`cm new MyNewWorld the_end` will create a world with the_end generation settings. <br>`cm new MyNewWorld overworld the_end` will create a world with the_end generation settings in overworld dimension.<br>`cm new MyNewWorld nether overworld skylands` will create a world with overworld generation settings overriden by skylands modifiers in nether dimension. |
 
-<br>  
+###### Root Per World
    
 |  | Per World |
 |-|-|
@@ -419,7 +427,7 @@ ___
 | Arguments | **Per World Command**: The per-world feature that will be changed or shown.<br><br>**State** _(Optional)_: The state of the feature, `true` to activate or `false` to disable.<br>When missing, the command will show the current feature state on the server.<br><br>**Save Config Flag** _(Optional)_: Using this flag, the state of the feature will be saved in Cosmos configuration file. Thus, the feature will keep the same state on server restart.<br>When missing, the command will not modify Cosmos configuration file. |
 | Examples | `cm perworld command-blocks true` will activate per-world command blocks on the server.<br>`cm perworld tab-lists 0` will disable per-world tab lists on the server.<br>`cm perworld scoreboards yes --save-config` will activate per-world scoreboards on the server and save it in configuration.<br>`cm perworld inventories` will show the current state of per-world inventories.<br>`cm perworld inventories --save-config` will show the current state of per-world inventories and save it in configuration. |
 
-<br>  
+###### Root Position 
    
 |  | Position |
 |-|-|
@@ -429,7 +437,7 @@ ___
 | Arguments | **Targets** _(Optional)_: The entities that will be localized. Use any selector starting with `@` to target entities.<br>When missing, the localized target will correspond to the command-source or the command will fail if the source is not locatable.<br><br>**Message receiver** _(Optional)_: The player that will receive the targets positions.<br>When missing, the command will send targets positions to the command-source. |
 | Examples | `cm position` will send position of the command-source to herself.<br>`cm position @a[r=35] Someone` will send positions of all entities targeted by the selector `@a[r=35]` to Someone.<br>`cm position @a[r=35]` will send positions of all entities targeted by the selection `@a[r=35]` to the command-source. |
 
-<br>  
+###### Root Rename 
    
 |  | Rename |
 |-|-|
@@ -439,7 +447,7 @@ ___
 | Arguments | **Unloaded World**: The targeted world that will be renamed, which must be unloaded.<br><br>**New Name**: The new name of the targeted world. |
 | Examples | `cm rename MyWorld AnotherWorld` will rename MyWorld in AnotherWorld. |
 
-<br>    
+###### Root Unload 
    
 |  | Unload |
 |-|-|
@@ -449,7 +457,7 @@ ___
 | Arguments | **Loaded World**: The targeted world that will be unloaded, which must be loaded. |
 | Examples | `cm unload MyWorld` will unload MyWorld from the server. |
 
-<br>  
+###### Root View Distance
    
 |  | View Distance |
 |-|-|
