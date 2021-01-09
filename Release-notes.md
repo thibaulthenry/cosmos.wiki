@@ -2,11 +2,13 @@
 
 ## Version 1.0.1 - API 7.3.0
 
-Please welcome this minor update of Cosmos designed for Minecraft `1.12.2` and Sponge API `7.3.0`.  
+Please welcome this minor update of Cosmos designed for Minecraft `1.12.2` and Sponge API `7.3.0`.
+
+###### For more information about plugin setup, commands and permissions, check out the **[official Wiki](https://github.com/thibaulthenry/cosmos/wiki)** which is full of details.
 
 ### Features
 
-* Enable structures commands **[[Wiki]](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-enable-structures)**
+* Enable structures commands **[[Help]](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-enable-structures)**
 
 ### Bug Fixes
 
