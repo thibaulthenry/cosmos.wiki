@@ -7,7 +7,7 @@ To configure Cosmos, open the config folder of your Sponge server and edit the `
 ```NGINX
 ####################################################################
 ##                   Cosmos configuration file                    ##
-##                   Version 1.0.0                                ##
+##                   Version 1.0.1                                ##
 ####################################################################
 
 perworld {
