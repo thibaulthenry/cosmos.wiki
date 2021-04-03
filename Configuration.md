@@ -23,7 +23,8 @@ perworld {
     # Technically, worlds from same group will store the same advancement tree. If you decide to 
     # split the group afterwards, worlds will have separated advancement trees, completed 
     # at the same level.
-    # One world cannot be alone or belong to different groups. Unspecified worlds will have their own advancements tree.
+    # One world cannot be alone or belong to different groups. Unspecified worlds will have 
+    # their own advancements tree.
     # Example: [ [world, DIM-1, DIM1], [creative, creative_nether] ]
     advancements-groups=[]
 
@@ -61,7 +62,8 @@ perworld {
     # Ender chests groups need per-world ender chests to be enabled.
     # Technically, worlds from same group will store the same ender chest. If you decide to split the
     # group afterwards, worlds will have separated ender chests, with the same content.
-    # One world cannot be alone or belong to different groups. Unspecified worlds will have their own ender chest.
+    # One world cannot be alone or belong to different groups. Unspecified worlds will have
+    # their own ender chest.
     # Example: [ [world, DIM-1, DIM1], [creative, creative_nether] ]
     enderchests-groups=[]
 
@@ -74,7 +76,8 @@ perworld {
     # Experiences groups need per-world experiences to be enabled.
     # Technically, worlds from same group will store the same experience bar. If you decide to split the
     # group afterwards, worlds will have separated experience bars, completed at the same level.
-    # One world cannot be alone or belong to different groups. Unspecified worlds will have their own experience bar.
+    # One world cannot be alone or belong to different groups. Unspecified worlds will have
+    # their own experience bar.
     # Example: [ [world, DIM-1, DIM1], [creative, creative_nether] ]
     experiences-groups=[]
 
@@ -115,7 +118,8 @@ perworld {
     # Hungers groups need per-world hungers to be enabled.
     # Technically, worlds from same group will store the same hunger bar. If you decide to split the
     # group afterwards, worlds will have separated hunger bars, completed at the same level.
-    # One world cannot be alone or belong to different groups. Unspecified worlds will have their own hunger bar.
+    # One world cannot be alone or belong to different groups. Unspecified worlds will have
+    # their own hunger bar.
     # Example: [ [world, DIM-1, DIM1] ]
     hungers-groups=[]
 
