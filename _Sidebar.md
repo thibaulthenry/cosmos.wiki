@@ -23,6 +23,7 @@
 * **[Commands](https://github.com/thibaulthenry/cosmos/wiki/Commands)**
     - [Backup](https://github.com/thibaulthenry/cosmos/wiki/Commands#backup-module)
     - [Border](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)
+    - [Per world](https://github.com/thibaulthenry/cosmos/wiki/Commands#per-world-module)
     - [Properties](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)
     - [Root](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)
     - [Scoreboard objectives](https://github.com/thibaulthenry/cosmos/wiki/Commands#scoreboard-objectives-module)
