@@ -29,7 +29,7 @@ Please follow these next steps to correctly update your configuration file:
 * **(+)** Per World - Information command **[[Help]](https://github.com/thibaulthenry/cosmos/wiki/Commands#per-world-information "Command description on wiki")**
 * **(+)** Per World - Toggle command **[[Help]](https://github.com/thibaulthenry/cosmos/wiki/Commands#per-world-toggle "Command description on wiki")**
 * **(+)** Properties - Seed command **[[Help]](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-seed "Command description on wiki")**
-* **(-)** Root - Per World command _(replaced by the toggle command)_ **[[Help]](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-seed "Command description on wiki")**
+* **(-)** Root - Per World command _(replaced by the toggle command)_ **[[Help]](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-per-world "Command description on wiki")**
 
 ### Bug Fixes
 
