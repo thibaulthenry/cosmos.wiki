@@ -13,7 +13,7 @@ There is no breaking change but it appears that the file cannot be automatically
 
 Please follow these next steps to correctly update your configuration file:
 * Make a copy of your current Cosmos configuration file.
-* Delete the Cosmos configuration directory `/config/cosmos` with `cosmos.conf` inside.
+* Delete the Cosmos configuration directory `/config/cosmos` with `cosmos.conf` file inside.
 * Start your server to generate the new configuration directory and file.
 * Shut down your server.
 * Restore your configuration values from your previous copy **(make sure you are not updating while the server is running !)**.
