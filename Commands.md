@@ -171,8 +171,20 @@ _Last update: April 4, 2021_
 | Arguments            | **Loaded World** _(Optional)_: The targeted world where the border warning time will be changed, which must be loaded.  <br>When missing, the targeted world will correspond to the world where the command source is located, or the default world if the source is not locatable.<br><br>**Duration Seconds**: The amount of seconds before the screen starts to be tinted red. Can be floating.<br>When missing, the command will show the current border warning time in the targeted world. |
 | Examples             | `cm border MyWorld warningtime 10` will set border warning time in MyWorld to 10 seconds.<br>`cm border warningtime 1.5` will set border warning time in command-source's world to 1.5 seconds.<br>`cm border MyWorld warningtime` will show the current border warning time in MyWorld.<br>`cm border warningtime` will show the current border warning time in command-source's world.                                                                                                                              |
 ___
+## Per world module
+< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** >
+
+| 1.1.0 | Bypass |
+|-|-|
+| Description | Bypass or stop bypassing enabled per-world feature.<br>Bypass mode is not saved in memory, you will have to reuse this command on server restart.<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about per-world features. |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.perworld`<br>`cosmos.commands.perworld.bypass` |
+| Usage | `cm perworld <per-world-command> bypass [<player>] [<state>]` |
+| Arguments | **Per World Command**: The per-world feature that targeted player will bypass or stop bypassing.<br><br>**Player** _(Optional)_: The targeted player which will bypass or stop bypassing the per-world feature. <br>When missing, the targeted player will correspond to the command source if this source is identifiable.<br><br>**State** _(Optional)_: The state of the bypass, `true` to enable or `false` to disable.  <br>When missing, the state will be `true`, so the command will try to enable bypass. |
+| Examples | `cm perworld advancements bypass` will make command-source bypass the per-world advancements.<br>`cm perworld tablists bypass false` will make command-source stop bypassing the per-world tab lists.<br>`cm perworld scoreboards bypass Someone true` will make Someone bypass the per-world scoreboards.<br>`cm perworld inventories bypass Someone false` will make Someone stop bypassing the per-world inventories. |
+
+___
 ## Properties module
-< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** >
+< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#per-world-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#root-module)** >
 
 ###### Properties Allow Commands Blocks
 
