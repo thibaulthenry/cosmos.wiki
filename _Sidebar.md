@@ -11,8 +11,8 @@
     - [Launch script](https://github.com/thibaulthenry/cosmos/wiki/Installation#step-5---create-a-launch-script)
     - [Start server](https://github.com/thibaulthenry/cosmos/wiki/Installation#step-6---finally-start-the-server)
 * **[Configuration](https://github.com/thibaulthenry/cosmos/wiki/Configuration)**
-    - [1.1.0](https://github.com/thibaulthenry/cosmos/wiki/Configuration#-110-and-more)
-    - [1.0.1](https://github.com/thibaulthenry/cosmos/wiki/Configuration#-110-and-before)
+    - [1.1.0](https://github.com/thibaulthenry/cosmos/wiki/Configuration#-110)
+    - [1.0.1](https://github.com/thibaulthenry/cosmos/wiki/Configuration#-100--101)
 * **[Permissions](https://github.com/thibaulthenry/cosmos/wiki/Permissions)**
     - [What are permissions ?](https://github.com/thibaulthenry/cosmos/wiki/Permissions#what-are-permissions-)
     - [Recommanded plugin](https://github.com/thibaulthenry/cosmos/wiki/Permissions#recommanded-permissions-plugin)
