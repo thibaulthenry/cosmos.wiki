@@ -16,8 +16,8 @@ Please follow these next steps to correctly update your configuration file:
 * Delete the Cosmos configuration directory `/config/cosmos`.
 * Start your server to generate the new configuration directory and file.
 * Shut down your server.
-* Restore your configuration values from your previous copy **(make sure you are not updating while the server is running !)**
-* Restart your server one last time and check if your configuration file looks like **[this one in the Cosmos Wiki](https://github.com/thibaulthenry/cosmos/wiki/Configuration#-110)**
+* Restore your configuration values from your previous copy **(make sure you are not updating while the server is running !)**.
+* Restart your server one last time and check if your configuration file looks like **[this one in the Cosmos Wiki](https://github.com/thibaulthenry/cosmos/wiki/Configuration#-110)**.
 
 ### Features
 
