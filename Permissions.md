@@ -133,6 +133,7 @@ The following table contains all the permissions available in Cosmos
 | properties | cosmos.commands.properties.loadonstartup | Allow loadonstartup command usage |
 | properties | cosmos.commands.properties.pvp | Allow pvp command usage |
 | properties | cosmos.commands.properties.rules | Allow rules command usage |
+| properties | cosmos.commands.properties.seed | Allow seed command usage |
 | properties | cosmos.commands.properties.spawnposition | Allow spawnposition command usage |
 | root | cosmos.commands.root.delete | Allow delete command usage |
 | root | cosmos.commands.root.disable | Allow disable command usage |
