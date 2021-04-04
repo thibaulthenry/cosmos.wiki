@@ -3,7 +3,7 @@
 In this section, you will find a detailed list of all commands available in Cosmos, with the required permissions to use them.  
 As the section is pretty large, feel free click on the navigation buttons to jump into the previous or next module.
 <br><br>
-_Last update: January 9, 2021_
+_Last update: April 4, 2021_
 
 ## Backup module
 < Back | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)** >
@@ -419,7 +419,7 @@ ___
 
 ###### Root Per World
    
-| 1.0.0 | Per World |
+| 1.0.0 → ~~1.1.0~~ | Per World |
 |-|-|
 | Description | Toggles Cosmos per-world features on the server or shows the current feature state.<br>Note that you must specify the `save-config` flag to reactivate features on server restart.<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about per-world features. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.perworld` |
