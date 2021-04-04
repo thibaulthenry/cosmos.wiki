@@ -1,6 +1,6 @@
 ![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/f3c1a4c2b89f4540677a9cf43b0e357f/raw/c7666f1ddf44f69b184adbf13889c9115d06778d/cosmos_banner_3.svg "Cosmos Logo")
 <br><br>
-_Last update: January 9, 2021_
+_Last update: April 4, 2021_
 
 ## What are permissions ?
 
@@ -118,6 +118,10 @@ The following table contains all the permissions available in Cosmos
 | border | cosmos.commands.border.transpose | Allow transpose command usage |
 | border | cosmos.commands.border.warningdistance | Allow warningdistance command usage |
 | border | cosmos.commands.border.warningtime | Allow warningtime command usage |
+| perworld | cosmos.commands.perworld.bypass | Allow bypass command usage |
+| perworld | cosmos.commands.perworld.group | Allow group command usage |
+| perworld | cosmos.commands.perworld.information | Allow information command usage |
+| perworld | cosmos.commands.perworld.toggle | Allow toggle command usage |
 | properties | cosmos.commands.properties.allowcommandblocks | Allow allowcommandblocks command usage |
 | properties | cosmos.commands.properties.difficulty | Allow difficulty command usage |
 | properties | cosmos.commands.properties.enablestructures | Allow enablestructures command usage |
@@ -142,7 +146,7 @@ The following table contains all the permissions available in Cosmos
 | root | cosmos.commands.root.move | Allow move command usage |
 | root | cosmos.commands.root.moveto | Allow moveto command usage |
 | root | cosmos.commands.root.new | Allow new command usage |
-| root | cosmos.commands.root.perworld | Allow perworld command usage |
+| root | cosmos.commands.root.perworld | Allow perworld command usage **(removed in 1.1.0)** |
 | root | cosmos.commands.root.position | Allow position command usage |
 | root | cosmos.commands.root.rename | Allow rename command usage |
 | root | cosmos.commands.root.unload | Allow unload command usage |
@@ -183,6 +187,7 @@ The following table contains all the permissions available in Cosmos
 | weather | cosmos.commands.weather.thunder | Allow thunder command usage |
 |  | cosmos.modules.backup | Allow access to backup module |
 |  | cosmos.modules.border | Allow access to border module |
+|  | cosmos.modules.perworld | Allow access to perworld module |
 |  | cosmos.modules.properties | Allow access to properties module |
 |  | cosmos.modules.root | Allow access to root module |
 |  | cosmos.modules.scoreboard | Allow access to scoreboard module |
