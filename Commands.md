@@ -10,7 +10,7 @@ _Last update: January 9, 2021_
 
 ###### Backup Delete
 
-|  | Delete |
+| 1.0.0 | Delete |
 |-|-|
 | Description | Deletes an existing backup.  <br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.delete` |
@@ -20,7 +20,7 @@ _Last update: January 9, 2021_
 
 ###### Backup List
 
-|  | List |
+| 1.0.0 | List |
 |-|-|
 | Description | Shows a pagination of all existing backups or existing backups for a world.<br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.list` |
@@ -30,7 +30,7 @@ _Last update: January 9, 2021_
  
 ###### Backup Reset
 
-|  | Reset |
+| 1.0.0 | Reset |
 |-|-|
 | Description | Resets a world with an existing backup of it. <br>Resetting consists in unloading, restoring from backup, and loading a world in once. <br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.reset` |
@@ -40,7 +40,7 @@ _Last update: January 9, 2021_
 
 ###### Backup Restore 
    
-|  | Restore |
+| 1.0.0 | Restore |
 |-|-|
 | Description | Restores a world with an existing backup of it.<br>The world must be unloaded beforehand.<br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.restore` |
@@ -50,7 +50,7 @@ _Last update: January 9, 2021_
 
 ###### Backup Save 
 
-|  | Save |
+| 1.0.0 | Save |
 |-|-|
 | Description | Saves a copy of a world that can be restored afterwards. <br>Multiple backups of the same world can be saved. <br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.save` |
@@ -60,7 +60,7 @@ _Last update: January 9, 2021_
 
 ###### Backup Tag 
   
-|  | Tag |
+| 1.0.0 | Tag |
 |-|-|
 | Description | Tags an existing backup to identify it easier.  <br><br>Backup argument format: `<worldName>_<yearMonDay>_<hrsMinSecs>` _(untagged)_.<br>Backup argument format: `<worldName>_<tag>` _(tagged)_.<br>Backup directory format: `<worldName>_<yearMonDay>_<hrsMinSecs>_<worldUuid>_[<tag>]`. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.backup`<br>`cosmos.commands.backup.tag` |
@@ -73,7 +73,7 @@ _Last update: January 9, 2021_
 
 ###### Border Center
 
-|                      | Center                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| 1.0.0 | Center                                                                                                                                                                                                                                                                                                                                                                                                                                            |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Centers world border or show its current center position.                                                                                                                                                                                                                                                                                                                                                                                  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.center`                                                                                                                                                                                                                                                                                                                                                               |
@@ -83,7 +83,7 @@ _Last update: January 9, 2021_
 
 ###### Border Damage Amount
                                                                                                                                                                                                                                                                                                                                                                                                                     
-|                      | Damage Amount                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| 1.0.0 | Damage Amount                                                                                                                                                                                                                                                                                                                                                                                                                                               |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets the amount of damage a player takes when outside the world border plus the world border threshold. The default is 0.2 damage per second per block.                                                                                                                                                                                                                                                                                                     |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.damageamount`                                                                                                                                                                                                                                                                                                                                                                   |
@@ -93,7 +93,7 @@ _Last update: January 9, 2021_
 
 ###### Border Damage Threshold
      
-|                      | Damage Threshold                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| 1.0.0 | Damage Threshold                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets the number of blocks a player may safely be outside the world border before taking damage. The default is 5 blocks.                                                                                                                                                                                                                                                                                                                                                     |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.damagethreshold`                                                                                                                                                                                                                                                                                                                                                                                 |
@@ -103,7 +103,7 @@ _Last update: January 9, 2021_
 
 ###### Border Information
      
-|                      | Information                                                                                                                                                                                                                                                           |
+| 1.0.0 | Information                                                                                                                                                                                                                                                           |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Shows information about world border.                                                                                                                                                                                                                               |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.information`                                                                                                                                                                              |
@@ -113,7 +113,7 @@ _Last update: January 9, 2021_
 
 ###### Border Operate
      
-|                      | Operate                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
+| 1.0.0 | Operate                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Operates world border with operand and value to modify its diameter instantly or smoothly.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.operate`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
@@ -123,7 +123,7 @@ _Last update: January 9, 2021_
 
 ###### Border Remove
      
-|                      | Remove                                                                                                                                                                                                                                                                 |
+| 1.0.0 | Remove                                                                                                                                                                                                                                                                 |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Removes world border                                                                                                                                                                                                                              |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.remove`                                                                                                                                                                                    |
@@ -133,7 +133,7 @@ _Last update: January 9, 2021_
 
 ###### Border Size
      
-|                      | Size                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| 1.0.0 | Size                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets world border diameter or show its current value.                                                                                                                                                                                                                                                                                                                                                                                   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.size`                                                                                                                                                                                                                                                                                                                                                       |
@@ -143,7 +143,7 @@ _Last update: January 9, 2021_
 
 ###### Border Transpose
      
-|                      | Transpose                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| 1.0.0 | Transpose                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Moves world border smoothly during the given amount of time                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.transpose`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
@@ -153,7 +153,7 @@ _Last update: January 9, 2021_
 
 ###### Border Warning Distance
      
-|                      | Warning Distance                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| 1.0.0 | Warning Distance                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Causes the screen to be tinted red when the player is within the specified number of blocks from the world border. The default is 5 blocks. The tint does not display if the user is using fast graphics.                                                                                                                                                                                                                                                                                                     |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.warningdistance`                                                                                                                                                                                                                                                                                                                                                                                                                  |
@@ -163,7 +163,7 @@ _Last update: January 9, 2021_
 
 ###### Border Warning Time
      
-|                      | Warning Time                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| 1.0.0 | Warning Time                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Causes the screen to be tinted red when a contracting world border reaches the player within the specified time. The default is 15 seconds. The tint does not display if the user is using fast graphics.                                                                                                                                                                                                                                                                                                             |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.border`<br>`cosmos.commands.border.warningtime`                                                                                                                                                                                                                                                                                                                                                                                                                              |
@@ -176,7 +176,7 @@ ___
 
 ###### Properties Allow Commands Blocks
 
-|                      | Allow Commands Blocks                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| 1.0.0 | Allow Commands Blocks                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Activates or disables commands blocks or show the current property state.  <br>Note that you must use Cosmos per-world feature to manage it on specific world.  <br>Otherwise the activation will be governed by `server.properties` file on the whole server.                                                                                                                                                                                                                        |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.allowcommandblocks`                                                                                                                                                                                                                                                                                                                                                                               |
@@ -186,7 +186,7 @@ ___
 
 ###### Properties Difficulty
    
-|                      | Difficulty                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| 1.0.0 | Difficulty                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets the difficulty level or show the current property level.  <br>Mobs behavior can change depending on the selected **[level](https://minecraft.gamepedia.com/Difficulty "Difficulty Level - Official Minecraft Wiki")**.                                                                                                                                                                                                                                                                                                                                          |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.difficulty`                                                                                                                                                                                                                                                                                                                                                                                 |
@@ -196,7 +196,7 @@ ___
 
 ###### Properties Enable Structures
  
-|  | Enable Structures |
+| 1.0.1 | Enable Structures |
 |-|-|
 | Description | Enables or disables structures generation or show the current property state. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.enablestructures` |
@@ -206,7 +206,7 @@ ___
 
 ###### Properties Game Mode
    
-|                      | Game Mode                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| 1.0.0 | Game Mode                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets the game mode or show the current property value.  <br>Note that you must use Cosmos per-world feature to manage it on specific world.  <br>Otherwise the affectation will be governed by `server.properties` file on the whole server.                                                                                                                                                                                                                                                                          |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.gamemode`                                                                                                                                                                                                                                                                                                                                                                                                                                   |
@@ -216,7 +216,7 @@ ___
 
 ###### Properties Generate Spawn On Load
    
-|                      | Generate Spawn On Load                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| 1.0.0 | Generate Spawn On Load                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets whether the spawn chunks of the world will generate on load, or show the current property state.                                                                                                                                                                                                                                                                                                                                                                                         |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.generatespawnonload`                                                                                                                                                                                                                                                                                                                                                                                      |
@@ -226,7 +226,7 @@ ___
 
 ###### Properties Generator Type
    
-|                      | Generator Type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| 1.0.0 | Generator Type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
 |----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets generator type, or show the current property value.  <br>Note that worlds must be reloaded to apply changes.  <br>Be careful! Compability between world dimensions, world generator types and world modifiers is not assured.                                                                                                                                                                                                                                                                       |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.generatortype`                                                                                                                                                                                                                                                                                                                                                                                                       |
@@ -236,7 +236,7 @@ ___
 
 ###### Properties Hardcore
    
-|                      | Hardcore                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| 1.0.0 | Hardcore                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets hardcore mode or show the current property state.  <br>For decorative purposes! Hardcore mode is only controlled by `server.properties` file.  <br>However, players that join server on hardcore worlds will have hardcore displays till they left. Those displays remain even if players join a non-hardcore world.                                                                                                                                                                  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.hardcore`                                                                                                                                                                                                                                                                                                                                                                                             |
@@ -246,7 +246,7 @@ ___
 
 ###### Properties Keep Spawn Loaded
    
-|                      | Keep Spawn Loaded                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| 1.0.0 | Keep Spawn Loaded                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
 |----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets whether the spawn chunks of the world should remain loaded when no players are present or show the current property state.  <br>Note that spawn unloading is effective after few seconds (if no one actually loads the spawn chunk)                                                                                                                                                                                                                                                                                     |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.keepspawnloaded`                                                                                                                                                                                                                                                                                                                                                                                      |
@@ -256,7 +256,7 @@ ___
 
 ###### Properties Load On Startup
    
-|                      | Load On Startup                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| 1.0.0 | Load On Startup                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets whether this world should load when the server starts up or show the current property state.  <br>If a world is disabled at server start, it will not be loaded even with this property set to true.                                                                                                                                                                                                                                                                                   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.loadonstartup`                                                                                                                                                                                                                                                                                                                                                                                          |
@@ -266,7 +266,7 @@ ___
 
 ###### Properties PvP
    
-|                      | PvP                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| 1.0.0 | PvP                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets whether PVP combat is enabled or show the current property value.                                                                                                                                                                                                                                                                                                                                                                                                                           |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.pvp`                                                                                                                                                                                                                                                                                                                                                                                                         |
@@ -276,7 +276,7 @@ ___
 
 ###### Properties Rules
    
-|                      | Rules                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| 1.0.0 | Rules                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets the specified game rule value or show the current property value.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.rules`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
@@ -286,7 +286,7 @@ ___
 
 ###### Properties Spawn Position
    
-|                      | Spawn Position                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| 1.0.0 | Spawn Position                                                                                                                                                                                                                                                                                                                                                                                                                                       |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets the default spawn position or show the current property position.                                                                                                                                                                                                                                                                                                                                                                               |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.properties`<br>`cosmos.commands.properties.spawnposition`                                                                                                                                                                                                                                                                                                                                                   |
@@ -299,7 +299,7 @@ ___
    
 ###### Root Delete
 
-|                      | Delete                                                                                                                                                 |
+| 1.0.0 | Delete                                                                                                                                                 |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Deletes a world from the server, including world folder and Cosmos per world files.                                                                    |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.delete`                                                                                                 |
@@ -309,7 +309,7 @@ ___
 
 ###### Root Disable
    
-|                      | Disable                                                                                                                                                            |
+| 1.0.0 | Disable                                                                                                                                                            |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets a world as disabled.  <br>A disabled world will not be loaded on server restart. <br>A disabled world can not be loaded automatically during entity transfer. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.disable`                                                                                                            |
@@ -319,7 +319,7 @@ ___
 
 ###### Root Duplicate
    
-|                      | Duplicate                                                                                               |
+| 1.0.0 | Duplicate                                                                                               |
 |----------------------|---------------------------------------------------------------------------------------------------------|
 | Description          | Duplicates a world with a new name.                                                                     |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.duplicate`                                               |
@@ -329,7 +329,7 @@ ___
 
 ###### Root Enable
    
-|                      | Enable                                                                                                                 |
+| 1.0.0 | Enable                                                                                                                 |
 |----------------------|------------------------------------------------------------------------------------------------------------------------|
 | Description          | Sets a world as enabled. <br>A world which is enabled but unloaded may be loaded automatically during entity transfer. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.enable`                                                                 |
@@ -339,7 +339,7 @@ ___
 
 ###### Root Help
    
-|                      | Help                                                                                                                                     |
+| 1.0.0 | Help                                                                                                                                     |
 |----------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | Description          | Shows the pagination of all command helps or only one.                                                                                   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.help`                                                                                     |
@@ -349,7 +349,7 @@ ___
 
 ###### Root Import
    
-|                      | Import                                                                                                                      |
+| 1.0.0 | Import                                                                                                                      |
 |----------------------|-----------------------------------------------------------------------------------------------------------------------------|
 | Description          | Imports an existing world folder that can be loaded afterwards.<br>Non-imported worlds are named exported worlds in Cosmos. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.import`                                                                      |
@@ -359,7 +359,7 @@ ___
 
 ###### Root Information
    
-|  | Information |
+| 1.0.0 | Information |
 |-|-|
 | Description | Shows information about a world depending on its state.<br><br>**_(for loaded, unloaded, disabled worlds)_**<br>- State <br>- UUID<br>- Seed<br>- Dimension<br>- Spawn position<br>- Difficulty<br>- Game mode<br>**_(for loaded, unloaded worlds)_**<br>- Generator type<br>- Whether world loads on startup <br>- Whether world keeps spawn loaded<br>- Whether world generates spawn on load<br>- Whether world has PvP enabled<br>- Whether world is hardcore<br>- Whether world allow command blocks<br>**_(for loaded worlds)_**<br>- Number of living entities<br>- Number of tile entities<br>- Number of players<br>- Number of loaded chunks |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.information` |
@@ -369,7 +369,7 @@ ___
 
 ###### Root List 
 
-|  | List |
+| 1.0.0 | List |
 |-|-|
 | Description | Shows a pagination of all existing worlds on the server.<br>Worlds can exist in 4 different states :<br>  - **Loaded**: fully accessible for players.<br>  - **Unloaded** _(Unloaded & Enabled)_: Not accessible for players. May be automatically loaded during entity transfer. <br>  - **Disabled** _(Unloaded & Disabled)_: Not accessible for players. Can't be automatically loaded during entity transfer.<br>  - **Exported**: Non-imported worlds that are stored in server folders. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.list` |
@@ -379,7 +379,7 @@ ___
 
 ###### Root Load
 
-|                      | Load                                                                                |
+| 1.0.0 | Load                                                                                |
 |----------------------|-------------------------------------------------------------------------------------|
 | Description          | Loads a world on the server. Players will be able to join afterwards.               |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.load`                                |
@@ -389,7 +389,7 @@ ___
 
 ###### Root Move 
 
-|  | Move |
+| 1.0.0 | Move |
 |-|-|
 | Description | Transfers one or many entities to a location.   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.move` |
@@ -399,7 +399,7 @@ ___
 
 ###### Root Move To
    
-|  | Move To |
+| 1.0.0 | Move To |
 |-|-|
 | Description | Transfers one or many entities to a destination entity.   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.moveto` |
@@ -409,7 +409,7 @@ ___
 
 ###### Root New 
    
-|  | New |
+| 1.0.0 | New |
 |-|-|
 | Description | Creates a new world on the server.  <br>Specify world dimension, world generator and world modifiers to customize your world.  <br>Be careful! Compability between world dimensions, world generator types and world modifiers is not assured. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.new` |
@@ -419,7 +419,7 @@ ___
 
 ###### Root Per World
    
-|  | Per World |
+| 1.0.0 | Per World |
 |-|-|
 | Description | Toggles Cosmos per-world features on the server or shows the current feature state.<br>Note that you must specify the `save-config` flag to reactivate features on server restart.<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about per-world features. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.perworld` |
@@ -429,7 +429,7 @@ ___
 
 ###### Root Position 
    
-|  | Position |
+| 1.0.0 | Position |
 |-|-|
 | Description | Sends the position of one or many entities to a player.   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.position` |
@@ -439,7 +439,7 @@ ___
 
 ###### Root Rename 
    
-|  | Rename |
+| 1.0.0 | Rename |
 |-|-|
 | Description | Renames a world with a new name.   |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.rename` |
@@ -449,7 +449,7 @@ ___
 
 ###### Root Unload 
    
-|  | Unload |
+| 1.0.0 | Unload |
 |-|-|
 | Description | Unload a world from the server. <br>The world will not be accessible for players anymore. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.unload` |
@@ -459,7 +459,7 @@ ___
 
 ###### Root View Distance
    
-|  | View Distance |
+| 1.0.0 | View Distance |
 |-|-|
 | Description | Sets view distance of players on a world. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.commands.root.viewdistance` |
@@ -472,7 +472,7 @@ ___
 
 ###### Scoreboard Objectives Add 
 
-|  | Add |
+| 1.0.0 | Add |
 |-|-|
 | Description | Creates a new objective on world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.add` |
@@ -482,7 +482,7 @@ ___
 
 ###### Scoreboard Objectives List 
    
-|  | List |
+| 1.0.0 | List |
 |-|-|
 | Description | List all existing objectives on world scoreboard with their display names and criteria.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.list` |
@@ -492,7 +492,7 @@ ___
 
 ###### Scoreboard Objectives Modify 
    
-|  | Modify |
+| 1.0.0 | Modify |
 |-|-|
 | Description | Changes the display name or the render type of an objective.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.modify` |
@@ -502,7 +502,7 @@ ___
 
 ###### Scoreboard Objectives Remove 
    
-|  | Remove |
+| 1.0.0 | Remove |
 |-|-|
 | Description | Deletes an objective from world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.remove` |
@@ -512,7 +512,7 @@ ___
 
 ###### Scoreboard Objectives Set Display 
    
-|  | Set Display |
+| 1.0.0 | Set Display |
 |-|-|
 | Description | Fills display slot with an objective or clear it.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.objectives`<br>`cosmos.commands.scoreboard.objectives.setdisplay` |
@@ -525,7 +525,7 @@ ___
 
 ###### Scoreboard Players Add 
 
-|  | Add |
+| 1.0.0 | Add |
 |-|-|
 | Description | Increases objective scores of one or many entities, or just a simple text value.<br>If targets have no registered scores on selected objective, the command will create new one.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.add` |
@@ -535,7 +535,7 @@ ___
 
 ###### Scoreboard Players Get 
    
-|  | Get |
+| 1.0.0 | Get |
 |-|-|
 | Description | Shows objective scores of one or many entities, or just a simple text value.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.get` |
@@ -545,7 +545,7 @@ ___
 
 ###### Scoreboard Players List 
    
-|  | List |
+| 1.0.0 | List |
 |-|-|
 | Description | Shows all entries names in world scoreboard or shows objective scores of one or many entities, or just a simple text value.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.list` |
@@ -555,7 +555,7 @@ ___
 
 ###### Scoreboard Players Operation 
    
-|  | Operation |
+| 1.0.0 | Operation |
 |-|-|
 | Description | Applies an arithmetic operation altering the targets scores in the target objective, using sources scores in the source objective as input.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.operation` |
@@ -565,7 +565,7 @@ ___
 
 ###### Scoreboard Players Random 
    
-|  | Random |
+| 1.0.0 | Random |
 |-|-|
 | Description | Affects random values to objective scores of one or many entities, or just simple text value.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.random` |
@@ -575,7 +575,7 @@ ___
 
 ###### Scoreboard Players Remove 
    
-|  | Remove |
+| 1.0.0 | Remove |
 |-|-|
 | Description | Decreases objective scores of one or many entities, or just a simple text value.<br>If targets have no registered scores on selected objective, the command will create new one.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.remove` |
@@ -585,7 +585,7 @@ ___
 
 ###### Scoreboard Players Reset 
    
-|  | Reset |
+| 1.0.0 | Reset |
 |-|-|
 | Description | Deletes objective scores of one or many entities, or just a simple text value.<br>Even if targets have no registered scores on selected objective, the command will not fail.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.reset` |
@@ -595,7 +595,7 @@ ___
 
 ###### Scoreboard Players Set 
    
-|  | Set |
+| 1.0.0 | Set |
 |-|-|
 | Description | Changes objective scores of one or many entities, or just a simple text value.<br>If targets have no registered scores on selected objective, the command will create new one.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.set` |
@@ -605,7 +605,7 @@ ___
 
 ###### Scoreboard Players Test 
    
-|  | Test |
+| 1.0.0 | Test |
 |-|-|
 | Description | Tests objective scores of one or many entities, or just simple text value.<br>Note that you can use Minecraft comparators to get output of this command. Each successful test increases redstone power signal by 1.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.players`<br>`cosmos.commands.scoreboard.players.test` |
@@ -618,7 +618,7 @@ ___
 
 ###### Scoreboard Teams Add 
 
-|  | Add |
+| 1.0.0 | Add |
 |-|-|
 | Description | Creates a new team on world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.add` |
@@ -628,7 +628,7 @@ ___
 
 ###### Scoreboard Teams Empty 
    
-|  | Empty |
+| 1.0.0 | Empty |
 |-|-|
 | Description | Removes all members of a team.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.empty` |
@@ -638,7 +638,7 @@ ___
 
 ###### Scoreboard Teams Join 
    
-|  | Join |
+| 1.0.0 | Join |
 |-|-|
 | Description | Enrolls one or many entities to a team or just a simple text value. <br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.join` |
@@ -648,7 +648,7 @@ ___
 
 ###### Scoreboard Teams Leave 
    
-|  | Leave |
+| 1.0.0 | Leave |
 |-|-|
 | Description | Withdraws one or many entities from their team or just a simple text value. <br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.leave` |
@@ -658,7 +658,7 @@ ___
 
 ###### Scoreboard Teams List 
    
-|  | List |
+| 1.0.0 | List |
 |-|-|
 | Description | Shows a pagination of existing teams or team members.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.list` |
@@ -668,7 +668,7 @@ ___
 
 ###### Scoreboard Teams Option 
    
-|  | Option |
+| 1.0.0 | Option |
 |-|-|
 | Description | Modifies team option value.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.option` |
@@ -678,7 +678,7 @@ ___
 
 ###### Scoreboard Teams Remove 
    
-|  | Remove |
+| 1.0.0 | Remove |
 |-|-|
 | Description | Deletes a team from world scoreboard.<br>Be careful! Per-world scoreboards feature must be activated to use this command.  |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.scoreboard`<br>`cosmos.modules.scoreboard.root`<br>`cosmos.modules.scoreboard.teams`<br>`cosmos.commands.scoreboard.teams.remove` |
@@ -691,7 +691,7 @@ ___
 
 ###### Time Calendar 
 
-|  | Calendar |
+| 1.0.0 | Calendar |
 |-|-|
 | Description | Shows the current time and day number of a world. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.calendar` |
@@ -701,7 +701,7 @@ ___
 
 ###### Time Dawn 
    
-|  | Dawn |
+| 1.0.0 | Dawn |
 |-|-|
 | Description | Sets world time to the closest occurrence of dawn.<br>Minecraft day cycle lasts 24000 ticks, corresponding to 20 minutes. Dawn value correspond to the tick 0 on 24000.  <br>Using this command, the day number will not be reset, changing by plus or minus one at most. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.dawn` |
@@ -711,7 +711,7 @@ ___
 
 ###### Time Dusk 
    
-|  | Dusk |
+| 1.0.0 | Dusk |
 |-|-|
 | Description | Sets world time to the closest occurrence of dusk.<br>Minecraft day cycle lasts 24000 ticks, corresponding to 20 minutes. Dusk value correspond to the tick 12000 on 24000.  <br>Using this command, the day number will not be reset, changing by plus or minus one at most. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.dusk` |
@@ -721,7 +721,7 @@ ___
 
 ###### Time Ignore Players Sleeping
    
-|  | Ignore Players Sleeping |
+| 1.0.0 | Ignore Players Sleeping |
 |-|-|
 | Description | Toggles the ability of players to skip night by sleeping, or shows the current state of the feature.<br>Note that you must specify the `save-config` flag to keep the state of this feature on server restart.<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about this feature. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.ignoreplayerssleeping` |
@@ -731,7 +731,7 @@ ___
 
 ###### Time Midday 
    
-|  | Midday |
+| 1.0.0 | Midday |
 |-|-|
 | Description | Sets world time to the closest occurrence of midday.<br>Minecraft day cycle lasts 24000 ticks, corresponding to 20 minutes. Midday value correspond to the tick 6000 on 24000.  <br>Using this command, the day number will not be reset, changing by plus or minus one at most. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.midday` |
@@ -741,7 +741,7 @@ ___
 
 ###### Time Midnight 
    
-|  | Midnight |
+| 1.0.0 | Midnight |
 |-|-|
 | Description | Sets world time to the closest occurrence of midnight.<br>Minecraft day cycle lasts 24000 ticks, corresponding to 20 minutes. Midnight value correspond to the tick 18000 on 24000.  <br>Using this command, the day number will not be reset, changing by plus or minus one at most. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.midnight` |
@@ -751,7 +751,7 @@ ___
 
 ###### Time Real Time 
    
-|  | Real Time |
+| 1.0.0 | Real Time |
 |-|-|
 | Description | Toggles the synchronisation between Minecraft world time and server real time, or shows the current state of the feature.<br>Note that you must specify the `save-config` flag to keep the state of this feature on server restart.<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about this feature. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.realtime` |
@@ -761,7 +761,7 @@ ___
 
 ###### Time Set 
    
-|  | Set |
+| 1.0.0 | Set |
 |-|-|
 | Description | Sets exact world time. <br>Minecraft day cycle lasts 24000 ticks, corresponding to 20 minutes. <br>Goes upper to 18000 ticks (midnight) will start a new day, and so on for every 24000 ticks. <br>Using this command may change the day number. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.set` |
@@ -771,7 +771,7 @@ ___
 
 ###### Time Tomorrow 
    
-|  | Tomorrow |
+| 1.0.0 | Tomorrow |
 |-|-|
 | Description | Sets world time to the next day at dawn. <br>Minecraft day cycle lasts 24000 ticks, corresponding to 20 minutes. <br>Using this command will change the day number. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.time`<br>`cosmos.commands.time.tomorrow` |
@@ -784,7 +784,7 @@ ___
 
 ###### Weather Forecast 
 
-|  | Forecast |
+| 1.0.0 | Forecast |
 |-|-|
 | Description | Shows the weather forecast on a world. Sunny ? Rainy ? Stormy ? How long ? |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.forecast` |
@@ -794,7 +794,7 @@ ___
 
 ###### Weather Rain 
    
-|  | Rain |
+| 1.0.0 | Rain |
 |-|-|
 | Description | Applies a rainy weather on a world. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.rain` |
@@ -804,7 +804,7 @@ ___
 
 ###### Weather Sun 
    
-|  | Sun |
+| 1.0.0 | Sun |
 |-|-|
 | Description | Applies a sunny weather on a world. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.sun` |
@@ -814,7 +814,7 @@ ___
 
 ###### Weather Thunder 
    
-|  | Thunder |
+| 1.0.0 | Thunder |
 |-|-|
 | Description | Applies a stormy weather on a world. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.weather`<br>`cosmos.commands.weather.thunder` |
