@@ -21,6 +21,9 @@ Please follow these next steps to correctly update your configuration file:
 
 ### Features
 
+* Per-world features can have groups of worlds that act for one.
+* Per-world ender chests are supported.
+* Players can bypass enabled per-world features _(recommended for admins)_.
 * **(+)** Per World - Bypass command **[[Help]](https://github.com/thibaulthenry/cosmos/wiki/Commands#per-world-bypass "Command description on wiki")**
 * **(+)** Per World - Group command **[[Help]](https://github.com/thibaulthenry/cosmos/wiki/Commands#per-world-group "Command description on wiki")**
 * **(+)** Per World - Information command **[[Help]](https://github.com/thibaulthenry/cosmos/wiki/Commands#per-world-information "Command description on wiki")**
