@@ -32,6 +32,7 @@
     - [Time](https://github.com/thibaulthenry/cosmos/wiki/Commands#time-module)
     - [Weather](https://github.com/thibaulthenry/cosmos/wiki/Commands#weather-module)
 * **[Release notes](https://github.com/thibaulthenry/cosmos/wiki/Release-notes)**
+    - [1.1.0 - API 7.3.0](https://github.com/thibaulthenry/cosmos/wiki/Release-notes#version-110---api-730)
     - [1.0.1 - API 7.3.0](https://github.com/thibaulthenry/cosmos/wiki/Release-notes#version-101---api-730)
     - [1.0.0 - API 7.3.0](https://github.com/thibaulthenry/cosmos/wiki/Release-notes#version-100---api-730)
 * **[Planned features](https://github.com/thibaulthenry/cosmos/wiki/Planned-features)**
