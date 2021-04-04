@@ -5,7 +5,7 @@ The configuration file is very light, but seems big because it contains a lot of
  
 To configure Cosmos, open the config folder of your Sponge server and edit the `cosmos.conf` file inside.
 
-### • 1.1.0 and more:
+### • 1.1.0+
 ```NGINX
 ####################################################################
 ##                   Cosmos configuration file                    ##
@@ -208,7 +208,7 @@ time {
 }
 ```
 
-### • 1.1.0 and before:
+### • 1.0.0 → 1.0.1
 
 ```NGINX
 ####################################################################
