@@ -69,7 +69,7 @@ _Last update: April 4, 2021_
 | Examples | `cm backup tag world_20201130_203500 monday` will tag backup world_20201130_203500 with monday. It will now be displayed as world_monday. |
 
 ## Border module
-< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#backup-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** >
+< **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#backup-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#per-world-module)** >
 
 ###### Border Center
 
@@ -174,6 +174,8 @@ ___
 ## Per world module
 < **[Back](https://github.com/thibaulthenry/cosmos/wiki/Commands#border-module)** | **[Top](https://github.com/thibaulthenry/cosmos/wiki/Commands#)** | **[Next](https://github.com/thibaulthenry/cosmos/wiki/Commands#properties-module)** >
 
+###### Per World Bypass
+
 | 1.1.0 | Bypass |
 |-|-|
 | Description | Bypass or stop bypassing enabled per-world feature.<br>Bypass mode is not saved in memory, you will have to reuse this command on server restart.<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about per-world features. |
@@ -181,6 +183,36 @@ ___
 | Usage | `cm perworld <per-world-command> bypass [<player>] [<state>]` |
 | Arguments | **Per World Command**: The per-world feature that targeted player will bypass or stop bypassing.<br><br>**Player** _(Optional)_: The targeted player which will bypass or stop bypassing the per-world feature. <br>When missing, the targeted player will correspond to the command source if this source is identifiable.<br><br>**State** _(Optional)_: The state of the bypass, `true` to enable or `false` to disable.  <br>When missing, the state will be `true`, so the command will try to enable bypass. |
 | Examples | `cm perworld advancements bypass` will make command-source bypass the per-world advancements.<br>`cm perworld tablists bypass false` will make command-source stop bypassing the per-world tab lists.<br>`cm perworld scoreboards bypass Someone true` will make Someone bypass the per-world scoreboards.<br>`cm perworld inventories bypass Someone false` will make Someone stop bypassing the per-world inventories. |
+
+###### Per World Group
+
+| 1.1.0 | Group |
+|-|-|
+| Description | Group or ungroup worlds that will act as one regarding a per-world feature. <br>One world cannot be alone or belong to different groups. <br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about per-world features. |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.perworld`<br>`cosmos.commands.perworld.group` |
+| Usage | `cm perworld <per-world-command> group <loaded-worlds...>` |
+| Arguments | **Per World Command**: The per-world feature that will have groups modified.<br><br>**Loaded Worlds**: One or several worlds, that must be loaded, used to modify groups of the targeted per-world feature. |
+| Examples | `cm perworld inventories group world DIM-1 DIM1` will group `world`, `DIM-1` and `DIM1` for per-world inventories.<br>`cm perworld enderchests group world` will remove `world` from any existing group of per-world ender chests.<br>`cm perworld scoreboards group creative creative_end` will group `creative` and `creative_end` for per-world scoreboards. |
+
+###### Per World Information
+
+| 1.1.0 | Information |
+|-|-|
+| Description | Show information about a per-world feature (state, groups, bypassing players).<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about per-world features. |
+| Required permissions | `cosmos.modules.root`<br>`cosmos.modules.perworld`<br>`cosmos.commands.perworld.information` |
+| Usage | `cm perworld <per-world-command> information` |
+| Arguments | **Per World Command**: The per-world feature will have information shown. |
+| Examples | `cm perworld chats information` will show information about per-world chats.<br>`cm perworld tablists info` will show information about per-world tab lists. |
+
+###### Per World Toggle
+   
+| 1.1.0 | Toggle |
+|-|-|
+| Description | Toggles Cosmos per-world features on the server or shows the current feature state.<br>Note that you must specify the `save-config` flag to reactivate features on server restart.<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about per-world features. |
+| Required permissions | `cosmos.modules.root`<br> `cosmos.modules.perworld`<br>`cosmos.commands.perworld.toggle` |
+| Usage | `cm perworld <per-world-command> toggle [<state>] [--save-config]` |
+| Arguments | **Per World Command**: The per-world feature that will be changed or shown.<br><br>**State** _(Optional)_: The state of the feature, `true` to activate or `false` to disable.<br>When missing, the command will show the current feature state on the server.<br><br>**Save Config Flag** _(Optional)_: Using this flag, the state of the feature will be saved in Cosmos configuration file. Thus, the feature will keep the same state on server restart.<br>When missing, the command will not modify Cosmos configuration file. |
+| Examples | `cm perworld command-blocks toggle true` will activate per-world command blocks on the server.<br>`cm perworld tab-lists toggle 0` will disable per-world tab lists on the server.<br>`cm perworld scoreboards toggle yes --save-config` will activate per-world scoreboards on the server and save it in configuration.<br>`cm perworld inventories toggle` will show the current state of per-world inventories.<br>`cm perworld inventories toggle --save-config` will show the current state of per-world inventories and save it in configuration. |
 
 ___
 ## Properties module
