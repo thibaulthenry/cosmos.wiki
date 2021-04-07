@@ -201,7 +201,7 @@ ___
 | Description | Shows information about a per-world feature (state, groups, bypassing players).<br>See **[Cosmos configuration section](https://github.com/thibaulthenry/cosmos/wiki/Configuration)** for more details about per-world features. |
 | Required permissions | `cosmos.modules.root`<br>`cosmos.modules.perworld`<br>`cosmos.commands.perworld.information` |
 | Usage | `cm perworld <per-world-command> information` |
-| Arguments | **Per World Command**: The per-world feature will have information shown. |
+| Arguments | **Per World Command**: The per-world feature that will have information shown. |
 | Examples | `cm perworld chats information` will show information about per-world chats.<br>`cm perworld tablists info` will show information about per-world tab lists. |
 
 ###### Per World Toggle
