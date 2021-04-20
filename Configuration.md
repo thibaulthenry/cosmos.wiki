@@ -28,12 +28,14 @@ perworld {
     # Example: [ [world, DIM-1, DIM1], [creative, creative_nether] ]
     advancements-groups=[]
 
-    # 'true' or 'false". If 'true', when activating this feature, player's advancements of directory 'advancements'
-    # will be copied in the Cosmos system, but only for players who have no Cosmos data on this feature yet.
+    # 'true' or 'false". If 'true', when activating this feature, player's advancements 
+    # of directory 'advancements' will be copied in the Cosmos system, but only for players
+    # who have no Cosmos data on this feature yet.
     # Data will be saved to your main world or all worlds of main world's group (see advancements-groups).
     advancements-persist-on-activation=true
 
-    # 'true' or 'false". If 'true', players will only see messages from players on the same world or group (see chats-groups).
+    # 'true' or 'false". If 'true', players will only see messages from players on the same
+    # world or group (see chats-groups).
     # Otherwise, there will be a single message channel on the whole server.
     chats=false
 
@@ -62,8 +64,9 @@ perworld {
     # Otherwise, the ender chest is shared between worlds.
     enderchests=false
 
-    # 'true' or 'false". If 'true', when activating this feature, player's ender chest of directory 'playerdata'
-    # will be copied in the Cosmos system, but only for players who have no Cosmos data on this feature yet.
+    # 'true' or 'false". If 'true', when activating this feature, player's ender chest 
+    # of directory 'playerdata' will be copied in the Cosmos system, but only for players 
+    # who have no Cosmos data on this feature yet.
     # Data will be saved to your main world or all worlds of main world's group (see enderchests-groups).
     enderchests-persist-on-activation=true
 
@@ -81,15 +84,17 @@ perworld {
     # Otherwise, the experience bar is shared between worlds.
     experiences=false
 
-    # 'true' or 'false". If 'true', when activating this feature, player's experience bar of directory 'playerdata'
-    # will be copied in the Cosmos system, but only for players who have no Cosmos data on this feature yet.
+    # 'true' or 'false". If 'true', when activating this feature, player's experience bar 
+    # of directory 'playerdata' will be copied in the Cosmos system, but only for players 
+    # who have no Cosmos data on this feature yet.
     # Data will be saved to your main world or all worlds of main world's group (see experiences-groups).
     experiences-persist-on-activation=true
 
     # Worlds from the same group will share same experience bar.
     # Experiences groups need per-world experiences to be enabled.
     # Technically, worlds from same group will store the same experience bar. If you decide 
-    # to split the group afterwards, worlds will have separated experience bars, completed at the same level.
+    # to split the group afterwards, worlds will have separated experience bars, completed 
+    # at the same level.
     # One world cannot be alone or belong to different groups. Unspecified worlds will have 
     # their own experience bar.
     # Example: [ [world, DIM-1, DIM1], [creative, creative_nether] ]
@@ -114,8 +119,9 @@ perworld {
     # Otherwise, the health bar is shared between worlds.
     healths=false
 
-    # 'true' or 'false". If 'true', when activating this feature, player's health bar of directory 'playerdata'
-    # will be copied in the Cosmos system, but only for players who have no Cosmos data on this feature yet.
+    # 'true' or 'false". If 'true', when activating this feature, player's health bar 
+    # of directory 'playerdata' will be copied in the Cosmos system, but only for players 
+    # who have no Cosmos data on this feature yet.
     # Data will be saved to your main world or all worlds of main world's group (see healths-groups),
     healths-persist-on-activation=true
 
@@ -134,8 +140,9 @@ perworld {
     # Otherwise, the hunger bar is shared between worlds.
     hungers=false
 
-    # 'true' or 'false". If 'true', when activating this feature, player's hunger bar of directory 'playerdata'
-    # will be copied in the Cosmos system, but only for players who have no Cosmos data on this feature yet.
+    # 'true' or 'false". If 'true', when activating this feature, player's hunger bar 
+    # of directory 'playerdata' will be copied in the Cosmos system, but only for players 
+    # who have no Cosmos data on this feature yet.
     # Data will be saved to your main world or all worlds of main world's group (see hungers-groups).
     hungers-persist-on-activation=true
 
@@ -153,8 +160,9 @@ perworld {
     # Otherwise, the inventory is shared between worlds.
     inventories=false
 
-    # 'true' or 'false". If 'true', when activating this feature, player's inventory of directory 'playerdata'
-    # will be copied in the Cosmos system, but only for players who have no Cosmos data on this feature yet.
+    # 'true' or 'false". If 'true', when activating this feature, player's inventory 
+    # of directory 'playerdata' will be copied in the Cosmos system, but only for players 
+    # who have no Cosmos data on this feature yet.
     # Data will be saved to your main world or all worlds of main world's group (see inventories-groups).
     inventories-persist-on-activation=true
     # Worlds from the same group will share same inventory.
