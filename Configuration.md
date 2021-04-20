@@ -187,8 +187,8 @@ perworld {
     # scoreboard implementation, even if a command block send them.
     # It means that you can import on your server custom maps which would use vanilla scoreboard 
     # commands without polluting the scoreboard of other worlds.
-    # Thus, you can also import two copies of the same maps without having any objective or score conflicts, since
-    # scoreboards are encapsulated within their own world.
+    # Thus, you can also import two copies of the same maps without having any objective 
+    # or score conflicts, since scoreboards are encapsulated within their own world.
     scoreboards=false
     # Worlds from the same group will share same scoreboard.
     # Scoreboards groups need per-world scoreboards to be enabled.
