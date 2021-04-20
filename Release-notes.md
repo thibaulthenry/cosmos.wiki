@@ -1,5 +1,45 @@
 ![Cosmos Logo](https://gist.githubusercontent.com/thibaulthenry/f3c1a4c2b89f4540677a9cf43b0e357f/raw/c7666f1ddf44f69b184adbf13889c9115d06778d/cosmos_banner_3.svg "Cosmos Logo")
 
+## Version 1.2.0 - API 7.3.0
+
+Please welcome this major update of Cosmos designed for Minecraft `1.12.2` and Sponge API `7.3.0`.
+
+###### For more information about plugin setup, commands and permissions, check out the **[official Wiki](https://github.com/thibaulthenry/cosmos/wiki)** which is full of details.
+
+### /!\ Migration note /!\
+
+Cosmos configuration file has been modified during this update.  
+There is no breaking change but it appears that the file cannot be automatically updated without loosing contents like documentation.
+
+Please follow these next steps to correctly update your configuration file:
+* Make a copy of your current Cosmos configuration file.
+* Delete the Cosmos configuration directory `/config/cosmos` with `cosmos.conf` file inside.
+* Start your server to generate the new configuration directory and file.
+* Shut down your server.
+* Restore your configuration values from your previous copy **(make sure you are not updating while the server is running !)**.
+* Restart your server one last time and check if your configuration file looks like **[this one in the Cosmos Wiki](https://github.com/thibaulthenry/cosmos/wiki/Configuration#-120)**.
+
+### Bug Fixes
+
+* Per-world feature did not use existing data from `playerdata` and `advancements` folder after activation. 
+
+Now, when you toggle a feature on, Cosmos will look for existing data and copy them to the plugin's data folders.  
+Data will be affected to the main world of your server, or to all worlds of the group your main world belongs to.  
+This copy will only be effective if the player has no Cosmos data for the given feature and world. 
+
+You can still decide to prevent this data recovery by setting the `<feature>-persist-on-activation` node to `false` in the configuration file.
+
+### Bug Report
+
+If you ever found a bug using the Cosmos plugin, feel free to report an issue on the appropriate section. 
+**[[Issues]](https://github.com/thibaulthenry/cosmos/issues "Report a bug on the issues dashboard")**
+
+### Support Cosmos
+
+If you enjoy using Cosmos on your Minecraft server, do not hesitate to give a star on the **[Ore page](http://ore.spongepowered.org/Kazz96/Cosmos "Cosmos Ore Page")** and the **[Github repository](https://github.com/thibaulthenry/cosmos "Cosmos Github Repository")**, this will help the plugin to be better referenced. 
+
+***
+
 ## Version 1.1.0 - API 7.3.0
 
 Please welcome this major update of Cosmos designed for Minecraft `1.12.2` and Sponge API `7.3.0`.
